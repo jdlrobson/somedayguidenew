@@ -1,5 +1,5 @@
 <script setup>
-import { ref } from 'vue';
+import { ref, onMounted } from 'vue';
 const props = defineProps({
   climate: Array
 });
@@ -41,6 +41,11 @@ const switchUnits = () => {
         climate.value = climateF;
     }
 };
+onMounted(() => {
+    if( !isCelcius.value ) {
+        climate.value = climateF;
+    }
+} );
 </script>
 
 <template>
