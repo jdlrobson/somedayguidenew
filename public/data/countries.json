@@ -2128,7 +2128,7 @@
 		"snippets": 4,
 		"zoom": 6,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Casal_na_Praia_de_Leste.jpg",
-		"updated": "2025-03-15T17:33:09.418Z"
+		"updated": "2026-12-27T22:14:16.950Z"
 	},
 	"Central African Republic": {
 		"thumbnail": "/images/upload_wikimedia_org_wikipedia_commons_thumb_d_d6_The_Paddlers_(5229094366)_jpg_440px-The_Paddlers_(5229094366).jpg",
@@ -2404,47 +2404,7 @@
 				"text": "OK Travel"
 			}
 		],
-		"destinations": [
-			"Beijing",
-			"Chengdu",
-			"Guangzhou",
-			"Guilin",
-			"Hangzhou",
-			"Harbin",
-			"Nanjing",
-			"Shanghai",
-			"Xi'an",
-			"Leshan",
-			"Tibet",
-			"Turpan",
-			"Dali",
-			"Kunming",
-			"Shangrila",
-			"Hong Kong",
-			"Zhuhai",
-			"Shenzhen",
-			"Chuxiong",
-			"Yuanmou",
-			"Lijiang",
-			"Deqin",
-			"Jinghong",
-			"Yuxi",
-			"Dongguan",
-			"Qingyuan",
-			"Shantou",
-			"Shaoguan",
-			"Zhongshan",
-			"Zhanjiang",
-			"Kaiping",
-			"Xiamen",
-			"Hainan",
-			"Qomolangma",
-			"Yunnan",
-			"Heijing",
-			"Ruili",
-			"Ürümqi",
-			"Erlian"
-		],
+		"destinations": [],
 		"blogs": [
 			192,
 			128,
@@ -2479,10 +2439,10 @@
 			],
 			"currency": "CNY"
 		},
-		"snippets": 49,
+		"snippets": 48,
 		"zoom": 3,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Gateofheavenlypeace.JPG",
-		"updated": "2026-11-23T18:34:42.011Z"
+		"updated": "2026-12-27T21:37:27.569Z"
 	},
 	"Colombia": {
 		"thumbnail": "/images/upload_wikimedia_org_wikipedia_commons_thumb_e_e0_Nevado_del_Ruiz_Valle_de_los_muertos_JPG_440px-Nevado_del_Ruiz_Valle_de_los_muertos.JPG",
@@ -4088,7 +4048,7 @@
 		},
 		"snippets": 4,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Purekkari_neemel.jpg",
-		"updated": "2025-06-08T17:34:11.012Z"
+		"updated": "2026-12-27T21:58:45.205Z"
 	},
 	"Eswatini": {
 		"thumbnail": "/images/upload_wikimedia_org_wikipedia_commons_b_bc_De_kok_aan_het_werk,_maispuree_(pap)_op_het_menu_vanavond_(6336544806).jpg",
@@ -9935,6 +9895,28 @@
 		"zoom": 4,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:023_Uros_Islands_of_Reeds_Lake_Titicaca_Peru_3074_%2815181518852%29.jpg",
 		"updated": "2025-08-23T04:25:50.609Z"
+	},
+	"Taiwan": {
+		"UN": false,
+		"title": "Taiwan",
+		"neighbors": [
+			"Japan",
+			"Philippines"
+		],
+		"seenL": 1,
+		"seen": 1,
+		"airports": [
+			"TPE"
+		],
+		"thumbnail": "images/thumb_wikimedia_org_wikipedia_commons_thumb_f_fc_Jioufen_070909_2_jpg_250px-Jioufen_070909_2_jpg",
+		"destinations": [
+			"Taipei",
+			"Hualien",
+			"Kaohsiung"
+		],
+		"snippets": 0,
+		"updated": "2026-12-27T21:53:26.293Z",
+		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Jioufen_070909_2.jpg?utm_source=en.wikivoyage.org&utm_campaign=parser&utm_content=thumbnail"
 	},
 	"Philippines": {
 		"zoom": 4,

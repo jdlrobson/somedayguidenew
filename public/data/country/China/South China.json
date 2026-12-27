@@ -1,0 +1,188 @@
+{
+	"seenL": 0,
+	"seen": 1,
+	"places": {
+		"Guangdong": {},
+		"Guangxi": {},
+		"Hainan": {},
+		"Guangzhou": {
+			"climate": [
+				{
+					"heading": "Jan",
+					"precipitation": 41,
+					"high": 18,
+					"low": 10
+				},
+				{
+					"heading": "Feb",
+					"precipitation": 69,
+					"high": 19,
+					"low": 12
+				},
+				{
+					"heading": "Mar",
+					"precipitation": 85,
+					"high": 22,
+					"low": 15
+				},
+				{
+					"heading": "Apr",
+					"precipitation": 201,
+					"high": 26,
+					"low": 20
+				},
+				{
+					"heading": "May",
+					"precipitation": 284,
+					"high": 29,
+					"low": 23
+				},
+				{
+					"heading": "Jun",
+					"precipitation": 276,
+					"high": 32,
+					"low": 25
+				},
+				{
+					"heading": "Jul",
+					"precipitation": 233,
+					"high": 33,
+					"low": 26
+				},
+				{
+					"heading": "Aug",
+					"precipitation": 227,
+					"high": 33,
+					"low": 25
+				},
+				{
+					"heading": "Sep",
+					"precipitation": 166,
+					"high": 32,
+					"low": 24
+				},
+				{
+					"heading": "Oct",
+					"precipitation": 87,
+					"high": 29,
+					"low": 21
+				},
+				{
+					"heading": "Nov",
+					"precipitation": 35,
+					"high": 25,
+					"low": 16
+				},
+				{
+					"heading": "Dec",
+					"precipitation": 32,
+					"high": 21,
+					"low": 12
+				}
+			],
+			"lat": 23.13,
+			"lon": 113.26
+		},
+		"Guilin": {
+			"climate": [
+				{
+					"heading": "Jan",
+					"high": 11.6,
+					"low": 5.7,
+					"precipitation": 65.7
+				},
+				{
+					"heading": "Feb",
+					"high": 13.3,
+					"low": 7.6,
+					"precipitation": 99.2
+				},
+				{
+					"heading": "Mar",
+					"high": 16.9,
+					"low": 10.8,
+					"precipitation": 136.9
+				},
+				{
+					"heading": "Apr",
+					"high": 23.2,
+					"low": 16.1,
+					"precipitation": 217.8
+				},
+				{
+					"heading": "May",
+					"high": 27.5,
+					"low": 20.2,
+					"precipitation": 324.5
+				},
+				{
+					"heading": "Jun",
+					"high": 30.5,
+					"low": 23.5,
+					"precipitation": 395.2
+				},
+				{
+					"heading": "Jul",
+					"high": 32.7,
+					"low": 24.9,
+					"precipitation": 232.2
+				},
+				{
+					"heading": "Aug",
+					"high": 33,
+					"low": 24.7,
+					"precipitation": 147.4
+				},
+				{
+					"heading": "Sep",
+					"high": 30.6,
+					"low": 22.2,
+					"precipitation": 82.2
+				},
+				{
+					"heading": "Oct",
+					"high": 25.9,
+					"low": 17.7,
+					"precipitation": 66.8
+				},
+				{
+					"heading": "Nov",
+					"high": 20.5,
+					"low": 12.5,
+					"precipitation": 73.1
+				},
+				{
+					"heading": "Dec",
+					"high": 15.1,
+					"low": 7.4,
+					"precipitation": 46.8
+				}
+			],
+			"lat": 25.275,
+			"lon": 110.296
+		},
+		"Zhongshan": {},
+		"Xiamen": {},
+		"Kaiping": {},
+		"Zhanjiang": {},
+		"Shaoguan": {},
+		"Zhuhai": {},
+		"Shenzhen": {},
+		"Dongguan": {},
+		"Shantou": {},
+		"Qingyuan": {}
+	},
+	"snippets": [
+		{
+			"id": "272",
+			"text": "I always imagined I first trip would be touching down in Beijing and checking out The Great Wall. Instead I found myself extremely bored in Hong Kong (a week there is far too long) and taking a day tour (I hate tours) to China to Guangzhou.It wasn't as glamorous as my travels with Linzy in",
+			"src": "https://somedaywewillseetheworld.files.wordpress.com/2010/03/5576973658_805476b8e2_c.jpg?h=200&crop=1",
+			"source": "",
+			"type": "url",
+			"embed": false,
+			"title": "I went to Mainland China from Hong Kong and all I got was a photo of myself on a panda plate",
+			"url": "https://somedaywewillseetheworld.wordpress.com/?p=272"
+		}
+	],
+	"note": "n/a"
+}

@@ -1,0 +1,182 @@
+{
+	"seenL": 1,
+	"seen": 1,
+	"places": {
+		"Beijing": {
+			"climate": [
+				{
+					"heading": "Jan",
+					"precipitation": 3,
+					"high": 2,
+					"low": null
+				},
+				{
+					"heading": "Feb",
+					"precipitation": 5,
+					"high": 5,
+					"low": null
+				},
+				{
+					"heading": "Mar",
+					"precipitation": 8,
+					"high": 12,
+					"low": 0
+				},
+				{
+					"heading": "Apr",
+					"precipitation": 21,
+					"high": 20,
+					"low": 8
+				},
+				{
+					"heading": "May",
+					"precipitation": 34,
+					"high": 26,
+					"low": 14
+				},
+				{
+					"heading": "Jun",
+					"precipitation": 78,
+					"high": 30,
+					"low": 19
+				},
+				{
+					"heading": "Jul",
+					"precipitation": 185,
+					"high": 31,
+					"low": 22
+				},
+				{
+					"heading": "Aug",
+					"precipitation": 160,
+					"high": 30,
+					"low": 21
+				},
+				{
+					"heading": "Sep",
+					"precipitation": 46,
+					"high": 26,
+					"low": 15
+				},
+				{
+					"heading": "Oct",
+					"precipitation": 22,
+					"high": 19,
+					"low": 8
+				},
+				{
+					"heading": "Nov",
+					"precipitation": 7,
+					"high": 10,
+					"low": 0
+				},
+				{
+					"heading": "Dec",
+					"precipitation": 3,
+					"high": 4,
+					"low": null
+				}
+			],
+			"lat": 39.90666667,
+			"lon": 116.3975
+		},
+		"Tianjin": {},
+		"Hebei": {},
+		"Shanxi": {},
+		"Inner Mongolia": {}
+	},
+	"snippets": [
+		{
+			"id": "1",
+			"src": "https://www.instagram.com/p/Bw0uJWCHllh",
+			"source": "",
+			"type": "instagram",
+			"embed": true,
+			"title": "Hutongs in Beijing"
+		},
+		{
+			"id": "2",
+			"src": "https://www.instagram.com/p/Bdbf_Y6gkzZ",
+			"source": "",
+			"type": "instagram",
+			"embed": true,
+			"title": "Winter skies in Beijing"
+		},
+		{
+			"id": "27",
+			"src": "https://www.instagram.com/p/BdT3bvFge-3/",
+			"source": "",
+			"type": "instagram",
+			"embed": true,
+			"title": "Jianbing"
+		},
+		{
+			"id": "28",
+			"src": "https://www.instagram.com/p/BdWY-1qA26R/",
+			"source": "",
+			"type": "instagram",
+			"embed": true,
+			"title": "Frozen lakes"
+		},
+		{
+			"id": "3",
+			"src": "https://www.instagram.com/p/BdWaxAhgXnD",
+			"source": "",
+			"type": "instagram",
+			"embed": true,
+			"title": "Peking Duck in Beijing"
+		},
+		{
+			"id": "33",
+			"text": "Why walk on this historical site when you can zoom down instead? <small>[image from Atlas Obscura]</small>",
+			"src": "https://img.atlasobscura.com/nXpuq6Ly0sMafW3vIJE40K-gh_SmKtuyb_p1bimKzHs/rt:fit/w:600/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9iNGJh/NDE3ZWY2NjBiNjRk/NGVfVG9ib2dnYW5f/cmlkZV9hdF9NdXRp/YW55dV9zZWN0aW9u/X29mX0dyZWF0X1dh/bGxfb2ZfQ2hpbmEg/KDEpLmpwZw.jpg",
+			"source": "",
+			"type": "url",
+			"embed": false,
+			"title": "Slide Down the Great Wall of China",
+			"url": "https://www.atlasobscura.com/places/great-wall-slide"
+		},
+		{
+			"id": "39",
+			"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/61292-Yungang-Grottoes_%2828498548881%29.jpg/500px-61292-Yungang-Grottoes_%2828498548881%29.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+			"source": "",
+			"type": "url",
+			"embed": false,
+			"title": "Yungang Grottoes",
+			"url": "https://en.wikipedia.org/wiki/Yungang_Grottoes"
+		},
+		{
+			"id": "4",
+			"src": "https://www.instagram.com/p/BdWY_scA3iu",
+			"source": "",
+			"type": "instagram",
+			"embed": true,
+			"title": "Oranges on ice"
+		},
+		{
+			"id": "5",
+			"src": "https://www.instagram.com/p/BdUFNTGg_kh",
+			"source": "",
+			"type": "instagram",
+			"embed": true,
+			"title": "Window cat in Beijing"
+		},
+		{
+			"id": "6",
+			"src": "https://www.instagram.com/p/BdUUFg2ArVB",
+			"source": "",
+			"type": "instagram",
+			"embed": true,
+			"title": "Friend in Beijing"
+		},
+		{
+			"id": "7",
+			"src": "https://www.instagram.com/p/BdPoiq7Avtu",
+			"source": "",
+			"type": "instagram",
+			"embed": true,
+			"title": "Chinese Opera in Beijing"
+		}
+	],
+	"note": "n/a"
+}

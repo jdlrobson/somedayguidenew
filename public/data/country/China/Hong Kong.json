@@ -1,0 +1,90 @@
+{
+	"seenL": 1,
+	"seen": 1,
+	"places": {
+		"Hong Kong Island": {
+			"climate": [
+				{
+					"heading": "Jan",
+					"precipitation": 25,
+					"high": 19,
+					"low": 15
+				},
+				{
+					"heading": "Feb",
+					"precipitation": 54,
+					"high": 19,
+					"low": 15
+				},
+				{
+					"heading": "Mar",
+					"precipitation": 82,
+					"high": 22,
+					"low": 17
+				},
+				{
+					"heading": "Apr",
+					"precipitation": 175,
+					"high": 25,
+					"low": 21
+				},
+				{
+					"heading": "May",
+					"precipitation": 305,
+					"high": 28,
+					"low": 24
+				},
+				{
+					"heading": "Jun",
+					"precipitation": 456,
+					"high": 30,
+					"low": 26
+				},
+				{
+					"heading": "Jul",
+					"precipitation": 377,
+					"high": 31,
+					"low": 27
+				},
+				{
+					"heading": "Aug",
+					"precipitation": 432,
+					"high": 31,
+					"low": 27
+				},
+				{
+					"heading": "Sep",
+					"precipitation": 328,
+					"high": 30,
+					"low": 26
+				},
+				{
+					"heading": "Oct",
+					"precipitation": 101,
+					"high": 28,
+					"low": 24
+				},
+				{
+					"heading": "Nov",
+					"precipitation": 38,
+					"high": 24,
+					"low": 20
+				},
+				{
+					"heading": "Dec",
+					"precipitation": 27,
+					"high": 20,
+					"low": 16
+				}
+			],
+			"lat": 22.3,
+			"lon": 114.2
+		},
+		"Kowloon": {},
+		"New Territories": {},
+		"Lantau Island": {},
+		"Outlying Islands": {}
+	},
+	"snippets": [],
+	"note": "n/a"
+}

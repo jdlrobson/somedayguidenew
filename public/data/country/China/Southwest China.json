@@ -1,0 +1,730 @@
+{
+	"seenL": 1,
+	"seen": 1,
+	"places": {
+		"Chongqing": {},
+		"Yuanmou": {
+			"climate": [
+				{
+					"heading": "Jan",
+					"precipitation": 4,
+					"high": 19,
+					"low": 9
+				},
+				{
+					"heading": "Feb",
+					"precipitation": 8,
+					"high": 24,
+					"low": 11
+				},
+				{
+					"heading": "Mar",
+					"precipitation": 19,
+					"high": 28,
+					"low": 13
+				},
+				{
+					"heading": "Apr",
+					"precipitation": 13,
+					"high": 31,
+					"low": 16
+				},
+				{
+					"heading": "May",
+					"precipitation": 55,
+					"high": 32,
+					"low": 13
+				},
+				{
+					"heading": "Jun",
+					"precipitation": 169,
+					"high": 27,
+					"low": 15
+				},
+				{
+					"heading": "Jul",
+					"precipitation": 202,
+					"high": 24,
+					"low": 14
+				},
+				{
+					"heading": "Aug",
+					"precipitation": 163,
+					"high": 25,
+					"low": 13
+				},
+				{
+					"heading": "Sep",
+					"precipitation": 130,
+					"high": 24,
+					"low": 11
+				},
+				{
+					"heading": "Oct",
+					"precipitation": 56,
+					"high": 24,
+					"low": 12
+				},
+				{
+					"heading": "Nov",
+					"precipitation": 9,
+					"high": 22,
+					"low": 10
+				},
+				{
+					"heading": "Dec",
+					"precipitation": 11,
+					"high": 19,
+					"low": 8
+				}
+			],
+			"lat": 25.70785147,
+			"lon": 101.87264245
+		},
+		"Lijiang": {
+			"climate": [
+				{
+					"heading": "Jan",
+					"high": 14,
+					"low": 0.3,
+					"precipitation": 4
+				},
+				{
+					"heading": "Feb",
+					"high": 15,
+					"low": 2.5,
+					"precipitation": 5.7
+				},
+				{
+					"heading": "Mar",
+					"high": 17.3,
+					"low": 5.4,
+					"precipitation": 14.6
+				},
+				{
+					"heading": "Apr",
+					"high": 20.2,
+					"low": 8.3,
+					"precipitation": 18.2
+				},
+				{
+					"heading": "May",
+					"high": 22.9,
+					"low": 11.3,
+					"precipitation": 66
+				},
+				{
+					"heading": "Jun",
+					"high": 24.1,
+					"low": 14.5,
+					"precipitation": 165.1
+				},
+				{
+					"heading": "Jul",
+					"high": 23.3,
+					"low": 14.8,
+					"precipitation": 242.3
+				},
+				{
+					"heading": "Aug",
+					"high": 22.9,
+					"low": 14,
+					"precipitation": 215.7
+				},
+				{
+					"heading": "Sep",
+					"high": 21.4,
+					"low": 12.4,
+					"precipitation": 165.5
+				},
+				{
+					"heading": "Oct",
+					"high": 20.2,
+					"low": 8.9,
+					"precipitation": 66.3
+				},
+				{
+					"heading": "Nov",
+					"high": 17.1,
+					"low": 3.7,
+					"precipitation": 13.4
+				},
+				{
+					"heading": "Dec",
+					"high": 14.6,
+					"low": 0.3,
+					"precipitation": 3.4
+				}
+			],
+			"lat": 26.8552,
+			"lon": 100.2259
+		},
+		"Tibet": {
+			"climate": [
+				{
+					"heading": "Jan",
+					"high": 8.4,
+					"low": -7.4,
+					"precipitation": 0.9
+				},
+				{
+					"heading": "Feb",
+					"high": 10.1,
+					"low": -4.7,
+					"precipitation": 1.8
+				},
+				{
+					"heading": "Mar",
+					"high": 13.3,
+					"low": -0.8,
+					"precipitation": 2.9
+				},
+				{
+					"heading": "Apr",
+					"high": 16.3,
+					"low": 2.7,
+					"precipitation": 8.6
+				},
+				{
+					"heading": "May",
+					"high": 20.5,
+					"low": 6.8,
+					"precipitation": 28.4
+				},
+				{
+					"heading": "Jun",
+					"high": 24,
+					"low": 10.9,
+					"precipitation": 75.9
+				},
+				{
+					"heading": "Jul",
+					"high": 23.3,
+					"low": 11.4,
+					"precipitation": 129.6
+				},
+				{
+					"heading": "Aug",
+					"high": 22,
+					"low": 10.7,
+					"precipitation": 133.5
+				},
+				{
+					"heading": "Sep",
+					"high": 20.7,
+					"low": 8.9,
+					"precipitation": 66.7
+				},
+				{
+					"heading": "Oct",
+					"high": 17.5,
+					"low": 3.1,
+					"precipitation": 7.4
+				},
+				{
+					"heading": "Nov",
+					"high": 12.9,
+					"low": -3,
+					"precipitation": 0.9
+				},
+				{
+					"heading": "Dec",
+					"high": 9.3,
+					"low": -6.8,
+					"precipitation": 0.3
+				}
+			],
+			"lat": 31.705556,
+			"lon": 86.940278
+		},
+		"Dali": {
+			"climate": [
+				{
+					"heading": "Jan",
+					"precipitation": 20,
+					"high": 15,
+					"low": 2
+				},
+				{
+					"heading": "Feb",
+					"precipitation": 28,
+					"high": 17,
+					"low": 4
+				},
+				{
+					"heading": "Mar",
+					"precipitation": 42,
+					"high": 20,
+					"low": 7
+				},
+				{
+					"heading": "Apr",
+					"precipitation": 25,
+					"high": 23,
+					"low": 10
+				},
+				{
+					"heading": "May",
+					"precipitation": 62,
+					"high": 25,
+					"low": 13
+				},
+				{
+					"heading": "Jun",
+					"precipitation": 165,
+					"high": 25,
+					"low": 16
+				},
+				{
+					"heading": "Jul",
+					"precipitation": 186,
+					"high": 24,
+					"low": 17
+				},
+				{
+					"heading": "Aug",
+					"precipitation": 209,
+					"high": 24,
+					"low": 16
+				},
+				{
+					"heading": "Sep",
+					"precipitation": 168,
+					"high": 23,
+					"low": 14
+				},
+				{
+					"heading": "Oct",
+					"precipitation": 96,
+					"high": 21,
+					"low": 12
+				},
+				{
+					"heading": "Nov",
+					"precipitation": 41,
+					"high": 18,
+					"low": 7
+				},
+				{
+					"heading": "Dec",
+					"precipitation": 11,
+					"high": 16,
+					"low": 3
+				}
+			],
+			"lat": 25.700278,
+			"lon": 100.156389
+		},
+		"Kunming": {
+			"climate": [
+				{
+					"heading": "Jan",
+					"precipitation": 16,
+					"high": 15,
+					"low": 2
+				},
+				{
+					"heading": "Feb",
+					"precipitation": 16,
+					"high": 17,
+					"low": 4
+				},
+				{
+					"heading": "Mar",
+					"precipitation": 20,
+					"high": 21,
+					"low": 6
+				},
+				{
+					"heading": "Apr",
+					"precipitation": 24,
+					"high": 24,
+					"low": 10
+				},
+				{
+					"heading": "May",
+					"precipitation": 97,
+					"high": 24,
+					"low": 14
+				},
+				{
+					"heading": "Jun",
+					"precipitation": 181,
+					"high": 24,
+					"low": 17
+				},
+				{
+					"heading": "Jul",
+					"precipitation": 202,
+					"high": 24,
+					"low": 17
+				},
+				{
+					"heading": "Aug",
+					"precipitation": 204,
+					"high": 24,
+					"low": 16
+				},
+				{
+					"heading": "Sep",
+					"precipitation": 119,
+					"high": 23,
+					"low": 15
+				},
+				{
+					"heading": "Oct",
+					"precipitation": 79,
+					"high": 21,
+					"low": 12
+				},
+				{
+					"heading": "Nov",
+					"precipitation": 42,
+					"high": 18,
+					"low": 7
+				},
+				{
+					"heading": "Dec",
+					"precipitation": 11,
+					"high": 15,
+					"low": 3
+				}
+			],
+			"lat": 25.0464,
+			"lon": 102.7094
+		},
+		"Shangrila": {
+			"climate": [
+				{
+					"heading": "Jan",
+					"high": 6.9,
+					"low": -9.8,
+					"precipitation": 10.1
+				},
+				{
+					"heading": "Feb",
+					"high": 7.2,
+					"low": -6.5,
+					"precipitation": 16.5
+				},
+				{
+					"heading": "Mar",
+					"high": 9.4,
+					"low": -2.7,
+					"precipitation": 33.6
+				},
+				{
+					"heading": "Apr",
+					"high": 12.5,
+					"low": 0.2,
+					"precipitation": 30.9
+				},
+				{
+					"heading": "May",
+					"high": 16.8,
+					"low": 4,
+					"precipitation": 37
+				},
+				{
+					"heading": "Jun",
+					"high": 19.4,
+					"low": 9,
+					"precipitation": 76.8
+				},
+				{
+					"heading": "Jul",
+					"high": 19.4,
+					"low": 10.4,
+					"precipitation": 154.4
+				},
+				{
+					"heading": "Aug",
+					"high": 19.1,
+					"low": 9.8,
+					"precipitation": 146.7
+				},
+				{
+					"heading": "Sep",
+					"high": 17.6,
+					"low": 8,
+					"precipitation": 83.7
+				},
+				{
+					"heading": "Oct",
+					"high": 14.7,
+					"low": 2,
+					"precipitation": 45.1
+				},
+				{
+					"heading": "Nov",
+					"high": 11.3,
+					"low": -5.1,
+					"precipitation": 11.3
+				},
+				{
+					"heading": "Dec",
+					"high": 8.6,
+					"low": -9.6,
+					"precipitation": 4.7
+				}
+			],
+			"lat": 27.83333,
+			"lon": 99.701667
+		},
+		"Sichuan": {},
+		"Guizhou": {},
+		"Chengdu": {
+			"climate": [
+				{
+					"heading": "Jan",
+					"precipitation": 8,
+					"high": 10,
+					"low": 3
+				},
+				{
+					"heading": "Feb",
+					"precipitation": 12,
+					"high": 12,
+					"low": 5
+				},
+				{
+					"heading": "Mar",
+					"precipitation": 20,
+					"high": 17,
+					"low": 8
+				},
+				{
+					"heading": "Apr",
+					"precipitation": 44,
+					"high": 22,
+					"low": 13
+				},
+				{
+					"heading": "May",
+					"precipitation": 79,
+					"high": 26,
+					"low": 17
+				},
+				{
+					"heading": "Jun",
+					"precipitation": 107,
+					"high": 28,
+					"low": 20
+				},
+				{
+					"heading": "Jul",
+					"precipitation": 225,
+					"high": 30,
+					"low": 22
+				},
+				{
+					"heading": "Aug",
+					"precipitation": 201,
+					"high": 30,
+					"low": 22
+				},
+				{
+					"heading": "Sep",
+					"precipitation": 119,
+					"high": 25,
+					"low": 19
+				},
+				{
+					"heading": "Oct",
+					"precipitation": 35,
+					"high": 21,
+					"low": 14
+				},
+				{
+					"heading": "Nov",
+					"precipitation": 16,
+					"high": 16,
+					"low": 9
+				},
+				{
+					"heading": "Dec",
+					"precipitation": 5,
+					"high": 11,
+					"low": 4
+				}
+			],
+			"lat": 30.66,
+			"lon": 104.06333333
+		},
+		"Yunnan": {},
+		"Leshan": {},
+		"Yuxi": {},
+		"Jinghong": {},
+		"Deqin": {},
+		"Chuxiong": {}
+	},
+	"snippets": [
+		{
+			"id": "1040",
+			"text": "It is impossible to mention Erhai [洱海] without first emphasising that Cangshan [苍山] is a long stretch of snow-capped mountain parallel to it. With 19 peaks and elevation between 3,500m to 4,000m above sea-level, Cangshan [苍山] is quite impossible for an average human to conquer. Most often, travellers would resort to taking aerial tram rides",
+			"src": "https://somedaywewillseetheworld.files.wordpress.com/2019/10/c360_2014-11-29-16-05-01-511.jpg?h=200&crop=1",
+			"source": "",
+			"type": "url",
+			"embed": false,
+			"title": "The inseparable Cangshan Erhai [苍山洱海]",
+			"url": "https://somedaywewillseetheworld.wordpress.com/?p=1040"
+		},
+		{
+			"id": "110",
+			"text": "Duration: about 1 hour View from the train window: we probably went from 1,500m to 1,900m above sea-level without feeling much difference in the train. The sky was so blue and the fields were lined with crops.",
+			"src": "https://somedaywewillseetheworld.files.wordpress.com/2019/10/c360_2014-11-28-12-57-16-208.jpg?h=200&crop=1",
+			"source": "",
+			"type": "url",
+			"embed": false,
+			"title": "Train Journey: Chuxiong [楚雄] to Dali [大理]",
+			"url": "https://somedaywewillseetheworld.wordpress.com/?p=110"
+		},
+		{
+			"id": "128",
+			"text": "The cafe owners in the ancient town work extremely hard over the various Chinese public holidays because that's when most Chinese people travel to Dali. With all the income made from these peak seasons, it is enough to cover costs for the entire year. And that's enough for them, anything extra is a bonus.",
+			"src": "https://somedaywewillseetheworld.files.wordpress.com/2019/10/c360_2014-11-29-09-50-12-097.jpg?h=200&crop=1",
+			"source": "",
+			"type": "url",
+			"embed": false,
+			"title": "Dali Ancient Town [大理古镇]",
+			"url": "https://somedaywewillseetheworld.wordpress.com/?p=128"
+		},
+		{
+			"id": "14",
+			"src": "https://www.instagram.com/p/wMVp70s2N6/",
+			"source": "",
+			"type": "instagram",
+			"embed": true,
+			"title": "cycling by Dali lake"
+		},
+		{
+			"id": "15",
+			"src": "https://www.instagram.com/p/wMVR4ms2L7",
+			"source": "",
+			"type": "instagram",
+			"embed": true,
+			"title": "Dali Old Town"
+		},
+		{
+			"id": "16",
+			"src": "",
+			"source": "",
+			"type": "url",
+			"embed": false,
+			"title": "Kunming",
+			"url": "Kunming is the gateway to Western China. The pace of life is slow here. The world is somehow more beautiful and real. Here your English doesn't get you far."
+		},
+		{
+			"id": "17",
+			"text": "Back in November 2014, there were quite limited options to getting around, we took a long-distance coach from Kunming [昆明] to Yuanmou [元谋] and stayed the night at Xinhua Village [新华乡] that is closest to the earth forest. There is really nothing much to do around here except taking a walk around the nearby village,",
+			"src": "https://somedaywewillseetheworld.files.wordpress.com/2019/10/c360_2014-11-27-07-27-16-846c.jpg?h=200&crop=1",
+			"source": "",
+			"type": "url",
+			"embed": false,
+			"title": "Langbapu Earth Forest [浪巴铺土林] – the beginning of everything",
+			"url": "https://somedaywewillseetheworld.wordpress.com/?p=17"
+		},
+		{
+			"id": "19",
+			"src": "https://www.instagram.com/p/BtByHuNAVga",
+			"source": "",
+			"type": "instagram",
+			"embed": true,
+			"title": "Earth Forest (1/2)"
+		},
+		{
+			"id": "192",
+			"text": "Xizhou [喜洲] – literally Happy [喜] Continent [洲] in Chinese – is a little town in Dali [大理] located on the west of Erhai [洱海] and 29km away from Dali Ancient Town [大理古镇]. In her heyday, it served as an important trading post along the Chama Gudao [茶马古道] – literally Tea [茶] Horse [马] Ancient",
+			"src": "https://somedaywewillseetheworld.files.wordpress.com/2019/10/c360_2014-11-30-12-49-09-009.jpg?h=200&crop=1",
+			"source": "",
+			"type": "url",
+			"embed": false,
+			"title": "Xizhou [喜洲] – our happy place",
+			"url": "https://somedaywewillseetheworld.wordpress.com/?p=192"
+		},
+		{
+			"id": "20",
+			"src": "https://www.instagram.com/p/Bs_KLV7jqwZ",
+			"source": "",
+			"type": "instagram",
+			"embed": true,
+			"title": "Earth Forest (2/2)"
+		},
+		{
+			"id": "21",
+			"src": "https://www.instagram.com/p/vz5a3Ys2Hz/",
+			"source": "",
+			"type": "instagram",
+			"embed": true,
+			"title": "Meals lost in translation"
+		},
+		{
+			"id": "22",
+			"src": "https://www.instagram.com/p/BsPNMXmgTof",
+			"source": "",
+			"type": "instagram",
+			"embed": true,
+			"title": "Yuanmou"
+		},
+		{
+			"id": "246",
+			"text": "Yunnan [云南] – literally Cloud [云] South [南] in Chinese – is a region in western China with the most spectacular terrains. At an average of 2,000m above sea level, locals believe that this is the closest anyone could get to the skies. It is good to know the elevation of these major places before planning a trip so",
+			"src": "https://somedaywewillseetheworld.files.wordpress.com/2019/10/dali-02.jpg?h=200&crop=1",
+			"source": "",
+			"type": "url",
+			"embed": false,
+			"title": "Yunnan [云南]",
+			"url": "https://somedaywewillseetheworld.wordpress.com/?p=246"
+		},
+		{
+			"id": "26",
+			"src": "",
+			"source": "",
+			"type": "url",
+			"embed": false,
+			"title": "The Last Refuge",
+			"url": "\"Tibet seemed too vast and inaccessible and strange for anyone to possess it. It looked wonderful to me, like the last place on Earth; like a polar ice cap, but emptier.\""
+		},
+		{
+			"id": "34",
+			"text": "Sichuan Giant Panda Sanctuaries, home to more than 30% of the world's pandas which are classed as highly endangered, covers 924,500 ha with seven nature reserves and nine scenic parks in the Qionglai and Jiajin  ... <small>[image from whc.unesco.org]</small>",
+			"src": "https://whc.unesco.org/uploads/thumbs/site_1213_0001-1200-630-20090928160826.jpg",
+			"source": "",
+			"type": "url",
+			"embed": false,
+			"title": "Sichuan Giant Panda Sanctuaries - Wolong, Mt Siguniang and Jiajin Mountains",
+			"url": "https://whc.unesco.org/en/list/1213/"
+		},
+		{
+			"id": "36",
+			"text": "<small>[from en.wikipedia.org]:</small> The Leshan Giant Buddha is a 71-meter (233 ft) tall stone statue, built between 713 and 803. It is carved out of a cliff face of Cretaceous red bed sandstones that lies at the confluence of the Min River and Dadu River in the southern part of Sichuan Province in China, near the city of Leshan. The stone sculpture faces Mount Emei, with the rivers flowing below its feet. It is the largest and tallest stone Buddha statue in the world and it is by far the tallest pre-modern statue in the world. It is over 4 kilometers (2.5 mi) from the Wuyou Temple.",
+			"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Leshan_giant_buddha.jpg/330px-Leshan_giant_buddha.jpg",
+			"source": "",
+			"type": "url",
+			"embed": false,
+			"title": "Leshan Giant Buddha",
+			"url": "https://en.wikipedia.org/wiki/Leshan_Giant_Buddha"
+		},
+		{
+			"id": "38",
+			"text": "Looking for things to do in bustling Chongqing? I recommend checking out the oasis of calm known as Luohan Temple. Come read and see why you should go! <small>[image from My Favourite Lens]</small>",
+			"src": "https://www.myfavouritelens.com/wp-content/uploads/2015/12/chinese-temple-candles.jpg",
+			"source": "",
+			"type": "url",
+			"embed": false,
+			"title": "Visiting Chongqing's Luohan Temple [F.Zuiko 38mm F1.8]",
+			"url": "https://www.myfavouritelens.com/luohan-temple-chongqing/"
+		},
+		{
+			"id": "75",
+			"text": "Chuxiong [楚雄] was an impromptu stop along the way before we made our way to Dali [大理] and we had the most unexpected experiences… It is the simplest of town with not many tourists and we spent the day doing what the locals do. We enjoyed watching the Yi people, dressed in their traditional costumes,",
+			"src": "https://somedaywewillseetheworld.files.wordpress.com/2019/10/c360_2014-11-28-09-57-04-810-1.jpg?h=200&crop=1",
+			"source": "",
+			"type": "url",
+			"embed": false,
+			"title": "Chuxiong [楚雄]",
+			"url": "https://somedaywewillseetheworld.wordpress.com/?p=75"
+		}
+	],
+	"note": "n/a"
+}

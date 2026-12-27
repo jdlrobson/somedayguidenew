@@ -1,0 +1,225 @@
+{
+	"seenL": 1,
+	"seen": 1,
+	"places": {
+		"Shanghai": {
+			"climate": [
+				{
+					"heading": "Jan",
+					"precipitation": 51,
+					"high": 8,
+					"low": 1
+				},
+				{
+					"heading": "Feb",
+					"precipitation": 57,
+					"high": 9,
+					"low": 2
+				},
+				{
+					"heading": "Mar",
+					"precipitation": 99,
+					"high": 13,
+					"low": 6
+				},
+				{
+					"heading": "Apr",
+					"precipitation": 89,
+					"high": 19,
+					"low": 11
+				},
+				{
+					"heading": "May",
+					"precipitation": 102,
+					"high": 24,
+					"low": 16
+				},
+				{
+					"heading": "Jun",
+					"precipitation": 170,
+					"high": 28,
+					"low": 21
+				},
+				{
+					"heading": "Jul",
+					"precipitation": 156,
+					"high": 32,
+					"low": 25
+				},
+				{
+					"heading": "Aug",
+					"precipitation": 158,
+					"high": 31,
+					"low": 25
+				},
+				{
+					"heading": "Sep",
+					"precipitation": 137,
+					"high": 27,
+					"low": 21
+				},
+				{
+					"heading": "Oct",
+					"precipitation": 63,
+					"high": 23,
+					"low": 15
+				},
+				{
+					"heading": "Nov",
+					"precipitation": 46,
+					"high": 17,
+					"low": 9
+				},
+				{
+					"heading": "Dec",
+					"precipitation": 37,
+					"high": 11,
+					"low": 3
+				}
+			],
+			"lat": 31.22861111,
+			"lon": 121.47472222
+		},
+		"Shandong": {},
+		"Jiangsu": {},
+		"Anhui": {},
+		"Zhejiang": {},
+		"Jiangxi": {},
+		"Fujian": {},
+		"Hangzhou": {},
+		"Nanjing": {}
+	},
+	"snippets": [
+		{
+			"id": "10",
+			"src": "https://www.instagram.com/p/5SEf85s2GF",
+			"source": "",
+			"type": "instagram",
+			"embed": true,
+			"title": "Shanghai speakeasy"
+		},
+		{
+			"id": "1013",
+			"text": "Jetlagged, I tell Linzy I need a coffee. She takes me to what used to be an abattoir – an interesting place called 1933 Old Millfun. Now it's a trendy mall. The only cafe appears to have dogs – some kind of puppy cafe. I notice one of the dogs is actually a pig and",
+			"src": "https://somedaywewillseetheworld.files.wordpress.com/2019/10/2015-07-09-19.01.39.jpeg?h=200&crop=1",
+			"source": "",
+			"type": "url",
+			"embed": false,
+			"title": "Surprising Shanghai – drinks in books and pigs in cafes",
+			"url": "https://somedaywewillseetheworld.wordpress.com/?p=1013"
+		},
+		{
+			"id": "11",
+			"src": "https://www.instagram.com/p/5SEXy6M2F4",
+			"source": "",
+			"type": "instagram",
+			"embed": true,
+			"title": "Shanghai Movie Studio"
+		},
+		{
+			"id": "12",
+			"src": "https://www.instagram.com/p/5QlUoZs2He",
+			"source": "",
+			"type": "instagram",
+			"embed": true,
+			"title": "Early morning stroll"
+		},
+		{
+			"id": "13",
+			"src": "https://www.instagram.com/p/5M1izLM2Es",
+			"source": "",
+			"type": "instagram",
+			"embed": true,
+			"title": "Water calligraphy"
+		},
+		{
+			"id": "1789",
+			"text": "What do you do when your city is under shelter-in-place order? Grow emergency bean sprouts?Attempt to draw?Spread positivity in the neighbourhood? Been there, done that? How about, jumping into the past? Click onto a random folder of old travel images and let your memory run, backwards. It was the summer of 2015. Jon came to",
+			"src": "https://somedaywewillseetheworld.wordpress.com/wp-content/uploads/2020/05/img_4242b.jpg",
+			"source": "",
+			"type": "url",
+			"embed": false,
+			"title": "The Mount Mogan Green [I]",
+			"url": "https://somedaywewillseetheworld.wordpress.com/2020/05/25/the-mount-mogan-green-i/"
+		},
+		{
+			"id": "1802",
+			"text": "As we descended from the villa, we followed the true residents of Mount Mogan, who kindly led us to the waterfall. That was years before we knew about iNaturalist – a time where a beetle is a beetle (to us), with no name of its genus or subspecies. I knew Jon is a lover of",
+			"src": "https://somedaywewillseetheworld.wordpress.com/wp-content/uploads/2020/05/img_4433.jpg",
+			"source": "",
+			"type": "url",
+			"embed": false,
+			"title": "The Mount Mogan Green [II]",
+			"url": "https://somedaywewillseetheworld.wordpress.com/2020/05/26/the-mount-mogan-green-ii/"
+		},
+		{
+			"id": "23",
+			"src": "https://www.instagram.com/p/5VA9axs2Mk",
+			"source": "",
+			"type": "instagram",
+			"embed": true,
+			"title": "The world's fastest train"
+		},
+		{
+			"id": "24",
+			"src": "https://www.instagram.com/p/5Hu81IM2Gs/",
+			"source": "",
+			"type": "instagram",
+			"embed": true,
+			"title": "Pig Cafe in Shanghai"
+		},
+		{
+			"id": "25",
+			"src": "https://www.instagram.com/p/Bu8IB04D-iU",
+			"source": "",
+			"type": "instagram",
+			"embed": true,
+			"title": "Shanghai Press Check"
+		},
+		{
+			"id": "29",
+			"src": "https://www.instagram.com/p/5VN_R_s2LQ",
+			"source": "",
+			"type": "instagram",
+			"embed": true,
+			"title": "bamboo forest"
+		},
+		{
+			"id": "31",
+			"text": "<small>[from en.wikipedia.org]:</small> Gulangyu, Gulang or Kulangsu is a pedestrian-only island off the coast of Xiamen, Fujian Province in southeastern China. A UNESCO World Cultural Heritage Site, the island is about 2 km2 (0.77 sq mi) in area, and is reached by an 8-minute ferry ride from downtown Xiamen. Although only about 20,000 people live on the island, Gulangyu is a major domestic tourist destination, attracting more than 10 million visitors per year, and making it one of China's most visited tourist attractions. Gulangyu not only bans cars, but also bicycles. The only vehicles permitted are small electric buggies and electric government service vehicles.",
+			"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/%E9%BC%93%E6%B5%AA%E5%B1%BF_-_panoramio.jpg/320px-%E9%BC%93%E6%B5%AA%E5%B1%BF_-_panoramio.jpg",
+			"source": "",
+			"type": "url",
+			"embed": false,
+			"title": "Gulangyu",
+			"url": "https://en.wikipedia.org/wiki/Gulangyu"
+		},
+		{
+			"id": "37",
+			"text": "<small>[from en.wikipedia.org]:</small> Hongcun is a village in Hongcun Town, Yi County, Huangshan City in the historical Huizhou region of southern Anhui Province, China, near the southwest slope of Mount Huangshan.",
+			"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Yixian_Hongcun_2016.09.09_17-27-03.jpg/330px-Yixian_Hongcun_2016.09.09_17-27-03.jpg",
+			"source": "",
+			"type": "url",
+			"embed": false,
+			"title": "Hongcun",
+			"url": "https://en.wikipedia.org/wiki/Hongcun"
+		},
+		{
+			"id": "8",
+			"src": "https://www.instagram.com/p/Bs57jTXDtDW",
+			"source": "",
+			"type": "instagram",
+			"embed": true,
+			"title": "Studying in Shanghai"
+		},
+		{
+			"id": "9",
+			"src": "https://www.instagram.com/p/5Vfd4Is2B8/",
+			"source": "",
+			"type": "instagram",
+			"embed": true,
+			"title": "Slaughterhouse in Shanghai"
+		}
+	],
+	"note": "n/a"
+}
