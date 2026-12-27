@@ -39,22 +39,38 @@ const importClimateWikivoyage = ( data, usesImperial = false ) => {
         .map((table)=>table.querySelector('.infobox'))[ 0 ];
     //console.log(climateTable.outerHTML);
     if ( climateTable ) {
+        const isMetricTable = /temperatures in °C/.test( climateTable.textContent );
+        const convert = usesImperial && !isMetricTable;
         const tableRow = Array.from(
             climateTable.querySelectorAll('tr')
         ).filter((row) => row && !row.querySelector( 'th' ) && row.querySelectorAll('td div [style]').length );
         return Array.from( tableRow[0].querySelectorAll( 'td' ) )
             .filter((col) => !!col.querySelector( 'div[style]' ))
             .map( ( col ) => {
-                const data = Array.from(col.querySelectorAll( 'div > div' )).map((d) => d.textContent).filter((d) => d.trim()).map(
-                    (s) => s.replace(/[−]/, '-')
-                );
-                const low = parseFloat( data[3], 10 );
-                const high = parseFloat( data[2], 10 );
-                const precipitation = parseFloat( data[1], 10 );
+                let precipitation;
+                let high;
+                let low;
+                Array.from( col.querySelectorAll( 'div > div' ) ).forEach( ( d ) => {
+                    const text = d.textContent.trim().replace( /[−]/, '-' );
+                    if ( !text ) {
+                        return;
+                    }
+                    const value = parseFloat( text, 10 );
+                    const style = d.getAttribute( 'style' ) || '';
+                    if ( ( d.getAttribute( 'class' ) || '' ).includes( 'climate-red' ) ) {
+                        if ( high === undefined ) {
+                            high = value;
+                        } else {
+                            low = value;
+                        }
+                    } else if ( style.includes( 'climate-table-precipitation' ) ) {
+                        precipitation = value;
+                    }
+                } );
                 return {
-                    precipitation: usesImperial ? fromInchesToMm( precipitation ) : precipitation,
-                    low: usesImperial ? fromFahrenheitToCelcius( low ) : low,
-                    high: usesImperial ? fromFahrenheitToCelcius( high ) : high
+                    precipitation: convert ? fromInchesToMm( precipitation ) : precipitation,
+                    low: convert ? fromFahrenheitToCelcius( low ) : low,
+                    high: convert ? fromFahrenheitToCelcius( high ) : high
                 };
             });
     }

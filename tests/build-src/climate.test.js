@@ -2,6 +2,7 @@ import SLC from './fixtures/SLC.json';
 import Utqiagvik from './fixtures/Utqiagvik.json';
 import ArizonaCities from './fixtures/ArizonaCities.json';
 import CaliCities from './fixtures/CaliforniaCities.json';
+import Zhengzhou from './fixtures/Zhengzhou.json';
 
 import {
     importClimateWikivoyage,
@@ -124,6 +125,17 @@ describe( 'calculateRegionClimate', () => {
                 high: -20.6,
                 low: -27.8,
                 precipitation: 2.5
+            }
+        );
+    } );
+    test( 'it can handle missing snow', () => {
+        expect(
+            importClimateWikivoyage(Zhengzhou, false)[0]
+        ).toStrictEqual(
+            {
+                high: 6,
+                low: -3,
+                precipitation: 10
             }
         );
     } );
