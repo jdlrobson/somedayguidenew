@@ -1,0 +1,5 @@
+https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Hvannadalshnjukur-Vatnajokull_National_Park.JPG/330px-Hvannadalshnjukur-Vatnajokull_National_Park.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+Vatnajökull National Park
+https://en.wikipedia.org/wiki/Vatnaj%C3%B6kull_National_Park
+<small>[from en.wikipedia.org]:</small> Vatnajökull National Park is one of three national parks in Iceland, and is the largest one. It encompasses all of Vatnajökull glacier and extensive surrounding areas. These include the national parks previously existing at Skaftafell in the southwest and Jökulsárgljúfur in the north.
+<location lat="64.5" lon="-17"></location>

@@ -1137,21 +1137,9 @@
 			"lat": 9.73,
 			"lon": 100.04
 		},
-		"Laos": {
-			"lat": 18.2,
-			"lon": 104
-		},
-		"Vietnam": {
-			"lat": 16,
-			"lon": 108
-		},
-		"Indonesia": {
-			"lat": -2,
-			"lon": 118
-		},
-		"Australia": {
-			"lat": -28,
-			"lon": 137
-		}
+		"Laos": {},
+		"Vietnam": {},
+		"Indonesia": {},
+		"Australia": {}
 	}
 }

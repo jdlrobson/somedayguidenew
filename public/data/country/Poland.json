@@ -40,6 +40,56 @@
 			"embed": false,
 			"title": "Wawel Castle",
 			"url": "https://en.wikipedia.org/wiki/Wawel_Castle"
+		},
+		{
+			"id": "5",
+			"text": "<small>[from en.wikipedia.org]:</small> Białowieża National Park is a national park in Podlaskie Voivodeship, in Eastern Poland adjacent to the border with Belarus. The total area of the park is 105.2 square kilometres (40.6 sq mi). It is located 62 km (39 mi) southeast of Białystok (Poland). It is known for the protection of the best preserved part of the Białowieża Forest, Europe's last temperate primaeval forest fragment that once allegedly stretched across the European Plain. It is home to the world's largest population of European bison, the continent's heaviest land animal, as well as wild boar, Eurasian Elk, Eurasian wolf, and Eurasian lynx.",
+			"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Bialowieza_National_Park_in_Poland0029.JPG/330px-Bialowieza_National_Park_in_Poland0029.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+			"source": "",
+			"type": "url",
+			"embed": false,
+			"title": "Białowieża National Park",
+			"url": "https://en.wikipedia.org/wiki/Bia%C5%82owie%C5%BCa_National_Park"
+		},
+		{
+			"id": "6",
+			"text": "<small>[from en.wikipedia.org]:</small> Tuchola Forest National Park is a national park in Poland, created on 1 July 1996. It covers an area of 46.13 square kilometres (17.81 sq mi) of forests, lakes, meadows and peatlands. The park is in the northern part of Poland, in Chojnice County in Pomeranian Voivodeship, in the heart of the Tuchola Forest, the largest woodland in Poland. It is surrounded by a larger protected area called Zaborski Landscape Park. The park forms the core of the Tuchola Forest Biosphere Reserve, designated by UNESCO in 2010.",
+			"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Wielkie_Gacno_Lake_%286%29.jpg/330px-Wielkie_Gacno_Lake_%286%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+			"source": "",
+			"type": "url",
+			"embed": false,
+			"title": "Tuchola Forest National Park",
+			"url": "https://en.wikipedia.org/wiki/Tuchola_Forest_National_Park"
+		},
+		{
+			"id": "7",
+			"text": "<small>[from en.wikipedia.org]:</small> Giant Mountains National Park is a National Park in the Giant Mountains in the Sudetes in southwestern Poland, along the border with the Czech Republic.",
+			"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Krkonose_Karkonosze_Biosphere_Reserve%2C_Czech_Republic_Poland_%2813%29.jpg/330px-Krkonose_Karkonosze_Biosphere_Reserve%2C_Czech_Republic_Poland_%2813%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+			"source": "",
+			"type": "url",
+			"embed": false,
+			"title": "Giant Mountains National Park",
+			"url": "https://en.wikipedia.org/wiki/Giant_Mountains_National_Park"
+		},
+		{
+			"id": "8",
+			"text": "<small>[from en.wikipedia.org]:</small> Wielkopolska National Park, also known as Wielkopolski National Park or Greater Poland National Park or the National Park of Greater Poland, is a National Park within the Wielkopolska region of west-central Poland, about 15 km (9 mi) south of the regional capital, Poznań. It gets its unique nature from post-glacial lakes surrounded by dense forests. Together with its protective zone, it includes part of the Poznań Lakeland and parts of Poznań's Warta Gorge.",
+			"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/G%C3%B3reckie.jpg/330px-G%C3%B3reckie.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+			"source": "",
+			"type": "url",
+			"embed": false,
+			"title": "Wielkopolska National Park",
+			"url": "https://en.wikipedia.org/wiki/Wielkopolska_National_Park"
+		},
+		{
+			"id": "9",
+			"text": "<small>[from en.wikipedia.org]:</small> The Slovincian National Park is a national park in Pomeranian Voivodeship, northern Poland. It is situated on the Baltic coast, between Łeba and Rowy. The northern boundary of the park consists of 32.5 kilometres (20.2 mi) of coastline.",
+			"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/SlowinskiNationalParkPL.jpg/330px-SlowinskiNationalParkPL.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+			"source": "",
+			"type": "url",
+			"embed": false,
+			"title": "Slovincian National Park",
+			"url": "https://en.wikipedia.org/wiki/Slovincian_National_Park"
 		}
 	],
 	"places": {
@@ -745,21 +795,9 @@
 			"lat": 51.11,
 			"lon": 17.0325
 		},
-		"Białowieża National Park": {
-			"lat": 52.6667,
-			"lon": 23.8333
-		},
-		"Bory Tucholskie National Park": {
-			"lat": 53.8225,
-			"lon": 17.914444
-		},
 		"Kalwaria Zebrzydowska": {
 			"lat": 49.8667,
 			"lon": 19.6833
-		},
-		"Karkonosze National Park": {
-			"lat": 50.7667,
-			"lon": 15.65
 		},
 		"Malbork": {
 			"lat": 54.0333333,
@@ -768,14 +806,6 @@
 		"Wieliczka": {
 			"lat": 49.989444,
 			"lon": 20.066111
-		},
-		"Wielkopolski National Park": {
-			"lat": 52.2702,
-			"lon": 16.79289
-		},
-		"Slowinski National Park": {
-			"lat": 54.7032,
-			"lon": 17.3069
 		},
 		"Łeba": {
 			"lat": 54.7833333,

@@ -1,0 +1,5 @@
+https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Wielkie_Gacno_Lake_%286%29.jpg/330px-Wielkie_Gacno_Lake_%286%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+Tuchola Forest National Park
+https://en.wikipedia.org/wiki/Tuchola_Forest_National_Park
+<small>[from en.wikipedia.org]:</small> Tuchola Forest National Park is a national park in Poland, created on 1 July 1996. It covers an area of 46.13 square kilometres (17.81 sq mi) of forests, lakes, meadows and peatlands. The park is in the northern part of Poland, in Chojnice County in Pomeranian Voivodeship, in the heart of the Tuchola Forest, the largest woodland in Poland. It is surrounded by a larger protected area called Zaborski Landscape Park. The park forms the core of the Tuchola Forest Biosphere Reserve, designated by UNESCO in 2010.
+<location lat="53.4358" lon="17.303"></location>

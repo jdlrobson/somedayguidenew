@@ -40,6 +40,46 @@
 			"embed": false,
 			"title": "Northern Lights",
 			"url": "https://www.visiticeland.com/article/northern-lights-in-iceland/"
+		},
+		{
+			"id": "5",
+			"text": "<small>[from en.wikipedia.org]:</small> The Blue Lagoon is a geothermal spa in southwestern Iceland. The spa is located in a lava field 5 km (3.1 mi) from Grindavík and in front of Mount Þorbjörn on the Reykjanes Peninsula, in a location favourable for geothermal power, and is supplied by water used in the nearby Svartsengi geothermal power station. The Blue Lagoon is approximately 20 km (12 mi) from Keflavík International Airport, and is one of the most visited tourist attractions in Iceland.",
+			"src": "https://thumb.wikimedia.org/wikipedia/en/thumb/0/00/Blue_Lagoon_Main_Building.JPG/330px-Blue_Lagoon_Main_Building.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+			"source": "",
+			"type": "url",
+			"embed": false,
+			"title": "Blue Lagoon (geothermal spa)",
+			"url": "https://en.wikipedia.org/wiki/Blue_Lagoon_(geothermal_spa)"
+		},
+		{
+			"id": "6",
+			"text": "<small>[from en.wikipedia.org]:</small> Snæfellsjökull is a 700,000-year-old glacier-capped stratovolcano in western Iceland. It is situated on the westernmost part of the Snæfellsnes peninsula. Sometimes it may be seen from the city of Reykjavík over Faxa Bay, at a distance of 120 km (75 mi).",
+			"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Sn%C3%A6fellsj%C3%B6kull_in_the_Morning_%287622876302%29_%28cropped%29.jpg/330px-Sn%C3%A6fellsj%C3%B6kull_in_the_Morning_%287622876302%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+			"source": "",
+			"type": "url",
+			"embed": false,
+			"title": "Snæfellsjökull",
+			"url": "https://en.wikipedia.org/wiki/Sn%C3%A6fellsj%C3%B6kull"
+		},
+		{
+			"id": "7",
+			"text": "<small>[from en.wikipedia.org]:</small> Vatnajökull National Park is one of three national parks in Iceland, and is the largest one. It encompasses all of Vatnajökull glacier and extensive surrounding areas. These include the national parks previously existing at Skaftafell in the southwest and Jökulsárgljúfur in the north.",
+			"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Hvannadalshnjukur-Vatnajokull_National_Park.JPG/330px-Hvannadalshnjukur-Vatnajokull_National_Park.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+			"source": "",
+			"type": "url",
+			"embed": false,
+			"title": "Vatnajökull National Park",
+			"url": "https://en.wikipedia.org/wiki/Vatnaj%C3%B6kull_National_Park"
+		},
+		{
+			"id": "8",
+			"text": "<small>[from en.wikipedia.org]:</small> Þingvellir was the site of the Alþing, the annual parliament of Iceland from the year 930 until the last session held at Þingvellir in 1798. Since 1881, the parliament has been located within Alþingishúsið in Iceland's capital, Reykjavík.",
+			"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/%C3%9Eingvellir_from_the_information_centre.JPG/330px-%C3%9Eingvellir_from_the_information_centre.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+			"source": "",
+			"type": "url",
+			"embed": false,
+			"title": "Þingvellir",
+			"url": "https://en.wikipedia.org/wiki/%C3%9Eingvellir"
 		}
 	],
 	"places": {
@@ -522,22 +562,6 @@
 		"Stykkishólmur": {
 			"lat": 65.0833,
 			"lon": -22.7333
-		},
-		"Þingvellir National Park": {
-			"lat": 64.2581,
-			"lon": -21.125
-		},
-		"Vatnajökull National Park": {
-			"lat": 64.5,
-			"lon": -17
-		},
-		"Snæfellsjökull National Park": {
-			"lat": 64.8,
-			"lon": -23.7833
-		},
-		"Blue Lagoon": {
-			"lat": 63.87973,
-			"lon": -22.44374
 		},
 		"Mývatn": {
 			"lat": 65.6,

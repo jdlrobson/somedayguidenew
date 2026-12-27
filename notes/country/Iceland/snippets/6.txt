@@ -1,0 +1,5 @@
+https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Sn%C3%A6fellsj%C3%B6kull_in_the_Morning_%287622876302%29_%28cropped%29.jpg/330px-Sn%C3%A6fellsj%C3%B6kull_in_the_Morning_%287622876302%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+Snæfellsjökull
+https://en.wikipedia.org/wiki/Sn%C3%A6fellsj%C3%B6kull
+<small>[from en.wikipedia.org]:</small> Snæfellsjökull is a 700,000-year-old glacier-capped stratovolcano in western Iceland. It is situated on the westernmost part of the Snæfellsnes peninsula. Sometimes it may be seen from the city of Reykjavík over Faxa Bay, at a distance of 120 km (75 mi).
+<location lat="64.8" lon="-23.78333333"></location>

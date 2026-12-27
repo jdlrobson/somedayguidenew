@@ -1,0 +1,5 @@
+https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Bialowieza_National_Park_in_Poland0029.JPG/330px-Bialowieza_National_Park_in_Poland0029.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+Białowieża National Park
+https://en.wikipedia.org/wiki/Bia%C5%82owie%C5%BCa_National_Park
+<small>[from en.wikipedia.org]:</small> Białowieża National Park is a national park in Podlaskie Voivodeship, in Eastern Poland adjacent to the border with Belarus. The total area of the park is 105.2 square kilometres (40.6 sq mi). It is located 62 km (39 mi) southeast of Białystok (Poland). It is known for the protection of the best preserved part of the Białowieża Forest, Europe's last temperate primaeval forest fragment that once allegedly stretched across the European Plain. It is home to the world's largest population of European bison, the continent's heaviest land animal, as well as wild boar, Eurasian Elk, Eurasian wolf, and Eurasian lynx.
+<location lat="52.75212778" lon="23.87912778"></location>

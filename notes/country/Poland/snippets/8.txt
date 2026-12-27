@@ -1,0 +1,5 @@
+https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/G%C3%B3reckie.jpg/330px-G%C3%B3reckie.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+Wielkopolska National Park
+https://en.wikipedia.org/wiki/Wielkopolska_National_Park
+<small>[from en.wikipedia.org]:</small> Wielkopolska National Park, also known as Wielkopolski National Park or Greater Poland National Park or the National Park of Greater Poland, is a National Park within the Wielkopolska region of west-central Poland, about 15 km (9 mi) south of the regional capital, Poznań. It gets its unique nature from post-glacial lakes surrounded by dense forests. Together with its protective zone, it includes part of the Poznań Lakeland and parts of Poznań's Warta Gorge.
+<location lat="52.26666667" lon="16.78333333"></location>

@@ -1,0 +1,5 @@
+https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Krkonose_Karkonosze_Biosphere_Reserve%2C_Czech_Republic_Poland_%2813%29.jpg/330px-Krkonose_Karkonosze_Biosphere_Reserve%2C_Czech_Republic_Poland_%2813%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+Giant Mountains National Park
+https://en.wikipedia.org/wiki/Giant_Mountains_National_Park
+<small>[from en.wikipedia.org]:</small> Giant Mountains National Park is a National Park in the Giant Mountains in the Sudetes in southwestern Poland, along the border with the Czech Republic.
+<location lat="50.76666667" lon="15.65"></location>
