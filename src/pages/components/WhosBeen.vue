@@ -1,5 +1,5 @@
 <script setup>
-import { ref } from 'vue'
+import { computed } from 'vue'
 import Note from './Note.vue';
 import Face from './Face.vue';
 const props = defineProps({
@@ -7,13 +7,12 @@ const props = defineProps({
     seen: Number,
     useBoolean: Boolean
 });
-const getOpacity = ( seen ) => seen ? '' : 'opacity: 0.5'
-
+const getOpacity = ( seen ) => seen ? '' : 'opacity: 0.5';
 const getStatus = ( seen ) => seen === 1 ? 'yes' : 'no';
 const getCount = ( seen ) => `#${seen || '??'}`;
-const getCaption = ( seen, useBoolean ) => useBoolean ? getStatus( seen ) : getCount( seen );
-const msgLinz = ref( getCaption( props.seenL, props.useBoolean ) );
-const msgJon = ref( getCaption( props.seen, props.useBoolean ) );
+const getCaption = ( s, useBoolean ) => useBoolean ? getStatus( s ) : getCount( s );
+const msgLinz = computed( () => getCaption( props.seenL, props.useBoolean ) );
+const msgJon = computed( () => getCaption( props.seen, props.useBoolean ) );
 </script>
 
 <template>  

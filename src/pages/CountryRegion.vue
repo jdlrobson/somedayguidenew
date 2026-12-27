@@ -86,7 +86,8 @@ const countryUrl = `/country/${countryName}`;
                 Noteworthy places in {{ regionName }}, <RouterLink :to="countryUrl">{{ countryName }}</RouterLink> that we've been or bookmarked for later.
             </note>
             <StoryBoard>
-                <WhosBeen :seenL="currentRegion.seenL" :seen="currentRegion.seen" :use-boolean="true"></WhosBeen>
+                <WhosBeen :seenL="currentRegion.seenL" :seen="currentRegion.seen"
+                    :use-boolean="true"></WhosBeen>
                 <note>
                     <Map v-if="mapReady"
                         :places="destinationCoordinates"

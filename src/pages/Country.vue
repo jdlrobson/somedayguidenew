@@ -75,6 +75,15 @@ onMounted(() => {
 })
 
 const wikivoyageTitle = country.value.wikivoyageTitle || country.value.title;
+const getThumbnail = ( n ) => {
+    if ( countries[n] ) {
+        return ountries[n].thumbnail;
+    } else if ( regionsData[n] ) {
+        return regionsData[n].thumbnail;
+    } else {
+        return '';
+    }
+}
 </script>
 <template>
     <div class="page-country">
@@ -86,7 +95,8 @@ const wikivoyageTitle = country.value.wikivoyageTitle || country.value.title;
                 <RouterLink to="/#search">find another country</RouterLink>
             </note>
             <StoryBoard>
-                <WhosBeen :seen="country.seen" :seenL="country.seenL"></WhosBeen>
+                <WhosBeen :seen="country.seen" :seenL="country.seenL"
+                    :use-boolean="country.UN === false"></WhosBeen>
                 <note>
                     <Map v-if="mapReady"
                         :places="destinationCoordinates"
@@ -99,7 +109,7 @@ const wikivoyageTitle = country.value.wikivoyageTitle || country.value.title;
                         <ImageCircle v-for="n in country.neighbors"
                             :href="countries[n] ? `/country/${n}` : `/region/${n}`"
                             size="small"
-                            :src="countries[n] ? countries[n].thumbnail : regionsData[n].thumbnail">
+                            :src="getThumbnail(n)">
                             {{ n }}
                         </ImageCircle>
                     </div>
