@@ -1,9 +1,135 @@
 {
 	"note": "<p>n/a</p>\n",
 	"places": {
-		"Taipei": {},
+		"Taipei": {
+			"climate": [
+				{
+					"precipitation": 94,
+					"low": 14,
+					"high": 20
+				},
+				{
+					"precipitation": 102,
+					"low": 15,
+					"high": 21
+				},
+				{
+					"precipitation": 108,
+					"low": 16,
+					"high": 23
+				},
+				{
+					"precipitation": 101,
+					"low": 19,
+					"high": 27
+				},
+				{
+					"precipitation": 225,
+					"low": 23,
+					"high": 30
+				},
+				{
+					"precipitation": 235,
+					"low": 25,
+					"high": 33
+				},
+				{
+					"precipitation": 214,
+					"low": 27,
+					"high": 35
+				},
+				{
+					"precipitation": 237,
+					"low": 27,
+					"high": 34
+				},
+				{
+					"precipitation": 237,
+					"low": 25,
+					"high": 32
+				},
+				{
+					"precipitation": 163,
+					"low": 23,
+					"high": 28
+				},
+				{
+					"precipitation": 89,
+					"low": 20,
+					"high": 25
+				},
+				{
+					"precipitation": 97,
+					"low": 16,
+					"high": 21
+				}
+			]
+		},
 		"Hualien": {},
-		"Kaohsiung": {}
+		"Kaohsiung": {
+			"climate": [
+				{
+					"precipitation": 19,
+					"low": 16,
+					"high": 24
+				},
+				{
+					"precipitation": 18,
+					"low": 17,
+					"high": 25
+				},
+				{
+					"precipitation": 32,
+					"low": 20,
+					"high": 27
+				},
+				{
+					"precipitation": 68,
+					"low": 23,
+					"high": 29
+				},
+				{
+					"precipitation": 202,
+					"low": 25,
+					"high": 31
+				},
+				{
+					"precipitation": 416,
+					"low": 26,
+					"high": 32
+				},
+				{
+					"precipitation": 377,
+					"low": 27,
+					"high": 33
+				},
+				{
+					"precipitation": 512,
+					"low": 26,
+					"high": 32
+				},
+				{
+					"precipitation": 225,
+					"low": 26,
+					"high": 32
+				},
+				{
+					"precipitation": 53,
+					"low": 24,
+					"high": 30
+				},
+				{
+					"precipitation": 26,
+					"low": 22,
+					"high": 28
+				},
+				{
+					"precipitation": 19,
+					"low": 18,
+					"high": 25
+				}
+			]
+		}
 	},
 	"snippets": []
 }
