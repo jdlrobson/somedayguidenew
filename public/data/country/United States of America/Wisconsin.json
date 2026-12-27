@@ -2,7 +2,70 @@
 	"seenL": 0,
 	"seen": 0,
 	"places": {
-		"Milwaukee": {}
+		"Milwaukee": {
+			"climate": [
+				{
+					"precipitation": 45.7,
+					"low": -8.3,
+					"high": -0.6
+				},
+				{
+					"precipitation": 43.2,
+					"low": -6.7,
+					"high": 1.1
+				},
+				{
+					"precipitation": 55.9,
+					"low": -1.7,
+					"high": 6.7
+				},
+				{
+					"precipitation": 99.1,
+					"low": 3.3,
+					"high": 12.8
+				},
+				{
+					"precipitation": 88.9,
+					"low": 8.9,
+					"high": 19.4
+				},
+				{
+					"precipitation": 111.8,
+					"low": 14.4,
+					"high": 25
+				},
+				{
+					"precipitation": 86.4,
+					"low": 18.3,
+					"high": 27.8
+				},
+				{
+					"precipitation": 94,
+					"low": 17.8,
+					"high": 26.7
+				},
+				{
+					"precipitation": 81.3,
+					"low": 13.3,
+					"high": 23.3
+				},
+				{
+					"precipitation": 71.1,
+					"low": 7.2,
+					"high": 16.1
+				},
+				{
+					"precipitation": 55.9,
+					"low": 0.6,
+					"high": 8.9
+				},
+				{
+					"precipitation": 48.3,
+					"low": -5,
+					"high": 2.2
+				}
+			]
+		}
 	},
 	"snippets": [],
 	"note": "n/a",

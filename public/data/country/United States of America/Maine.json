@@ -2,7 +2,70 @@
 	"seenL": 0,
 	"seen": 0,
 	"places": {
-		"Portland (Maine)": {},
+		"Portland (Maine)": {
+			"climate": [
+				{
+					"precipitation": 3.5,
+					"low": 32,
+					"high": 16
+				},
+				{
+					"precipitation": 3.5,
+					"low": 35,
+					"high": 17
+				},
+				{
+					"precipitation": 4.1,
+					"low": 42,
+					"high": 26
+				},
+				{
+					"precipitation": 4.4,
+					"low": 54,
+					"high": 35
+				},
+				{
+					"precipitation": 3.7,
+					"low": 64,
+					"high": 46
+				},
+				{
+					"precipitation": 4.2,
+					"low": 74,
+					"high": 55
+				},
+				{
+					"precipitation": 3.4,
+					"low": 80,
+					"high": 61
+				},
+				{
+					"precipitation": 3.6,
+					"low": 79,
+					"high": 60
+				},
+				{
+					"precipitation": 3.8,
+					"low": 71,
+					"high": 52
+				},
+				{
+					"precipitation": 5.3,
+					"low": 60,
+					"high": 41
+				},
+				{
+					"precipitation": 4.3,
+					"low": 48,
+					"high": 32
+				},
+				{
+					"precipitation": 4.5,
+					"low": 38,
+					"high": 22
+				}
+			]
+		},
 		"Bangor (Maine)": {}
 	},
 	"snippets": [],

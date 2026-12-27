@@ -2,7 +2,70 @@
 	"seenL": 0,
 	"seen": 0,
 	"places": {
-		"Charleston (West Virginia)": {}
+		"Charleston (West Virginia)": {
+			"climate": [
+				{
+					"precipitation": 83.8,
+					"low": 6.7,
+					"high": -3.3
+				},
+				{
+					"precipitation": 86.4,
+					"low": 8.9,
+					"high": -1.7
+				},
+				{
+					"precipitation": 104.1,
+					"low": 13.9,
+					"high": 1.7
+				},
+				{
+					"precipitation": 91.4,
+					"low": 20.6,
+					"high": 7.2
+				},
+				{
+					"precipitation": 124.5,
+					"low": 24.4,
+					"high": 11.7
+				},
+				{
+					"precipitation": 119.4,
+					"low": 28.3,
+					"high": 16.7
+				},
+				{
+					"precipitation": 137.2,
+					"low": 30,
+					"high": 18.9
+				},
+				{
+					"precipitation": 96.5,
+					"low": 29.4,
+					"high": 17.8
+				},
+				{
+					"precipitation": 88.9,
+					"low": 26.7,
+					"high": 13.9
+				},
+				{
+					"precipitation": 73.7,
+					"low": 20.6,
+					"high": 7.2
+				},
+				{
+					"precipitation": 81.3,
+					"low": 13.9,
+					"high": 2.2
+				},
+				{
+					"precipitation": 91.4,
+					"low": 8.9,
+					"high": -1.1
+				}
+			]
+		}
 	},
 	"snippets": [],
 	"note": "n/a"

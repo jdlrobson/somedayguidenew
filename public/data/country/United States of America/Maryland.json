@@ -3,7 +3,70 @@
 	"seen": 0,
 	"places": {
 		"Frederick": {},
-		"Baltimore": {}
+		"Baltimore": {
+			"climate": [
+				{
+					"precipitation": 78.7,
+					"low": -1.1,
+					"high": 6.7
+				},
+				{
+					"precipitation": 71.1,
+					"low": 0,
+					"high": 8.3
+				},
+				{
+					"precipitation": 99.1,
+					"low": 3.9,
+					"high": 12.8
+				},
+				{
+					"precipitation": 91.4,
+					"low": 8.9,
+					"high": 19.4
+				},
+				{
+					"precipitation": 86.4,
+					"low": 14.4,
+					"high": 24.4
+				},
+				{
+					"precipitation": 86.4,
+					"low": 20,
+					"high": 29.4
+				},
+				{
+					"precipitation": 119.4,
+					"low": 22.8,
+					"high": 32.2
+				},
+				{
+					"precipitation": 111.8,
+					"low": 21.7,
+					"high": 30.6
+				},
+				{
+					"precipitation": 114.3,
+					"low": 18.3,
+					"high": 26.7
+				},
+				{
+					"precipitation": 88.9,
+					"low": 11.7,
+					"high": 20.6
+				},
+				{
+					"precipitation": 76.2,
+					"low": 6.1,
+					"high": 14.4
+				},
+				{
+					"precipitation": 94,
+					"low": 1.7,
+					"high": 8.9
+				}
+			]
+		}
 	},
 	"snippets": [],
 	"note": "n/a",

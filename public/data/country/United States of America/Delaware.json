@@ -2,7 +2,72 @@
 	"seenL": 0,
 	"seen": 0,
 	"places": {
-		"Wilmington": {}
+		"Wilmington": {},
+		"Wilmington (Delaware)": {
+			"climate": [
+				{
+					"precipitation": 81.3,
+					"low": -3.3,
+					"high": 5
+				},
+				{
+					"precipitation": 71.1,
+					"low": -2.8,
+					"high": 6.7
+				},
+				{
+					"precipitation": 106.7,
+					"low": 1.1,
+					"high": 11.7
+				},
+				{
+					"precipitation": 88.9,
+					"low": 6.7,
+					"high": 17.8
+				},
+				{
+					"precipitation": 91.4,
+					"low": 11.7,
+					"high": 23.3
+				},
+				{
+					"precipitation": 119.4,
+					"low": 17.2,
+					"high": 27.8
+				},
+				{
+					"precipitation": 111.8,
+					"low": 20,
+					"high": 30.6
+				},
+				{
+					"precipitation": 101.6,
+					"low": 19.4,
+					"high": 29.4
+				},
+				{
+					"precipitation": 111.8,
+					"low": 15,
+					"high": 26.1
+				},
+				{
+					"precipitation": 94,
+					"low": 8.3,
+					"high": 19.4
+				},
+				{
+					"precipitation": 78.7,
+					"low": 2.8,
+					"high": 13.3
+				},
+				{
+					"precipitation": 99.1,
+					"low": -1.1,
+					"high": 7.8
+				}
+			]
+		},
+		"Magnolia (Delaware)": {}
 	},
 	"snippets": [],
 	"note": "n/a"

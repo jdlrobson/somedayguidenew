@@ -5,64 +5,64 @@
 		"Birmingham (Alabama)": {
 			"climate": [
 				{
-					"precipitation": 5,
-					"low": 35,
-					"high": 55
+					"precipitation": 127,
+					"low": 1.7,
+					"high": 12.8
 				},
 				{
-					"precipitation": 5,
-					"low": 38,
-					"high": 59
+					"precipitation": 127,
+					"low": 3.3,
+					"high": 15
 				},
 				{
-					"precipitation": 5.7,
-					"low": 45,
-					"high": 67
+					"precipitation": 144.8,
+					"low": 7.2,
+					"high": 19.4
 				},
 				{
-					"precipitation": 5.1,
-					"low": 52,
-					"high": 75
+					"precipitation": 129.5,
+					"low": 11.1,
+					"high": 23.9
 				},
 				{
-					"precipitation": 4.9,
-					"low": 61,
-					"high": 82
+					"precipitation": 124.5,
+					"low": 16.1,
+					"high": 27.8
 				},
 				{
-					"precipitation": 4.8,
-					"low": 69,
-					"high": 88
+					"precipitation": 121.9,
+					"low": 20.6,
+					"high": 31.1
 				},
 				{
-					"precipitation": 5.5,
-					"low": 72,
-					"high": 91
+					"precipitation": 139.7,
+					"low": 22.2,
+					"high": 32.8
 				},
 				{
-					"precipitation": 4.4,
-					"low": 72,
-					"high": 91
+					"precipitation": 111.8,
+					"low": 22.2,
+					"high": 32.8
 				},
 				{
-					"precipitation": 4,
-					"low": 65,
-					"high": 86
+					"precipitation": 101.6,
+					"low": 18.3,
+					"high": 30
 				},
 				{
-					"precipitation": 3.3,
-					"low": 54,
-					"high": 76
+					"precipitation": 83.8,
+					"low": 12.2,
+					"high": 24.4
 				},
 				{
-					"precipitation": 4.2,
-					"low": 43,
-					"high": 65
+					"precipitation": 106.7,
+					"low": 6.1,
+					"high": 18.3
 				},
 				{
-					"precipitation": 4.9,
-					"low": 38,
-					"high": 57
+					"precipitation": 124.5,
+					"low": 3.3,
+					"high": 13.9
 				}
 			]
 		}

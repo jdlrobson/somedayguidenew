@@ -2,7 +2,70 @@
 	"seenL": 0,
 	"seen": 0,
 	"places": {
-		"Louisville": {}
+		"Louisville": {
+			"climate": [
+				{
+					"precipitation": 86.4,
+					"low": -2.2,
+					"high": 6.7
+				},
+				{
+					"precipitation": 86.4,
+					"low": -0.6,
+					"high": 8.9
+				},
+				{
+					"precipitation": 116.8,
+					"low": 3.9,
+					"high": 14.4
+				},
+				{
+					"precipitation": 121.9,
+					"low": 9.4,
+					"high": 21.1
+				},
+				{
+					"precipitation": 132.1,
+					"low": 15,
+					"high": 25.6
+				},
+				{
+					"precipitation": 109.2,
+					"low": 19.4,
+					"high": 30
+				},
+				{
+					"precipitation": 104.1,
+					"low": 21.7,
+					"high": 31.7
+				},
+				{
+					"precipitation": 94,
+					"low": 21.1,
+					"high": 31.1
+				},
+				{
+					"precipitation": 94,
+					"low": 16.7,
+					"high": 27.8
+				},
+				{
+					"precipitation": 94,
+					"low": 10,
+					"high": 21.7
+				},
+				{
+					"precipitation": 86.4,
+					"low": 3.9,
+					"high": 14.4
+				},
+				{
+					"precipitation": 104.1,
+					"low": 0,
+					"high": 8.3
+				}
+			]
+		}
 	},
 	"snippets": [],
 	"note": "n/a",

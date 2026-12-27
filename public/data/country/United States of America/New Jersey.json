@@ -2,7 +2,70 @@
 	"seenL": 0,
 	"seen": 0,
 	"places": {
-		"Newark": {}
+		"Newark": {
+			"climate": [
+				{
+					"precipitation": 86.4,
+					"low": 4.4,
+					"high": -3.3
+				},
+				{
+					"precipitation": 76.2,
+					"low": 6.1,
+					"high": -2.8
+				},
+				{
+					"precipitation": 104.1,
+					"low": 10.6,
+					"high": 1.1
+				},
+				{
+					"precipitation": 99.1,
+					"low": 17.2,
+					"high": 6.7
+				},
+				{
+					"precipitation": 101.6,
+					"low": 22.8,
+					"high": 12.2
+				},
+				{
+					"precipitation": 109.2,
+					"low": 27.8,
+					"high": 17.8
+				},
+				{
+					"precipitation": 119.4,
+					"low": 30.6,
+					"high": 20.6
+				},
+				{
+					"precipitation": 106.7,
+					"low": 29.4,
+					"high": 20
+				},
+				{
+					"precipitation": 96.5,
+					"low": 25.6,
+					"high": 16.1
+				},
+				{
+					"precipitation": 96.5,
+					"low": 18.9,
+					"high": 9.4
+				},
+				{
+					"precipitation": 83.8,
+					"low": 12.8,
+					"high": 3.9
+				},
+				{
+					"precipitation": 104.1,
+					"low": 7.2,
+					"high": -0.6
+				}
+			]
+		}
 	},
 	"snippets": [],
 	"note": "n/a",

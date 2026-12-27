@@ -2,7 +2,72 @@
 	"seenL": 0,
 	"seen": 0,
 	"places": {
-		"Arlington": {}
+		"Arlington": {},
+		"Arlington (Virginia)": {},
+		"Richmond": {
+			"climate": [
+				{
+					"precipitation": 81.3,
+					"low": -1.7,
+					"high": 8.9
+				},
+				{
+					"precipitation": 66,
+					"low": -1.1,
+					"high": 11.1
+				},
+				{
+					"precipitation": 101.6,
+					"low": 2.8,
+					"high": 15.6
+				},
+				{
+					"precipitation": 81.3,
+					"low": 7.8,
+					"high": 21.1
+				},
+				{
+					"precipitation": 101.6,
+					"low": 13.3,
+					"high": 25.6
+				},
+				{
+					"precipitation": 116.8,
+					"low": 18.3,
+					"high": 30
+				},
+				{
+					"precipitation": 111.8,
+					"low": 20.6,
+					"high": 32.2
+				},
+				{
+					"precipitation": 124.5,
+					"low": 20,
+					"high": 31.1
+				},
+				{
+					"precipitation": 116.8,
+					"low": 16.1,
+					"high": 27.2
+				},
+				{
+					"precipitation": 86.4,
+					"low": 9.4,
+					"high": 21.7
+				},
+				{
+					"precipitation": 78.7,
+					"low": 3.9,
+					"high": 15.6
+				},
+				{
+					"precipitation": 88.9,
+					"low": 0,
+					"high": 11.1
+				}
+			]
+		}
 	},
 	"snippets": [],
 	"note": "n/a",

@@ -2,7 +2,70 @@
 	"seenL": 0,
 	"seen": 0,
 	"places": {
-		"Fargo": {}
+		"Fargo": {
+			"climate": [
+				{
+					"precipitation": 17.8,
+					"low": -17.2,
+					"high": -7.8
+				},
+				{
+					"precipitation": 17.8,
+					"low": -15.6,
+					"high": -5
+				},
+				{
+					"precipitation": 33,
+					"low": -7.8,
+					"high": 2.2
+				},
+				{
+					"precipitation": 38.1,
+					"low": 0,
+					"high": 12.2
+				},
+				{
+					"precipitation": 78.7,
+					"low": 6.7,
+					"high": 20.6
+				},
+				{
+					"precipitation": 109.2,
+					"low": 13.3,
+					"high": 25.6
+				},
+				{
+					"precipitation": 78.7,
+					"low": 15,
+					"high": 27.8
+				},
+				{
+					"precipitation": 66,
+					"low": 13.9,
+					"high": 27.2
+				},
+				{
+					"precipitation": 68.6,
+					"low": 8.9,
+					"high": 22.2
+				},
+				{
+					"precipitation": 55.9,
+					"low": 1.7,
+					"high": 13.3
+				},
+				{
+					"precipitation": 25.4,
+					"low": -6.1,
+					"high": 3.3
+				},
+				{
+					"precipitation": 22.9,
+					"low": -13.3,
+					"high": -4.4
+				}
+			]
+		}
 	},
 	"snippets": [],
 	"note": "n/a"

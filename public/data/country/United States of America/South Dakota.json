@@ -2,7 +2,71 @@
 	"seenL": 0,
 	"seen": 0,
 	"places": {
-		"Sioux Falls": {}
+		"Sioux Falls": {},
+		"Deadwood": {
+			"climate": [
+				{
+					"precipitation": 35.6,
+					"low": 3.3,
+					"high": -10
+				},
+				{
+					"precipitation": 30.5,
+					"low": 3.9,
+					"high": -10
+				},
+				{
+					"precipitation": 43.2,
+					"low": 8.9,
+					"high": -5.6
+				},
+				{
+					"precipitation": 91.4,
+					"low": 12.8,
+					"high": -1.1
+				},
+				{
+					"precipitation": 127,
+					"low": 18.3,
+					"high": 3.9
+				},
+				{
+					"precipitation": 96.5,
+					"low": 23.9,
+					"high": 9.4
+				},
+				{
+					"precipitation": 68.6,
+					"low": 28.3,
+					"high": 13.3
+				},
+				{
+					"precipitation": 55.9,
+					"low": 27.8,
+					"high": 12.2
+				},
+				{
+					"precipitation": 53.3,
+					"low": 22.8,
+					"high": 6.7
+				},
+				{
+					"precipitation": 86.4,
+					"low": 14.4,
+					"high": -0.6
+				},
+				{
+					"precipitation": 35.6,
+					"low": 8.3,
+					"high": -5.6
+				},
+				{
+					"precipitation": 35.6,
+					"low": 3.3,
+					"high": -9.4
+				}
+			]
+		}
 	},
 	"snippets": [],
 	"note": "n/a"

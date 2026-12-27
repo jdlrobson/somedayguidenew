@@ -2,7 +2,70 @@
 	"seenL": 0,
 	"seen": 0,
 	"places": {
-		"Vicksburg": {}
+		"Vicksburg": {
+			"climate": [
+				{
+					"precipitation": 137.2,
+					"low": 13.9,
+					"high": 3.3
+				},
+				{
+					"precipitation": 129.5,
+					"low": 16.7,
+					"high": 5.6
+				},
+				{
+					"precipitation": 127,
+					"low": 21.1,
+					"high": 9.4
+				},
+				{
+					"precipitation": 152.4,
+					"low": 25,
+					"high": 13.3
+				},
+				{
+					"precipitation": 99.1,
+					"low": 28.9,
+					"high": 17.8
+				},
+				{
+					"precipitation": 94,
+					"low": 32.2,
+					"high": 21.7
+				},
+				{
+					"precipitation": 104.1,
+					"low": 33.9,
+					"high": 22.8
+				},
+				{
+					"precipitation": 96.5,
+					"low": 33.9,
+					"high": 22.2
+				},
+				{
+					"precipitation": 76.2,
+					"low": 31.1,
+					"high": 18.9
+				},
+				{
+					"precipitation": 104.1,
+					"low": 26.1,
+					"high": 12.2
+				},
+				{
+					"precipitation": 99.1,
+					"low": 20,
+					"high": 6.7
+				},
+				{
+					"precipitation": 137.2,
+					"low": 15.6,
+					"high": 4.4
+				}
+			]
+		}
 	},
 	"snippets": [],
 	"note": "n/a",

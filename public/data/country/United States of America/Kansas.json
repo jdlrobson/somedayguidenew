@@ -1,7 +1,200 @@
 {
 	"seenL": 0,
 	"seen": 0,
-	"places": {},
+	"places": {
+		"Kansas City": {
+			"climate": [
+				{
+					"precipitation": 25.4,
+					"low": -5.6,
+					"high": 4.4
+				},
+				{
+					"precipitation": 38.1,
+					"low": -3.3,
+					"high": 7.2
+				},
+				{
+					"precipitation": 53.3,
+					"low": 2.2,
+					"high": 13.9
+				},
+				{
+					"precipitation": 99.1,
+					"low": 7.8,
+					"high": 19.4
+				},
+				{
+					"precipitation": 129.5,
+					"low": 13.9,
+					"high": 24.4
+				},
+				{
+					"precipitation": 134.6,
+					"low": 19.4,
+					"high": 30
+				},
+				{
+					"precipitation": 111.8,
+					"low": 22.2,
+					"high": 32.2
+				},
+				{
+					"precipitation": 119.4,
+					"low": 21.1,
+					"high": 31.7
+				},
+				{
+					"precipitation": 96.5,
+					"low": 16.1,
+					"high": 26.7
+				},
+				{
+					"precipitation": 81.3,
+					"low": 9.4,
+					"high": 20
+				},
+				{
+					"precipitation": 45.7,
+					"low": 2.2,
+					"high": 12.8
+				},
+				{
+					"precipitation": 33,
+					"low": -2.8,
+					"high": 6.7
+				}
+			]
+		},
+		"Topeka": {
+			"climate": [
+				{
+					"precipitation": 22.9,
+					"low": -6.7,
+					"high": 4.4
+				},
+				{
+					"precipitation": 33,
+					"low": -4.4,
+					"high": 7.8
+				},
+				{
+					"precipitation": 58.4,
+					"low": 1.1,
+					"high": 13.9
+				},
+				{
+					"precipitation": 96.5,
+					"low": 6.7,
+					"high": 19.4
+				},
+				{
+					"precipitation": 132.1,
+					"low": 12.8,
+					"high": 24.4
+				},
+				{
+					"precipitation": 124.5,
+					"low": 18.3,
+					"high": 30
+				},
+				{
+					"precipitation": 101.6,
+					"low": 20.6,
+					"high": 32.2
+				},
+				{
+					"precipitation": 116.8,
+					"low": 19.4,
+					"high": 31.7
+				},
+				{
+					"precipitation": 88.9,
+					"low": 14.4,
+					"high": 27.2
+				},
+				{
+					"precipitation": 73.7,
+					"low": 7.2,
+					"high": 20.6
+				},
+				{
+					"precipitation": 45.7,
+					"low": 0.6,
+					"high": 12.8
+				},
+				{
+					"precipitation": 38.1,
+					"low": -4.4,
+					"high": 6.7
+				}
+			]
+		},
+		"Wichita": {
+			"climate": [
+				{
+					"precipitation": 22.9,
+					"low": -5,
+					"high": 6.7
+				},
+				{
+					"precipitation": 30.5,
+					"low": -3.3,
+					"high": 9.4
+				},
+				{
+					"precipitation": 58.4,
+					"low": 2.2,
+					"high": 15
+				},
+				{
+					"precipitation": 78.7,
+					"low": 7.2,
+					"high": 20
+				},
+				{
+					"precipitation": 132.1,
+					"low": 13.3,
+					"high": 25.6
+				},
+				{
+					"precipitation": 124.5,
+					"low": 18.9,
+					"high": 31.1
+				},
+				{
+					"precipitation": 101.6,
+					"low": 21.1,
+					"high": 33.9
+				},
+				{
+					"precipitation": 109.2,
+					"low": 20.6,
+					"high": 32.8
+				},
+				{
+					"precipitation": 78.7,
+					"low": 15.6,
+					"high": 28.3
+				},
+				{
+					"precipitation": 73.7,
+					"low": 8.3,
+					"high": 21.7
+				},
+				{
+					"precipitation": 35.6,
+					"low": 1.7,
+					"high": 13.9
+				},
+				{
+					"precipitation": 30.5,
+					"low": -3.9,
+					"high": 7.8
+				}
+			]
+		}
+	},
 	"snippets": [],
 	"note": "n/a"
 }

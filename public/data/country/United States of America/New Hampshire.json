@@ -3,7 +3,70 @@
 	"seen": 0,
 	"places": {
 		"Concord": {},
-		"Hanover": {}
+		"Hanover": {
+			"climate": [
+				{
+					"precipitation": 53,
+					"low": -1,
+					"high": 4
+				},
+				{
+					"precipitation": 41,
+					"low": -1,
+					"high": 6
+				},
+				{
+					"precipitation": 45,
+					"low": 1,
+					"high": 9
+				},
+				{
+					"precipitation": 36,
+					"low": 4,
+					"high": 15
+				},
+				{
+					"precipitation": 52,
+					"low": 8,
+					"high": 19
+				},
+				{
+					"precipitation": 53,
+					"low": 11,
+					"high": 22
+				},
+				{
+					"precipitation": 68,
+					"low": 13,
+					"high": 24
+				},
+				{
+					"precipitation": 65,
+					"low": 13,
+					"high": 24
+				},
+				{
+					"precipitation": 52,
+					"low": 10,
+					"high": 19
+				},
+				{
+					"precipitation": 57,
+					"low": 7,
+					"high": 14
+				},
+				{
+					"precipitation": 52,
+					"low": 3,
+					"high": 9
+				},
+				{
+					"precipitation": 55,
+					"low": 1,
+					"high": 5
+				}
+			]
+		}
 	},
 	"snippets": [],
 	"note": "n/a"

@@ -2,8 +2,134 @@
 	"seenL": 0,
 	"seen": 0,
 	"places": {
-		"Detroit": {},
-		"Grand Rapids": {}
+		"Detroit": {
+			"climate": [
+				{
+					"precipitation": 55.9,
+					"low": -7.2,
+					"high": 0
+				},
+				{
+					"precipitation": 53.3,
+					"low": -6.1,
+					"high": 1.7
+				},
+				{
+					"precipitation": 61,
+					"low": -1.7,
+					"high": 7.8
+				},
+				{
+					"precipitation": 83.8,
+					"low": 3.9,
+					"high": 15
+				},
+				{
+					"precipitation": 94,
+					"low": 10,
+					"high": 21.1
+				},
+				{
+					"precipitation": 83.8,
+					"low": 15.6,
+					"high": 26.7
+				},
+				{
+					"precipitation": 88.9,
+					"low": 17.8,
+					"high": 28.9
+				},
+				{
+					"precipitation": 83.8,
+					"low": 17.2,
+					"high": 27.2
+				},
+				{
+					"precipitation": 81.3,
+					"low": 13.3,
+					"high": 23.3
+				},
+				{
+					"precipitation": 63.5,
+					"low": 6.7,
+					"high": 16.7
+				},
+				{
+					"precipitation": 66,
+					"low": 1.1,
+					"high": 9.4
+				},
+				{
+					"precipitation": 58.4,
+					"low": -3.9,
+					"high": 2.8
+				}
+			]
+		},
+		"Grand Rapids": {
+			"climate": [
+				{
+					"precipitation": 63.5,
+					"low": -7.2,
+					"high": -0.6
+				},
+				{
+					"precipitation": 53.3,
+					"low": -6.7,
+					"high": 1.1
+				},
+				{
+					"precipitation": 61,
+					"low": -2.8,
+					"high": 7.2
+				},
+				{
+					"precipitation": 101.6,
+					"low": 2.8,
+					"high": 14.4
+				},
+				{
+					"precipitation": 101.6,
+					"low": 9.4,
+					"high": 21.1
+				},
+				{
+					"precipitation": 99.1,
+					"low": 14.4,
+					"high": 26.1
+				},
+				{
+					"precipitation": 99.1,
+					"low": 17.2,
+					"high": 28.3
+				},
+				{
+					"precipitation": 91.4,
+					"low": 16.1,
+					"high": 27.2
+				},
+				{
+					"precipitation": 86.4,
+					"low": 11.7,
+					"high": 23.3
+				},
+				{
+					"precipitation": 101.6,
+					"low": 5.6,
+					"high": 16.1
+				},
+				{
+					"precipitation": 78.7,
+					"low": 0.6,
+					"high": 8.3
+				},
+				{
+					"precipitation": 63.5,
+					"low": -3.9,
+					"high": 2.2
+				}
+			]
+		}
 	},
 	"snippets": [],
 	"note": "n/a",

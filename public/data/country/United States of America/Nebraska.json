@@ -3,7 +3,70 @@
 	"seen": 0,
 	"places": {
 		"Norfolk": {},
-		"Omaha": {}
+		"Omaha": {
+			"climate": [
+				{
+					"precipitation": 20.3,
+					"low": -9.4,
+					"high": 1.1
+				},
+				{
+					"precipitation": 25.4,
+					"low": -7.2,
+					"high": 3.9
+				},
+				{
+					"precipitation": 45.7,
+					"low": -1.1,
+					"high": 11.1
+				},
+				{
+					"precipitation": 81.3,
+					"low": 5,
+					"high": 17.8
+				},
+				{
+					"precipitation": 119.4,
+					"low": 11.7,
+					"high": 23.9
+				},
+				{
+					"precipitation": 111.8,
+					"low": 17.2,
+					"high": 28.9
+				},
+				{
+					"precipitation": 91.4,
+					"low": 20,
+					"high": 31.1
+				},
+				{
+					"precipitation": 116.8,
+					"low": 18.9,
+					"high": 30
+				},
+				{
+					"precipitation": 76.2,
+					"low": 13.3,
+					"high": 26.1
+				},
+				{
+					"precipitation": 58.4,
+					"low": 6.1,
+					"high": 18.9
+				},
+				{
+					"precipitation": 38.1,
+					"low": -1.1,
+					"high": 10
+				},
+				{
+					"precipitation": 30.5,
+					"low": -6.7,
+					"high": 3.3
+				}
+			]
+		}
 	},
 	"snippets": [],
 	"note": "n/a",
