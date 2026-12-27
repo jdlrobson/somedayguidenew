@@ -1,7 +1,12 @@
 {
 	"seenL": 0,
 	"seen": 0,
-	"places": {},
+	"places": {
+		"Des Moines": {},
+		"Cedar Rapids": {},
+		"Cedar Falls": {},
+		"Sioux City": {}
+	},
 	"snippets": [],
 	"note": "n/a",
 	"airports": [

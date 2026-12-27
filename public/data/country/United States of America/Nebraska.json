@@ -1,7 +1,10 @@
 {
 	"seenL": 0,
 	"seen": 0,
-	"places": {},
+	"places": {
+		"Norfolk": {},
+		"Omaha": {}
+	},
 	"snippets": [],
 	"note": "n/a",
 	"airports": [

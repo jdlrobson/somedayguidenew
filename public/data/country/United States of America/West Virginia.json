@@ -1,7 +1,9 @@
 {
 	"seenL": 0,
 	"seen": 0,
-	"places": {},
+	"places": {
+		"Charleston (West Virginia)": {}
+	},
 	"snippets": [],
 	"note": "n/a"
 }

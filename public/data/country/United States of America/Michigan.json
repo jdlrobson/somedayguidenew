@@ -1,7 +1,10 @@
 {
 	"seenL": 0,
 	"seen": 0,
-	"places": {},
+	"places": {
+		"Detroit": {},
+		"Grand Rapids": {}
+	},
 	"snippets": [],
 	"note": "n/a",
 	"airports": [

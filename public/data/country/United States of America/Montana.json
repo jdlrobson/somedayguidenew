@@ -1,7 +1,10 @@
 {
 	"seenL": 0,
 	"seen": 0,
-	"places": {},
+	"places": {
+		"Butte": {},
+		"Bozeman": {}
+	},
 	"snippets": [],
 	"note": "n/a"
 }

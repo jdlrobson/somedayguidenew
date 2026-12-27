@@ -1,7 +1,10 @@
 {
 	"seenL": 0,
 	"seen": 0,
-	"places": {},
+	"places": {
+		"Portland (Maine)": {},
+		"Bangor (Maine)": {}
+	},
 	"snippets": [],
 	"note": "n/a",
 	"airports": [

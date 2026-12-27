@@ -1,7 +1,72 @@
 {
 	"seenL": 0,
 	"seen": 0,
-	"places": {},
+	"places": {
+		"Birmingham (Alabama)": {
+			"climate": [
+				{
+					"precipitation": 5,
+					"low": 35,
+					"high": 55
+				},
+				{
+					"precipitation": 5,
+					"low": 38,
+					"high": 59
+				},
+				{
+					"precipitation": 5.7,
+					"low": 45,
+					"high": 67
+				},
+				{
+					"precipitation": 5.1,
+					"low": 52,
+					"high": 75
+				},
+				{
+					"precipitation": 4.9,
+					"low": 61,
+					"high": 82
+				},
+				{
+					"precipitation": 4.8,
+					"low": 69,
+					"high": 88
+				},
+				{
+					"precipitation": 5.5,
+					"low": 72,
+					"high": 91
+				},
+				{
+					"precipitation": 4.4,
+					"low": 72,
+					"high": 91
+				},
+				{
+					"precipitation": 4,
+					"low": 65,
+					"high": 86
+				},
+				{
+					"precipitation": 3.3,
+					"low": 54,
+					"high": 76
+				},
+				{
+					"precipitation": 4.2,
+					"low": 43,
+					"high": 65
+				},
+				{
+					"precipitation": 4.9,
+					"low": 38,
+					"high": 57
+				}
+			]
+		}
+	},
 	"airports": [
 		"BHM",
 		"HSV"

@@ -1,7 +1,9 @@
 {
 	"seenL": 0,
 	"seen": 0,
-	"places": {},
+	"places": {
+		"Salt Lake City": {}
+	},
 	"snippets": [],
 	"note": "n/a",
 	"airports": [

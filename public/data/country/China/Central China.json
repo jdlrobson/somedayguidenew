@@ -2,9 +2,72 @@
 	"seenL": 0,
 	"seen": 0,
 	"places": {
-		"Henan": {},
-		"Hubei": {},
-		"Hunan": {}
+		"Zhengzhou": {
+			"climate": [
+				{
+					"precipitation": 10,
+					"low": -3,
+					"high": 6
+				},
+				{
+					"precipitation": 13,
+					"low": 0,
+					"high": 10
+				},
+				{
+					"precipitation": 19,
+					"low": 5,
+					"high": 16
+				},
+				{
+					"precipitation": 37,
+					"low": 11,
+					"high": 23
+				},
+				{
+					"precipitation": 58,
+					"low": 17,
+					"high": 28
+				},
+				{
+					"precipitation": 65,
+					"low": 21,
+					"high": 32
+				},
+				{
+					"precipitation": 139,
+					"low": 24,
+					"high": 32
+				},
+				{
+					"precipitation": 137,
+					"low": 23,
+					"high": 31
+				},
+				{
+					"precipitation": 78,
+					"low": 17,
+					"high": 27
+				},
+				{
+					"precipitation": 39,
+					"low": 11,
+					"high": 22
+				},
+				{
+					"precipitation": 27,
+					"low": 4,
+					"high": 15
+				},
+				{
+					"precipitation": 8.1,
+					"low": -1,
+					"high": 8
+				}
+			]
+		},
+		"Changsha": {},
+		"Wuhan": {}
 	},
 	"snippets": [],
 	"note": "n/a"

@@ -5,7 +5,70 @@
 		"Heilongjiang": {},
 		"Jilin": {},
 		"Liaoning": {},
-		"Harbin": {}
+		"Harbin": {
+			"climate": [
+				{
+					"precipitation": 3.8,
+					"low": -22,
+					"high": -12
+				},
+				{
+					"precipitation": 4.5,
+					"low": -18,
+					"high": -6
+				},
+				{
+					"precipitation": 12,
+					"low": -8,
+					"high": 3
+				},
+				{
+					"precipitation": 19,
+					"low": 2,
+					"high": 14
+				},
+				{
+					"precipitation": 51,
+					"low": 10,
+					"high": 22
+				},
+				{
+					"precipitation": 100,
+					"low": 16,
+					"high": 27
+				},
+				{
+					"precipitation": 137,
+					"low": 19,
+					"high": 28
+				},
+				{
+					"precipitation": 113,
+					"low": 17,
+					"high": 27
+				},
+				{
+					"precipitation": 52,
+					"low": 10,
+					"high": 22
+				},
+				{
+					"precipitation": 25,
+					"low": 2,
+					"high": 13
+				},
+				{
+					"precipitation": 14,
+					"low": -9,
+					"high": 0
+				},
+				{
+					"precipitation": 7.6,
+					"low": -19,
+					"high": -10
+				}
+			]
+		}
 	},
 	"snippets": [
 		{
