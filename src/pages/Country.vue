@@ -47,7 +47,7 @@ const mapReady = ref( false );
 
 let hero = ref( '' );
 const makeHero = ( isLoaded ) => {
-    const count = isLoaded ? snippets.value.length : '■';
+    const count = isLoaded ? country.value.snippets : '■';
     hero.value = `${ count } hand curated things to see in ${countryName}`;
 };
 makeHero();

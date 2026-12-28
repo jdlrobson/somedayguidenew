@@ -37,6 +37,7 @@ const currentRegion = ref( {
     seen: 0
 } );
 const destinationCoordinates = ref( [] );
+const countryRegions = ref( [] );
 const loadInstagram = () => {
     if (window.instgrm) window.instgrm.Embeds.process();
 }
@@ -47,14 +48,18 @@ const mapReady = ref( false );
 
 let hero = ref( '' );
 const makeHero = ( isLoaded ) => {
-    const count = isLoaded ? snippets.value.length : '■';
+    const count = isLoaded ?
+        countryRegions.value.reduce( ( acc, region ) => acc + ( region.snippets || 0 ), 0 ) :
+        '■';
     hero.value = `${ count } hand curated things to see in ${regionName}, ${countryName}`;
 };
 makeHero();
 
 onMounted(() => {
-    fetch(`/data/country/${countryName}/${regionName}.json`).then((r) => r.json())
-        .then(( region ) => {
+    Promise.all( [
+        fetch(`/data/country/${countryName}/${regionName}.json`).then((r) => r.json()),
+        fetch(`/data/country/${countryName}.json`).then((r) => r.json())
+    ] ).then(( [ region, countryJson ] ) => {
             currentRegion.value = region;
             airports.value = region.airports || [];
             note.value = region.note;
@@ -70,6 +75,7 @@ onMounted(() => {
             })
             mapReady.value = true;
             snippets.value = region.snippets;
+            countryRegions.value = countryJson.regions || [];
             makeHero( true );
             loadInstagram();
         })
