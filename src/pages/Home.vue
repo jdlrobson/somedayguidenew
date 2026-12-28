@@ -20,6 +20,8 @@ const filterChange = ( newCountries ) => {
     countries.value = newCountries;
 };
 
+const currentMonth = new Date().getMonth();
+
 </script>
 <template>
     <div class="page-home">
@@ -37,6 +39,7 @@ const filterChange = ( newCountries ) => {
                     :href="c.href"
                     :thumbnailSource="c.thumbnailSource"
                     :style="i % 2 === 0 ? `transform: rotate(3deg)` : `transform: rotate(-3deg)`">
+                    <span class="no noT" v-if="c.climate && c.climate[currentMonth].low !== null && c.climate[currentMonth].high !== null">{{ c.climate[currentMonth].low }} / {{ c.climate[currentMonth].high }}°C</span>
                     <span class="no noL" v-if="c.seenL">✔️<span v-if="c.UN !== false">{{ c.seenL }}</span></span>
                     <span class="no" v-if="c.seen">✔️<span v-if="c.UN !== false">{{ c.seen }}</span></span>
                     <span class="no noSnip">✂{{ c.snippets }}</span>
@@ -73,6 +76,12 @@ section.note {
 .postit .noSnip {
     background: #ccc;
     bottom: 61px;
+}
+.postit .noT {
+    background: white;
+    top: 0px;
+    z-index: 2;
+    width: 90px;
 }
 p {
     margin-bottom: 0;
