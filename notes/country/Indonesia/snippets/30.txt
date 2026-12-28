@@ -1,1 +1,5 @@
+https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Mount_Kerinci_from_Kayuaro.jpg/330px-Mount_Kerinci_from_Kayuaro.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+Kerinci Seblat National Park
 https://en.wikipedia.org/wiki/Kerinci_Seblat_National_Park
+<small>[from en.wikipedia.org]:</small> Kerinci Seblat National Park is the largest national park on the island of Sumatra, Indonesia. It has a total area of 13,791 km2 and spans four provinces: West Sumatra, Jambi, Bengkulu, and South Sumatra.
+<location lat="-2.41666667" lon="101.48333333"></location>

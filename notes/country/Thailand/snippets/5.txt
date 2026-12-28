@@ -1,0 +1,5 @@
+https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/1022_KhaoSokNationalPark_2.jpg/330px-1022_KhaoSokNationalPark_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+Khao Sok National Park
+https://en.wikipedia.org/wiki/Khao_Sok_National_Park
+<small>[from en.wikipedia.org]:</small> Khao Sok National Park is in Surat Thani Province, Thailand. Its area is 461,712 rai ~ 739 square kilometres (285 sq mi), and it includes the 165 km2 (64 sq mi) Cheow Lan Lake contained by the Ratchaprapha Dam. The park is the largest area of virgin forest in southern Thailand and is a remnant of rain forest which is older and more diverse than the Amazon rainforest.
+<location lat="8.93666667" lon="98.53027778"></location>

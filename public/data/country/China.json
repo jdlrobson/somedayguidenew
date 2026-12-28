@@ -16,6 +16,8 @@
 	"regions": [
 		{
 			"name": "Central China",
+			"seenL": 0,
+			"seen": 0,
 			"climate": [
 				{
 					"precipitation": 10,
@@ -82,6 +84,8 @@
 		},
 		{
 			"name": "East China",
+			"seenL": 1,
+			"seen": 1,
 			"climate": [
 				{
 					"heading": "Jan",
@@ -160,6 +164,8 @@
 		},
 		{
 			"name": "Hong Kong",
+			"seenL": 1,
+			"seen": 1,
 			"climate": [
 				{
 					"heading": "Jan",
@@ -238,6 +244,8 @@
 		},
 		{
 			"name": "North China",
+			"seenL": 1,
+			"seen": 1,
 			"climate": [
 				{
 					"heading": "Jan",
@@ -316,6 +324,8 @@
 		},
 		{
 			"name": "Northeast China",
+			"seenL": 0,
+			"seen": 0,
 			"climate": [
 				{
 					"precipitation": 3.8,
@@ -382,6 +392,8 @@
 		},
 		{
 			"name": "Northwest China",
+			"seenL": 0,
+			"seen": 0,
 			"climate": [
 				{
 					"precipitation": 8.8,
@@ -448,6 +460,8 @@
 		},
 		{
 			"name": "South China",
+			"seenL": 0,
+			"seen": 1,
 			"climate": [
 				{
 					"heading": "Jan",
@@ -526,6 +540,8 @@
 		},
 		{
 			"name": "Southwest China",
+			"seenL": 1,
+			"seen": 1,
 			"climate": [
 				{
 					"heading": "Jan",

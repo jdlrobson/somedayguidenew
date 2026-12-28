@@ -1,0 +1,5 @@
+https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Chitwan_swamp.jpg/330px-Chitwan_swamp.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+Chitwan National Park
+https://en.wikipedia.org/wiki/Chitwan_National_Park
+<small>[from en.wikipedia.org]:</small> Chitwan National Park is the first national park of Nepal and was established in 1973 as Royal Chitwan National Park. It was granted the status of a World Heritage Site in 1984. It covers an area of 952.63 km2 (367.81 sq mi) in the Terai region of south-central Nepal. It ranges in elevation from about 100 m (330 ft) in the river valleys to 815 m (2,674 ft) in the Sivalik Hills.
+<location lat="27.5" lon="84.33333333"></location>

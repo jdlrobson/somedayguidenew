@@ -124,6 +124,26 @@
 			"embed": true
 		},
 		{
+			"id": "25",
+			"text": "<small>[from en.wikipedia.org]:</small> La Amistad International Park, or in Spanish Parque Internacional La Amistad, formerly La Amistad National Park, is a transboundary protected area in Latin America, management of which is shared between Costa Rica and Panama, following a recommendation by UNESCO after the park's inclusion in the World Heritage Site list in 1983. The park and surrounding biosphere reserve is one of the most outstanding conservation areas in Central America, preserving a major tract of tropical forest wilderness. It is known for its extraordinary biodiversity and endemism.",
+			"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Cloud_forest_panama_1.jpg/330px-Cloud_forest_panama_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+			"source": "",
+			"type": "url",
+			"embed": false,
+			"title": "La Amistad International Park",
+			"url": "https://en.wikipedia.org/wiki/La_Amistad_International_Park"
+		},
+		{
+			"id": "26",
+			"text": "<small>[from en.wikipedia.org]:</small> Coiba is the largest island in Central America, with an area of 494 km2 (191 sq mi), off the Pacific coast of the Panamanian province of Veraguas. It is part of the Montijo District of that province.",
+			"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Coiba.JPG/330px-Coiba.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+			"source": "",
+			"type": "url",
+			"embed": false,
+			"title": "Coiba",
+			"url": "https://en.wikipedia.org/wiki/Coiba#Coiba_National_Park"
+		},
+		{
 			"id": "3",
 			"src": "https://www.instagram.com/p/BZRilVjALAK",
 			"source": "",
@@ -485,50 +505,6 @@
 			],
 			"lat": 8.433333,
 			"lon": -82.433333
-		},
-		"Balboa": {
-			"lat": 8.95,
-			"lon": -79.5667
-		},
-		"Boca Chica": {
-			"lat": 8.2167,
-			"lon": -82.2167
-		},
-		"Gamboa": {
-			"lat": 9.1206,
-			"lon": -79.7006
-		},
-		"Portobelo": {
-			"lat": 9.55403,
-			"lon": -79.65483
-		},
-		"Coiba National Marine Park": {
-			"lat": 7.46,
-			"lon": -81.78
-		},
-		"La Amistad International Park": {
-			"lat": 9.407083,
-			"lon": -82.938806
-		},
-		"El Valle": {
-			"lat": 8.6008,
-			"lon": -80.1303
-		},
-		"Pearl Islands": {
-			"lat": 8.3333,
-			"lon": -79.1167
-		},
-		"San Blas Islands": {
-			"lat": 9.57,
-			"lon": -78.82
-		},
-		"Taboga": {
-			"lat": 8.7833,
-			"lon": -79.55
-		},
-		"Bastimentos": {
-			"lat": 9.35,
-			"lon": -82.2
 		}
 	}
 }

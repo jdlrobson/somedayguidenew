@@ -49,6 +49,26 @@
 			"url": "https://somedaywewillseetheworld.wordpress.com/?p=1073"
 		},
 		{
+			"id": "11",
+			"text": "<small>[from en.wikipedia.org]:</small> Kopaonik is a mountain located in Serbia and Kosovo. Its highest peak, the Pančić Peak, has an elevation of 2,017 m (6,617 ft) above sea level. The central part of the Kopaonik plateau, including the national park and the Kopaonik ski resort, is located on the Serbian side of the mountain.",
+			"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Nacionalni_park_Kopaonik_12.jpg/330px-Nacionalni_park_Kopaonik_12.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+			"source": "",
+			"type": "url",
+			"embed": false,
+			"title": "Kopaonik",
+			"url": "https://en.wikipedia.org/wiki/Kopaonik#National_park"
+		},
+		{
+			"id": "12",
+			"text": "<small>[from en.wikipedia.org]:</small> Đerdap National Park is a national park in eastern Serbia, extending for 100 km along the right bank of the Danube and spreads over 63,786.5 ha ..",
+			"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Veliki_Kazan.jpg/330px-Veliki_Kazan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+			"source": "",
+			"type": "url",
+			"embed": false,
+			"title": "Đerdap National Park",
+			"url": "https://en.wikipedia.org/wiki/%C4%90erdap_National_Park"
+		},
+		{
 			"id": "2",
 			"src": "https://www.instagram.com/p/Bx0Y3qkDkLX",
 			"source": "",
@@ -584,84 +604,6 @@
 			"lat": 44.97,
 			"lon": 19.6125
 		},
-		"Kopaonik National Park": {
-			"climate": [
-				{
-					"heading": "Jan",
-					"high": -0.9,
-					"low": -7.7,
-					"precipitation": 62
-				},
-				{
-					"heading": "Feb",
-					"high": -1.4,
-					"low": -8.2,
-					"precipitation": 58.7
-				},
-				{
-					"heading": "Mar",
-					"high": 1.5,
-					"low": -5.3,
-					"precipitation": 64.8
-				},
-				{
-					"heading": "Apr",
-					"high": 5.8,
-					"low": -1.2,
-					"precipitation": 74.7
-				},
-				{
-					"heading": "May",
-					"high": 11.3,
-					"low": 3.5,
-					"precipitation": 108.8
-				},
-				{
-					"heading": "Jun",
-					"high": 14.7,
-					"low": 6.6,
-					"precipitation": 124.7
-				},
-				{
-					"heading": "Jul",
-					"high": 17,
-					"low": 8.4,
-					"precipitation": 92.1
-				},
-				{
-					"heading": "Aug",
-					"high": 17.4,
-					"low": 8.7,
-					"precipitation": 94.3
-				},
-				{
-					"heading": "Sep",
-					"high": 13.1,
-					"low": 5.1,
-					"precipitation": 66.7
-				},
-				{
-					"heading": "Oct",
-					"high": 9.3,
-					"low": 1.7,
-					"precipitation": 46.2
-				},
-				{
-					"heading": "Nov",
-					"high": 3.8,
-					"low": -2.9,
-					"precipitation": 68.9
-				},
-				{
-					"heading": "Dec",
-					"high": -0.1,
-					"low": -6.4,
-					"precipitation": 58.9
-				}
-			],
-			"lat": 43.26916667,
-			"lon": 20.8225
-		},
 		"Palić": {
 			"climate": [
 				{
@@ -829,10 +771,6 @@
 		"Vršac": {
 			"lat": 45.1167,
 			"lon": 21.3
-		},
-		"Đerdap National Park": {
-			"lat": 44.43333333,
-			"lon": 22.1
 		},
 		"Prokletije": {
 			"lat": 42.441667,

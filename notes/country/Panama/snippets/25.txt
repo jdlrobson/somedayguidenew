@@ -1,0 +1,5 @@
+https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Cloud_forest_panama_1.jpg/330px-Cloud_forest_panama_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+La Amistad International Park
+https://en.wikipedia.org/wiki/La_Amistad_International_Park
+<small>[from en.wikipedia.org]:</small> La Amistad International Park, or in Spanish Parque Internacional La Amistad, formerly La Amistad National Park, is a transboundary protected area in Latin America, management of which is shared between Costa Rica and Panama, following a recommendation by UNESCO after the park's inclusion in the World Heritage Site list in 1983. The park and surrounding biosphere reserve is one of the most outstanding conservation areas in Central America, preserving a major tract of tropical forest wilderness. It is known for its extraordinary biodiversity and endemism.
+<location lat="9.405" lon="-82.93611111"></location>

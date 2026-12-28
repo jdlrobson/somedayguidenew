@@ -3,6 +3,8 @@
 	"snippets": [],
 	"places": {
 		"Washington, D.C.": {
+			"seenL": 0,
+			"seen": 1,
 			"climate": [
 				{
 					"heading": "Jan",
@@ -84,6 +86,8 @@
 	"regions": [
 		{
 			"name": "Alabama",
+			"seenL": 0,
+			"seen": 0,
 			"climate": [
 				{
 					"precipitation": 127,
@@ -150,6 +154,8 @@
 		},
 		{
 			"name": "Alaska",
+			"seenL": 1,
+			"seen": 1,
 			"climate": [
 				{
 					"precipitation": 55.9,
@@ -228,6 +234,8 @@
 		},
 		{
 			"name": "Arizona",
+			"seenL": 1,
+			"seen": 1,
 			"climate": [
 				{
 					"high": 18.6,
@@ -306,6 +314,8 @@
 		},
 		{
 			"name": "Arkansas",
+			"seenL": 0,
+			"seen": 0,
 			"climate": [
 				{
 					"heading": "Jan",
@@ -384,6 +394,8 @@
 		},
 		{
 			"name": "California",
+			"seenL": 1,
+			"seen": 1,
 			"climate": [
 				{
 					"heading": "Jan",
@@ -462,6 +474,8 @@
 		},
 		{
 			"name": "Colorado",
+			"seenL": 1,
+			"seen": 1,
 			"climate": [
 				{
 					"high": 6.7,
@@ -516,6 +530,8 @@
 		},
 		{
 			"name": "Connecticut",
+			"seenL": 0,
+			"seen": 1,
 			"climate": [
 				{
 					"precipitation": 83.8,
@@ -582,6 +598,8 @@
 		},
 		{
 			"name": "Delaware",
+			"seenL": 0,
+			"seen": 0,
 			"climate": [
 				{
 					"precipitation": 81.3,
@@ -648,6 +666,8 @@
 		},
 		{
 			"name": "Florida",
+			"seenL": 0,
+			"seen": 1,
 			"climate": [
 				{
 					"heading": "Jan",
@@ -726,6 +746,8 @@
 		},
 		{
 			"name": "Georgia",
+			"seenL": 0,
+			"seen": 1,
 			"climate": [
 				{
 					"heading": "Jan",
@@ -804,6 +826,8 @@
 		},
 		{
 			"name": "Hawaii",
+			"seenL": 1,
+			"seen": 1,
 			"climate": [
 				{
 					"heading": "Jan",
@@ -882,6 +906,8 @@
 		},
 		{
 			"name": "Idaho",
+			"seenL": 1,
+			"seen": 1,
 			"climate": [
 				{
 					"precipitation": 35.6,
@@ -948,6 +974,8 @@
 		},
 		{
 			"name": "Illinois",
+			"seenL": 1,
+			"seen": 1,
 			"climate": [
 				{
 					"heading": "Jan",
@@ -1026,6 +1054,8 @@
 		},
 		{
 			"name": "Indiana",
+			"seenL": 0,
+			"seen": 1,
 			"climate": [
 				{
 					"high": 2,
@@ -1080,6 +1110,8 @@
 		},
 		{
 			"name": "Iowa",
+			"seenL": 0,
+			"seen": 0,
 			"climate": [
 				{
 					"precipitation": 30.5,
@@ -1146,6 +1178,8 @@
 		},
 		{
 			"name": "Kansas",
+			"seenL": 0,
+			"seen": 0,
 			"climate": [
 				{
 					"precipitation": 25.4,
@@ -1212,6 +1246,8 @@
 		},
 		{
 			"name": "Kentucky",
+			"seenL": 0,
+			"seen": 0,
 			"climate": [
 				{
 					"precipitation": 86.4,
@@ -1278,6 +1314,8 @@
 		},
 		{
 			"name": "Louisiana",
+			"seenL": 1,
+			"seen": 1,
 			"climate": [
 				{
 					"heading": "Jan",
@@ -1356,6 +1394,8 @@
 		},
 		{
 			"name": "Maine",
+			"seenL": 0,
+			"seen": 0,
 			"climate": [
 				{
 					"precipitation": 3.5,
@@ -1422,6 +1462,8 @@
 		},
 		{
 			"name": "Maryland",
+			"seenL": 0,
+			"seen": 0,
 			"climate": [
 				{
 					"precipitation": 78.7,
@@ -1488,6 +1530,8 @@
 		},
 		{
 			"name": "Massachusetts",
+			"seenL": 0,
+			"seen": 0,
 			"climate": [
 				{
 					"heading": "Jan",
@@ -1566,6 +1610,8 @@
 		},
 		{
 			"name": "Michigan",
+			"seenL": 0,
+			"seen": 0,
 			"climate": [
 				{
 					"precipitation": 63.5,
@@ -1632,6 +1678,8 @@
 		},
 		{
 			"name": "Minnesota",
+			"seenL": 0,
+			"seen": 0,
 			"climate": [
 				{
 					"heading": "Jan",
@@ -1710,6 +1758,8 @@
 		},
 		{
 			"name": "Mississippi",
+			"seenL": 0,
+			"seen": 0,
 			"climate": [
 				{
 					"precipitation": 137.2,
@@ -1776,6 +1826,8 @@
 		},
 		{
 			"name": "Missouri",
+			"seenL": 0,
+			"seen": 0,
 			"climate": [
 				{
 					"heading": "Jan",
@@ -1854,6 +1906,8 @@
 		},
 		{
 			"name": "Montana",
+			"seenL": 0,
+			"seen": 0,
 			"climate": [
 				{
 					"precipitation": 22.9,
@@ -1920,6 +1974,8 @@
 		},
 		{
 			"name": "Nebraska",
+			"seenL": 0,
+			"seen": 0,
 			"climate": [
 				{
 					"precipitation": 20.3,
@@ -1986,6 +2042,8 @@
 		},
 		{
 			"name": "Nevada",
+			"seenL": 1,
+			"seen": 1,
 			"climate": [
 				{
 					"high": 14.4,
@@ -2064,6 +2122,8 @@
 		},
 		{
 			"name": "New Hampshire",
+			"seenL": 0,
+			"seen": 0,
 			"climate": [
 				{
 					"precipitation": 53,
@@ -2130,6 +2190,8 @@
 		},
 		{
 			"name": "New Jersey",
+			"seenL": 0,
+			"seen": 0,
 			"climate": [
 				{
 					"precipitation": 86.4,
@@ -2196,6 +2258,8 @@
 		},
 		{
 			"name": "New Mexico",
+			"seenL": 1,
+			"seen": 1,
 			"climate": [
 				{
 					"high": 6.4,
@@ -2250,6 +2314,8 @@
 		},
 		{
 			"name": "New York",
+			"seenL": 1,
+			"seen": 1,
 			"climate": [
 				{
 					"heading": "Jan",
@@ -2328,6 +2394,8 @@
 		},
 		{
 			"name": "North Carolina",
+			"seenL": 0,
+			"seen": 0,
 			"climate": [
 				{
 					"heading": "Jan",
@@ -2406,6 +2474,8 @@
 		},
 		{
 			"name": "North Dakota",
+			"seenL": 0,
+			"seen": 0,
 			"climate": [
 				{
 					"precipitation": 17.8,
@@ -2472,6 +2542,8 @@
 		},
 		{
 			"name": "Ohio",
+			"seenL": 0,
+			"seen": 0,
 			"climate": [
 				{
 					"precipitation": 83.8,
@@ -2538,6 +2610,8 @@
 		},
 		{
 			"name": "Oklahoma",
+			"seenL": 0,
+			"seen": 0,
 			"climate": [
 				{
 					"heading": "Jan",
@@ -2616,6 +2690,8 @@
 		},
 		{
 			"name": "Oregon",
+			"seenL": 1,
+			"seen": 1,
 			"climate": [
 				{
 					"high": 8.3,
@@ -2670,6 +2746,8 @@
 		},
 		{
 			"name": "Pennsylvania",
+			"seenL": 0,
+			"seen": 1,
 			"climate": [
 				{
 					"heading": "Jan",
@@ -2748,6 +2826,8 @@
 		},
 		{
 			"name": "Rhode Island",
+			"seenL": 0,
+			"seen": 0,
 			"climate": [
 				{
 					"precipitation": 101.6,
@@ -2814,6 +2894,8 @@
 		},
 		{
 			"name": "South Carolina",
+			"seenL": 0,
+			"seen": 0,
 			"climate": [
 				{
 					"precipitation": 86.4,
@@ -2880,6 +2962,8 @@
 		},
 		{
 			"name": "South Dakota",
+			"seenL": 0,
+			"seen": 0,
 			"climate": [
 				{
 					"precipitation": 35.6,
@@ -2946,6 +3030,8 @@
 		},
 		{
 			"name": "Tennessee",
+			"seenL": 0,
+			"seen": 1,
 			"climate": [
 				{
 					"heading": "Jan",
@@ -3024,6 +3110,8 @@
 		},
 		{
 			"name": "Texas",
+			"seenL": 1,
+			"seen": 1,
 			"climate": [
 				{
 					"heading": "Jan",
@@ -3102,6 +3190,8 @@
 		},
 		{
 			"name": "Utah",
+			"seenL": 0,
+			"seen": 0,
 			"climate": [
 				{
 					"precipitation": 35.6,
@@ -3168,6 +3258,8 @@
 		},
 		{
 			"name": "Vermont",
+			"seenL": 0,
+			"seen": 0,
 			"climate": [
 				{
 					"precipitation": 58.4,
@@ -3234,6 +3326,8 @@
 		},
 		{
 			"name": "Virginia",
+			"seenL": 0,
+			"seen": 0,
 			"climate": [
 				{
 					"precipitation": 81.3,
@@ -3300,6 +3394,8 @@
 		},
 		{
 			"name": "Washington",
+			"seenL": 1,
+			"seen": 1,
 			"climate": [
 				{
 					"heading": "Jan",
@@ -3378,6 +3474,8 @@
 		},
 		{
 			"name": "West Virginia",
+			"seenL": 0,
+			"seen": 0,
 			"climate": [
 				{
 					"precipitation": 83.8,
@@ -3444,6 +3542,8 @@
 		},
 		{
 			"name": "Wisconsin",
+			"seenL": 0,
+			"seen": 0,
 			"climate": [
 				{
 					"precipitation": 45.7,
@@ -3510,6 +3610,8 @@
 		},
 		{
 			"name": "Wyoming",
+			"seenL": 0,
+			"seen": 0,
 			"climate": [
 				{
 					"precipitation": 38.1,

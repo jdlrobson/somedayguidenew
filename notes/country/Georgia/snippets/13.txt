@@ -1,1 +1,5 @@
+https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Central_Caucasus.png/330px-Central_Caucasus.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+Georgian Military Road
 https://en.wikipedia.org/wiki/Georgian_Military_Road
+<small>[from en.wikipedia.org]:</small> The Georgian Military Road or Georgian Military Highway is the historic name for a major route through the Caucasus from Georgia to Russia. Alternative routes across the mountains include the Ossetian Military Road and the Transcaucasian Highway.
+<location lat="42.5042" lon="44.4538"></location>

@@ -87,6 +87,16 @@
 			"title": "Beavers in Vancouver"
 		},
 		{
+			"id": "18",
+			"text": "<small>[from en.wikipedia.org]:</small> The Winnipeg–Churchill train is a twice weekly passenger train operated by Via Rail Canada between Winnipeg and Churchill, Manitoba. It is the only dry-land connection between Churchill and the rest of Canada.",
+			"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/VIA_Rail_Winnipeg%E2%80%93Churchill_Train_at_Churchill_Railway_Station_2024-09-17.jpg/330px-VIA_Rail_Winnipeg%E2%80%93Churchill_Train_at_Churchill_Railway_Station_2024-09-17.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+			"source": "",
+			"type": "url",
+			"embed": false,
+			"title": "Winnipeg–Churchill train",
+			"url": "https://en.wikipedia.org/wiki/Winnipeg%E2%80%93Churchill_train"
+		},
+		{
 			"id": "2",
 			"src": "https://www.instagram.com/p/UT9AF7s2Pf",
 			"source": "",

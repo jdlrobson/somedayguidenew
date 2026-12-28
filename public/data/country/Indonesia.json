@@ -157,6 +157,36 @@
 			"embed": true
 		},
 		{
+			"id": "30",
+			"text": "<small>[from en.wikipedia.org]:</small> Kerinci Seblat National Park is the largest national park on the island of Sumatra, Indonesia. It has a total area of 13,791 km2 and spans four provinces: West Sumatra, Jambi, Bengkulu, and South Sumatra.",
+			"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Mount_Kerinci_from_Kayuaro.jpg/330px-Mount_Kerinci_from_Kayuaro.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+			"source": "",
+			"type": "url",
+			"embed": false,
+			"title": "Kerinci Seblat National Park",
+			"url": "https://en.wikipedia.org/wiki/Kerinci_Seblat_National_Park"
+		},
+		{
+			"id": "31",
+			"text": "<small>[from en.wikipedia.org]:</small> Bromo Tengger Semeru National Park is a national park located in East Java, Indonesia, to the east of Malang, to the west of Lumajang, to the south of Pasuruan and Probolinggo, and to the southeast of Surabaya, the capital of East Java. It is the only conservation area in Indonesia that has a sand sea, the Tengger Sand Sea, across which is the caldera of an ancient volcano (Tengger) from which four new volcanic cones have emerged. This unique feature covers a total area of 5,250 hectares at an altitude of about 2,100 meters (6,900 ft). The massif also contains the highest mountain in Java, Mount Semeru, four lakes, and 50 rivers. It is named after the Tenggerese people. The explosion of the volcano that created the caldera, happened ca. 45.000 years ago, in an event similar to the Krakatau eruption.",
+			"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Andhika_bayu_nugraha-taman_nasional_bromo_tengger_semeru.jpg/330px-Andhika_bayu_nugraha-taman_nasional_bromo_tengger_semeru.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+			"source": "",
+			"type": "url",
+			"embed": false,
+			"title": "Bromo Tengger Semeru National Park",
+			"url": "https://en.wikipedia.org/wiki/Bromo_Tengger_Semeru_National_Park"
+		},
+		{
+			"id": "32",
+			"text": "<small>[from en.wikipedia.org]:</small> Komodo National Park is a national park in Indonesia within the Lesser Sunda Islands in the border region between the provinces of East Nusa Tenggara and West Nusa Tenggara. The park includes the three larger islands—Komodo, Padar and Rinca—and 26 smaller ones, with a total area of 1,733 km2 (669 sq mi), with 603 km2 (233 sq mi) of it land. The park was founded in 1980 to protect the Komodo dragon, the world's largest lizard. Later it was dedicated to protecting other species, including marine species. In 1991 the park was declared a UNESCO World Heritage Site and a Man and Biosphere Reserve. It is considered one of the world's 25 biodiversity hotspots.",
+			"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Komodo_dragon_at_Komodo_National_Park.jpg/330px-Komodo_dragon_at_Komodo_National_Park.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+			"source": "",
+			"type": "url",
+			"embed": false,
+			"title": "Komodo National Park",
+			"url": "https://en.wikipedia.org/wiki/Komodo_National_Park"
+		},
+		{
 			"id": "4",
 			"src": "https://www.instagram.com/p/-kdr3Xs2Hs/",
 			"source": "",
@@ -746,84 +776,6 @@
 			"lat": -7.80138889,
 			"lon": 110.36444444
 		},
-		"Bromo-Tengger-Semeru National Park": {
-			"climate": [
-				{
-					"heading": "Jan",
-					"high": 16.5,
-					"low": 9.2,
-					"precipitation": 297
-				},
-				{
-					"heading": "Feb",
-					"high": 16.7,
-					"low": 9.1,
-					"precipitation": 337
-				},
-				{
-					"heading": "Mar",
-					"high": 16.9,
-					"low": 9.6,
-					"precipitation": 350
-				},
-				{
-					"heading": "Apr",
-					"high": 16.7,
-					"low": 9,
-					"precipitation": 184
-				},
-				{
-					"heading": "May",
-					"high": 16.7,
-					"low": 8.6,
-					"precipitation": 105
-				},
-				{
-					"heading": "Jun",
-					"high": 16.1,
-					"low": 7.8,
-					"precipitation": 64
-				},
-				{
-					"heading": "Jul",
-					"high": 15.6,
-					"low": 6.7,
-					"precipitation": 37
-				},
-				{
-					"heading": "Aug",
-					"high": 15.8,
-					"low": 6.8,
-					"precipitation": 15
-				},
-				{
-					"heading": "Sep",
-					"high": 16.3,
-					"low": 7.2,
-					"precipitation": 19
-				},
-				{
-					"heading": "Oct",
-					"high": 16.9,
-					"low": 8.3,
-					"precipitation": 69
-				},
-				{
-					"heading": "Nov",
-					"high": 16.7,
-					"low": 9.5,
-					"precipitation": 141
-				},
-				{
-					"heading": "Dec",
-					"high": 16.6,
-					"low": 9.2,
-					"precipitation": 315
-				}
-			],
-			"lat": -8.0167,
-			"lon": 112.9167
-		},
 		"Bunaken": {
 			"climate": [
 				{
@@ -913,14 +865,6 @@
 		"Borobudur": {
 			"lat": -7.6,
 			"lon": 110.2
-		},
-		"Kerinci Seblat National Park": {
-			"lat": -2.4167,
-			"lon": 101.4833
-		},
-		"Komodo National Park": {
-			"lat": -8.54,
-			"lon": 119.48
 		},
 		"Lombok": {
 			"lat": -8.565,

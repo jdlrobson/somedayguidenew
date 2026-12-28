@@ -1,0 +1,5 @@
+https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Coiba.JPG/330px-Coiba.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+Coiba
+https://en.wikipedia.org/wiki/Coiba#Coiba_National_Park
+<small>[from en.wikipedia.org]:</small> Coiba is the largest island in Central America, with an area of 494 km2 (191 sq mi), off the Pacific coast of the Panamanian province of Veraguas. It is part of the Montijo District of that province.
+<location lat="7.48" lon="-81.79"></location>

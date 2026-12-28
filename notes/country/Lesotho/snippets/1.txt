@@ -1,1 +1,5 @@
+https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/T%C5%A1ehlanyane_National_Park.jpg/330px-T%C5%A1ehlanyane_National_Park.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+Ts'ehlanyane National Park
 https://en.wikipedia.org/wiki/Ts%27ehlanyane_National_Park
+<small>[from en.wikipedia.org]:</small> Ts'ehlanyane National Park is a National Park in Lesotho. It is located in the Maloti Mountains in Leribe District, and is part of the larger Maloti-Drakensberg Transfrontier Conservation Area. This Lesotho northern park protects a high-altitude, 2,600-metre (8,500 ft) patch of rugged wilderness, including one of Lesotho’s only remaining stands of indigenous forest with a number of rare undergrowth plants that are unique to this woodland habitat.
+<location lat="-29" lon="28.41666667"></location>

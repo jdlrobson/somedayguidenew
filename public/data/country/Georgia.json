@@ -30,6 +30,16 @@
 			"embed": true
 		},
 		{
+			"id": "13",
+			"text": "<small>[from en.wikipedia.org]:</small> The Georgian Military Road or Georgian Military Highway is the historic name for a major route through the Caucasus from Georgia to Russia. Alternative routes across the mountains include the Ossetian Military Road and the Transcaucasian Highway.",
+			"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Central_Caucasus.png/330px-Central_Caucasus.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+			"source": "",
+			"type": "url",
+			"embed": false,
+			"title": "Georgian Military Road",
+			"url": "https://en.wikipedia.org/wiki/Georgian_Military_Road"
+		},
+		{
 			"id": "2",
 			"src": "https://www.instagram.com/p/BjFnbd7l2KJ",
 			"source": "",
@@ -730,10 +740,6 @@
 		"Bakuriani": {
 			"lat": 41.75,
 			"lon": 43.53333333
-		},
-		"Georgian Military Highway": {
-			"lat": 42.578872,
-			"lon": 44.524727
 		},
 		"Kakheti": {
 			"lat": 41.75,

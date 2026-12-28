@@ -37,6 +37,16 @@
 			"embed": false,
 			"title": "Wat Rong Khun",
 			"url": "https://en.wikipedia.org/wiki/Wat_Rong_Khun"
+		},
+		{
+			"id": "5",
+			"text": "<small>[from en.wikipedia.org]:</small> Khao Sok National Park is in Surat Thani Province, Thailand. Its area is 461,712 rai ~ 739 square kilometres (285 sq mi), and it includes the 165 km2 (64 sq mi) Cheow Lan Lake contained by the Ratchaprapha Dam. The park is the largest area of virgin forest in southern Thailand and is a remnant of rain forest which is older and more diverse than the Amazon rainforest.",
+			"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/1022_KhaoSokNationalPark_2.jpg/330px-1022_KhaoSokNationalPark_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+			"source": "",
+			"type": "url",
+			"embed": false,
+			"title": "Khao Sok National Park",
+			"url": "https://en.wikipedia.org/wiki/Khao_Sok_National_Park"
 		}
 	],
 	"places": {
@@ -664,89 +674,6 @@
 			"lat": 9.14142,
 			"lon": 99.32945
 		},
-		"Khao Sok National Park": {
-			"climate": [
-				{
-					"heading": "Jan",
-					"precipitation": null,
-					"high": null,
-					"low": null
-				},
-				{
-					"heading": "Feb",
-					"precipitation": null,
-					"high": null,
-					"low": null
-				},
-				{
-					"heading": "Mar",
-					"precipitation": null,
-					"high": null,
-					"low": null
-				},
-				{
-					"heading": "Apr",
-					"precipitation": null,
-					"high": null,
-					"low": null
-				},
-				{
-					"heading": "May",
-					"precipitation": null,
-					"high": null,
-					"low": null
-				},
-				{
-					"heading": "Jun",
-					"precipitation": null,
-					"high": null,
-					"low": null
-				},
-				{
-					"heading": "Jul",
-					"precipitation": null,
-					"high": null,
-					"low": null
-				},
-				{
-					"heading": "Aug",
-					"precipitation": null,
-					"high": null,
-					"low": null
-				},
-				{
-					"heading": "Sep",
-					"precipitation": null,
-					"high": null,
-					"low": null
-				},
-				{
-					"heading": "Oct",
-					"precipitation": null,
-					"high": null,
-					"low": null
-				},
-				{
-					"heading": "Nov",
-					"precipitation": null,
-					"high": null,
-					"low": null
-				},
-				{
-					"heading": "Dec",
-					"precipitation": null,
-					"high": null,
-					"low": null
-				},
-				{
-					"precipitation": null,
-					"high": null,
-					"low": null
-				}
-			],
-			"lat": 8.90407,
-			"lon": 98.535
-		},
 		"Ko Chang": {
 			"climate": [
 				{
@@ -981,84 +908,6 @@
 			"lat": 7.98376,
 			"lon": 98.33107
 		},
-		"Singapore": {
-			"climate": [
-				{
-					"heading": "Jan",
-					"high": 30.4,
-					"low": 23.9,
-					"precipitation": 234.6
-				},
-				{
-					"heading": "Feb",
-					"high": 31.7,
-					"low": 24.3,
-					"precipitation": 112.8
-				},
-				{
-					"heading": "Mar",
-					"high": 32,
-					"low": 24.6,
-					"precipitation": 170.3
-				},
-				{
-					"heading": "Apr",
-					"high": 32.3,
-					"low": 25,
-					"precipitation": 154.8
-				},
-				{
-					"heading": "May",
-					"high": 32.2,
-					"low": 25.4,
-					"precipitation": 171.2
-				},
-				{
-					"heading": "Jun",
-					"high": 32,
-					"low": 25.4,
-					"precipitation": 130.7
-				},
-				{
-					"heading": "Jul",
-					"high": 31.3,
-					"low": 25,
-					"precipitation": 154.4
-				},
-				{
-					"heading": "Aug",
-					"high": 31.4,
-					"low": 25,
-					"precipitation": 148.9
-				},
-				{
-					"heading": "Sep",
-					"high": 31.4,
-					"low": 24.8,
-					"precipitation": 156.5
-				},
-				{
-					"heading": "Oct",
-					"high": 31.7,
-					"low": 24.7,
-					"precipitation": 154.6
-				},
-				{
-					"heading": "Nov",
-					"high": 31.1,
-					"low": 24.3,
-					"precipitation": 258.5
-				},
-				{
-					"heading": "Dec",
-					"high": 30.2,
-					"low": 24,
-					"precipitation": 318.6
-				}
-			],
-			"lat": 1.28333333,
-			"lon": 103.83333333
-		},
 		"Ko Pha-ngan": {
 			"climate": [
 				{
@@ -1136,10 +985,6 @@
 			],
 			"lat": 9.73,
 			"lon": 100.04
-		},
-		"Laos": {},
-		"Vietnam": {},
-		"Indonesia": {},
-		"Australia": {}
+		}
 	}
 }

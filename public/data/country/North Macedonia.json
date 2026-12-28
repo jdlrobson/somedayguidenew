@@ -481,84 +481,6 @@
 			"lat": 41.43888889,
 			"lon": 22.63888889
 		},
-		"Mavrovo National Park": {
-			"climate": [
-				{
-					"heading": "Jan",
-					"precipitation": 101,
-					"high": -5,
-					"low": -10
-				},
-				{
-					"heading": "Feb",
-					"precipitation": 117,
-					"high": -2,
-					"low": -9
-				},
-				{
-					"heading": "Mar",
-					"precipitation": 97,
-					"high": 4,
-					"low": -5
-				},
-				{
-					"heading": "Apr",
-					"precipitation": 122,
-					"high": 12,
-					"low": -1
-				},
-				{
-					"heading": "May",
-					"precipitation": 132,
-					"high": 18,
-					"low": 6
-				},
-				{
-					"heading": "Jun",
-					"precipitation": 54,
-					"high": 20,
-					"low": 9
-				},
-				{
-					"heading": "Jul",
-					"precipitation": 50,
-					"high": 23,
-					"low": 13
-				},
-				{
-					"heading": "Aug",
-					"precipitation": 34,
-					"high": 23,
-					"low": 12
-				},
-				{
-					"heading": "Sep",
-					"precipitation": 111,
-					"high": 17,
-					"low": 6
-				},
-				{
-					"heading": "Oct",
-					"precipitation": 98,
-					"high": 14,
-					"low": 4
-				},
-				{
-					"heading": "Nov",
-					"precipitation": 133,
-					"high": 7,
-					"low": -2
-				},
-				{
-					"heading": "Dec",
-					"precipitation": 110,
-					"high": -2,
-					"low": -9
-				}
-			],
-			"lat": 41.68333333,
-			"lon": 20.7
-		},
 		"Kratovo": {
 			"lat": 42.06666667,
 			"lon": 22.18333333
@@ -566,14 +488,6 @@
 		"Veles": {
 			"lat": 41.71527778,
 			"lon": 21.77527778
-		},
-		"Galičica National Park": {
-			"lat": 40.9417,
-			"lon": 20.8064
-		},
-		"Pelister National Park": {
-			"lat": 41,
-			"lon": 21.24
 		},
 		"Vevčani": {
 			"lat": 41.24027778,

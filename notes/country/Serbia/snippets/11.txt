@@ -1,0 +1,5 @@
+https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Nacionalni_park_Kopaonik_12.jpg/330px-Nacionalni_park_Kopaonik_12.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+Kopaonik
+https://en.wikipedia.org/wiki/Kopaonik#National_park
+<small>[from en.wikipedia.org]:</small> Kopaonik is a mountain located in Serbia and Kosovo. Its highest peak, the Pančić Peak, has an elevation of 2,017 m (6,617 ft) above sea level. The central part of the Kopaonik plateau, including the national park and the Kopaonik ski resort, is located on the Serbian side of the mountain.
+<location lat="43.26916667" lon="20.8225"></location>

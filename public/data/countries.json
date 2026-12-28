@@ -2087,9 +2087,9 @@
 			],
 			"currency": "CAD"
 		},
-		"snippets": 18,
+		"snippets": 19,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:False_Creek_morning.jpg",
-		"updated": "2026-11-23T12:12:14.134Z"
+		"updated": "2026-12-28T00:35:01.354Z"
 	},
 	"Cape Verde": {
 		"thumbnail": "/images/upload_wikimedia_org_wikipedia_commons_thumb_a_a2_Casal_na_Praia_de_Leste_jpg_440px-Casal_na_Praia_de_Leste.jpg",
@@ -4679,7 +4679,6 @@
 			"Telavi",
 			"Northwestern Georgia",
 			"Bakuriani",
-			"Georgian Military Highway",
 			"Kakheti",
 			"Kazbegi",
 			"Pasanauri",
@@ -4702,10 +4701,10 @@
 				"Abkhaz"
 			]
 		},
-		"snippets": 12,
+		"snippets": 13,
 		"zoom": 6,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Rustaveli_National_Theater_in_Georgia_%28Europe%29%2C_built_19th_century_in_Rococo_style.jpg",
-		"updated": "2025-08-23T04:25:50.575Z"
+		"updated": "2026-12-27T23:43:16.452Z"
 	},
 	"Germany": {
 		"zoom": 5,
@@ -5532,7 +5531,7 @@
 				"Icelandic"
 			]
 		},
-		"snippets": 4,
+		"snippets": 8,
 		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Thingvellir_village_from_above.JPG",
 		"updated": "2026-12-27T23:27:18.123Z"
@@ -5655,10 +5654,6 @@
 			"Hampi",
 			"Khajuraho",
 			"Konark",
-			"Indian national parks and wildlife sanctuaries",
-			"Indian zoos and botanical gardens",
-			"Natural wonders of India",
-			"UNESCO World Heritage List (India)",
 			"Khuldabad",
 			"Mapusa",
 			"Old Goa",
@@ -5686,7 +5681,7 @@
 		},
 		"snippets": 13,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Varanasikedarghat.JPG",
-		"updated": "2025-08-23T04:25:50.581Z"
+		"updated": "2026-12-27T23:40:35.979Z"
 	},
 	"Indonesia": {
 		"zoom": 3,
@@ -5741,13 +5736,10 @@
 			"Medan",
 			"Surabaya",
 			"Yogyakarta",
-			"Bromo-Tengger-Semeru National Park",
 			"Bunaken",
 			"Jayapura",
 			"Kuta",
 			"Borobudur",
-			"Kerinci Seblat National Park",
-			"Komodo National Park",
 			"Lombok",
 			"Tana Toraja",
 			"Bintan",
@@ -5775,9 +5767,9 @@
 			],
 			"currency": "IDR"
 		},
-		"snippets": 27,
+		"snippets": 30,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:WayangKulit_Scene_Zoom.JPG",
-		"updated": "2025-08-23T04:07:27.176Z"
+		"updated": "2026-12-27T23:43:16.455Z"
 	},
 	"Iran": {
 		"zoom": 4,
@@ -7017,7 +7009,6 @@
 		],
 		"destinations": [
 			"Maseru",
-			"Sehlabathebe National Park",
 			"Hlotse",
 			"Mafeteng",
 			"Mohale's Hoek",
@@ -7027,7 +7018,6 @@
 			"Teyateyaneng",
 			"Thaba-Tseka",
 			"Oxbow (Lesotho)",
-			"Ts'ehlanyane National Park",
 			"Morija",
 			"Semonkong",
 			"Thaba Bosiu",
@@ -7046,10 +7036,10 @@
 				"Sesotho"
 			]
 		},
-		"snippets": 0,
+		"snippets": 2,
 		"zoom": 7,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Lesotho_snow_-_panoramio.jpg",
-		"updated": "2025-08-23T04:25:50.590Z"
+		"updated": "2026-12-27T23:43:16.459Z"
 	},
 	"Liberia": {
 		"thumbnail": "/images/ad_wikimedia_org_wikipedia_commons_thumb_0_0b_Downtown_Monrovia_3348917715_67a2002529_jpg_2560px-Downtown_Monrovia_3348917715_67a2002529.jpg",
@@ -7387,11 +7377,8 @@
 			"Ohrid",
 			"Prilep",
 			"Strumica",
-			"Mavrovo National Park",
 			"Kratovo",
 			"Veles",
-			"Galičica National Park",
-			"Pelister National Park",
 			"Vevčani",
 			"Elšani",
 			"Resen"
@@ -7415,7 +7402,7 @@
 		},
 		"snippets": 1,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Iglesia_San_Juan_Kaneo%2C_Ohrid%2C_Macedonia_del_Norte%2C_2014-04-17%2C_DD_19.jpg",
-		"updated": "2025-08-23T04:25:50.591Z"
+		"updated": "2026-12-28T00:44:39.621Z"
 	},
 	"Madagascar": {
 		"thumbnail": "/images/upload_wikimedia_org_wikipedia_commons_thumb_f_ff_Katta_család_jpg_500px-Katta_család.jpg",
@@ -8793,7 +8780,6 @@
 			"Bharatpur (Nepal)",
 			"Nepalgunj",
 			"Patan",
-			"Chitwan National Park",
 			"Daman (Nepal)",
 			"Khumbu",
 			"Nagarkot",
@@ -8815,7 +8801,7 @@
 		"snippets": 9,
 		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Kathmandu_Valley.jpg",
-		"updated": "2025-08-23T04:25:50.602Z"
+		"updated": "2026-12-28T00:44:39.649Z"
 	},
 	"Netherlands": {
 		"seen": 9,
@@ -9579,18 +9565,7 @@
 			"Panama City",
 			"Boquete",
 			"Colon (Panama)",
-			"David (Panama)",
-			"Balboa",
-			"Boca Chica",
-			"Gamboa",
-			"Portobelo",
-			"Coiba National Marine Park",
-			"La Amistad International Park",
-			"El Valle",
-			"Pearl Islands",
-			"San Blas Islands",
-			"Taboga",
-			"Bastimentos"
+			"David (Panama)"
 		],
 		"wb": "Q804",
 		"neighbors": [
@@ -9605,10 +9580,10 @@
 			],
 			"currency": "PAB"
 		},
-		"snippets": 24,
+		"snippets": 26,
 		"zoom": 6,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Lock_-_panoramio_-_---%3DXEON%3D---_%281%29.jpg",
-		"updated": "2025-08-23T04:25:50.607Z"
+		"updated": "2026-12-28T00:42:58.013Z"
 	},
 	"Papua New Guinea": {
 		"zoom": 3,
@@ -9882,6 +9857,9 @@
 	},
 	"Taiwan": {
 		"UN": false,
+		"lat": 23.54619345281559,
+		"lon": 120.93885889191266,
+		"zoom": 6,
 		"title": "Taiwan",
 		"neighbors": [
 			"Japan",
@@ -10133,7 +10111,7 @@
 			],
 			"currency": "PLN"
 		},
-		"snippets": 4,
+		"snippets": 9,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Ayuntamiento_Principal%2C_Gdansk%2C_Polonia%2C_2013-05-20%2C_DD_01.jpg",
 		"updated": "2026-12-27T23:27:18.142Z"
 	},
@@ -10200,9 +10178,7 @@
 			"Fátima",
 			"Nazaré",
 			"Óbidos",
-			"Peneda-Gerês National Park",
 			"Serra da Estrela",
-			"Sintra",
 			"Pinhel"
 		],
 		"wb": "Q45",
@@ -10221,7 +10197,7 @@
 		"snippets": 13,
 		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Praia_da_Marinha_%282012-09-27%29%2C_by_Klugschnacker_in_Wikipedia_%2886%29.JPG",
-		"updated": "2025-08-23T04:25:50.611Z"
+		"updated": "2026-12-28T00:44:39.659Z"
 	},
 	"Qatar": {
 		"thumbnail": "/images/upload_wikimedia_org_wikipedia_commons_thumb_f_fb_Fort_Zubara,_Qatar_(2371639734)_jpg_440px-Fort_Zubara,_Qatar_(2371639734).jpg",
@@ -10986,13 +10962,11 @@
 			"Niš",
 			"Novi Sad",
 			"Sremska Mitrovica",
-			"Kopaonik National Park",
 			"Palić",
 			"Zlatibor",
 			"Požarevac",
 			"Subotica",
 			"Vršac",
-			"Đerdap National Park",
 			"Prokletije",
 			"Sokobanja"
 		],
@@ -11022,9 +10996,9 @@
 			],
 			"currency": "RSD"
 		},
-		"snippets": 14,
+		"snippets": 16,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Subotica%2C_radnice.jpg",
-		"updated": "2025-08-23T04:25:50.615Z"
+		"updated": "2026-12-28T00:41:55.282Z"
 	},
 	"Seychelles": {
 		"thumbnail": "/images/media_org_wikipedia_commons_thumb_0_07_LA_DIGUE,_SEYCHELLES,_2015_-_panoramio_(24)_jpg_440px-LA_DIGUE,_SEYCHELLES,_2015_-_panoramio_(24).jpg",
@@ -12334,16 +12308,10 @@
 			"Nakhon Ratchasima",
 			"Pattaya",
 			"Surat Thani",
-			"Khao Sok National Park",
 			"Ko Chang",
 			"Ko Samui",
 			"Phuket",
-			"Singapore",
-			"Ko Pha-ngan",
-			"Laos",
-			"Vietnam",
-			"Indonesia",
-			"Australia"
+			"Ko Pha-ngan"
 		],
 		"wb": "Q869",
 		"neighbors": [
@@ -12360,9 +12328,9 @@
 			],
 			"currency": "THB"
 		},
-		"snippets": 5,
+		"snippets": 6,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:WatRajnadda_Garland.JPG",
-		"updated": "2025-08-23T04:25:50.623Z"
+		"updated": "2026-12-28T00:42:17.248Z"
 	},
 	"Togo": {
 		"thumbnail": "/images/upload_wikimedia_org_wikipedia_commons_thumb_8_8d_Lomé-Monument_de_l'Indépendance_jpg_440px-Lomé-Monument_de_l'Indépendance.jpg",
@@ -12461,8 +12429,7 @@
 			"Chaguanas",
 			"Point Fortin",
 			"Scarborough (Trinidad and Tobago)",
-			"Port of Spain",
-			"Trinidad"
+			"Port of Spain"
 		],
 		"wb": "Q754",
 		"neighbors": [
@@ -12479,7 +12446,7 @@
 		"snippets": 12,
 		"zoom": 7,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Paria_Arch.JPG",
-		"updated": "2025-08-23T04:25:50.624Z"
+		"updated": "2026-12-28T00:44:39.672Z"
 	},
 	"Tunisia": {
 		"seen": 7,

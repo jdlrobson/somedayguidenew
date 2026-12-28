@@ -1,1 +1,5 @@
+https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Early_Morning_view_from_Sehlabathebe_House_-_panoramio.jpg/330px-Early_Morning_view_from_Sehlabathebe_House_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail
+Sehlabathebe National Park
 https://en.wikipedia.org/wiki/Sehlabathebe_National_Park
+<small>[from en.wikipedia.org]:</small> The Sehlabathebe National Park is located in the Maloti Mountains in Qacha's Nek District, Lesotho and is part of the Maloti-Drakensberg World Heritage Site. The park was first established on 8 May 1969 and since then, is recognised as important in terms of biological diversity and cultural heritage. The landscape is dominated by grasslands of various types. The larger ecosystem functions provide freshwater to Lesotho, South Africa, and Namibia.
+<location lat="-29.899" lon="29.121"></location>

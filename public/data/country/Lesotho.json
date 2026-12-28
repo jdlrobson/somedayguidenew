@@ -1,6 +1,27 @@
 {
 	"note": "<p>n/a</p>\n",
-	"snippets": [],
+	"snippets": [
+		{
+			"id": "1",
+			"text": "<small>[from en.wikipedia.org]:</small> Ts'ehlanyane National Park is a National Park in Lesotho. It is located in the Maloti Mountains in Leribe District, and is part of the larger Maloti-Drakensberg Transfrontier Conservation Area. This Lesotho northern park protects a high-altitude, 2,600-metre (8,500 ft) patch of rugged wilderness, including one of Lesotho’s only remaining stands of indigenous forest with a number of rare undergrowth plants that are unique to this woodland habitat.",
+			"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/T%C5%A1ehlanyane_National_Park.jpg/330px-T%C5%A1ehlanyane_National_Park.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+			"source": "",
+			"type": "url",
+			"embed": false,
+			"title": "Ts'ehlanyane National Park",
+			"url": "https://en.wikipedia.org/wiki/Ts%27ehlanyane_National_Park"
+		},
+		{
+			"id": "2",
+			"text": "<small>[from en.wikipedia.org]:</small> The Sehlabathebe National Park is located in the Maloti Mountains in Qacha's Nek District, Lesotho and is part of the Maloti-Drakensberg World Heritage Site. The park was first established on 8 May 1969 and since then, is recognised as important in terms of biological diversity and cultural heritage. The landscape is dominated by grasslands of various types. The larger ecosystem functions provide freshwater to Lesotho, South Africa, and Namibia.",
+			"src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Early_Morning_view_from_Sehlabathebe_House_-_panoramio.jpg/330px-Early_Morning_view_from_Sehlabathebe_House_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+			"source": "",
+			"type": "url",
+			"embed": false,
+			"title": "Sehlabathebe National Park",
+			"url": "https://en.wikipedia.org/wiki/Sehlabathebe_National_Park"
+		}
+	],
 	"places": {
 		"Maseru": {
 			"climate": [
@@ -80,84 +101,6 @@
 			"lat": -29.31,
 			"lon": 27.48
 		},
-		"Sehlabathebe National Park": {
-			"climate": [
-				{
-					"heading": "Jan",
-					"precipitation": 187,
-					"high": 25,
-					"low": 10
-				},
-				{
-					"heading": "Feb",
-					"precipitation": 177,
-					"high": 22,
-					"low": 11
-				},
-				{
-					"heading": "Mar",
-					"precipitation": 158,
-					"high": 21,
-					"low": 9
-				},
-				{
-					"heading": "Apr",
-					"precipitation": 57,
-					"high": 19,
-					"low": 6
-				},
-				{
-					"heading": "May",
-					"precipitation": 14,
-					"high": 16,
-					"low": 2
-				},
-				{
-					"heading": "Jun",
-					"precipitation": 8,
-					"high": 13,
-					"low": 1
-				},
-				{
-					"heading": "Jul",
-					"precipitation": 8,
-					"high": 14,
-					"low": 0
-				},
-				{
-					"heading": "Aug",
-					"precipitation": 33,
-					"high": 19,
-					"low": 2
-				},
-				{
-					"heading": "Sep",
-					"precipitation": 68,
-					"high": 23,
-					"low": 4
-				},
-				{
-					"heading": "Oct",
-					"precipitation": 97,
-					"high": 27,
-					"low": 7
-				},
-				{
-					"heading": "Nov",
-					"precipitation": 128,
-					"high": 28,
-					"low": 8
-				},
-				{
-					"heading": "Dec",
-					"precipitation": 188,
-					"high": 25,
-					"low": 9
-				}
-			],
-			"lat": -29.899,
-			"lon": 29.121
-		},
 		"Hlotse": {
 			"lat": -28.87336111,
 			"lon": 28.04158333
@@ -193,10 +136,6 @@
 		"Oxbow (Lesotho)": {
 			"lat": -28.7708,
 			"lon": 28.6397
-		},
-		"Ts'ehlanyane National Park": {
-			"lat": -29,
-			"lon": 28.4167
 		},
 		"Morija": {
 			"lat": -29.6333,

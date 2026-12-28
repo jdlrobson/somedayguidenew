@@ -3,5 +3,4 @@ Coro
 Maracaibo
 San Cristóbal (Venezuela)
 Margarita Island
-Mochima National Park
 Mérida (city, Venezuela)
