@@ -148,6 +148,8 @@ const getThumbnail = ( n ) => {
                 <Postit v-for="(d, i) in Object.keys(places)"
                     :title="d"
                     :embed="true">
+                    <span class="no" v-if="places[d].seen">✔️</span>
+                    <span class="no noL" v-if="places[d].seenL">✔️</span>
                     <climate v-if="places[d] && places[d].climate" :climate="places[d].climate">
                     </climate>
                     <div v-else>No climate information available.</div>
@@ -159,6 +161,8 @@ const getThumbnail = ( n ) => {
                     :thumbnail="region.thumbnail"
                     :embed="true"
                 >
+                    <span class="no" v-if="region.seen">✔️</span>
+                    <span class="no noL" v-if="region.seenL">✔️</span>
                     <climate v-if="region.climate" :climate="region.climate">
                     </climate>
                 </Postit>
@@ -179,5 +183,26 @@ const getThumbnail = ( n ) => {
     flex-flow: row;
     flex-wrap: wrap;
     justify-content: space-between;
+}
+.postit .no {
+  position: absolute;
+  right: 0;
+  z-index: 10;
+  background: yellow;
+  color: black;
+  width: 38px;
+  height: 20px;
+  top: 29px;
+  padding: 4px;
+  opacity: 0.8;
+  font-size: 0.75rem;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.postit .noL {
+  top: 8px;
+  background: #afaff3;
 }
 </style>
