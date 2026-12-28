@@ -3304,36 +3304,7 @@
 		"destinations": [
 			"Copenhagen",
 			"Aalborg",
-			"Aarhus",
-			"Esbjerg",
-			"Nykøbing Falster",
-			"Odense",
-			"Skagen",
-			"Anholt",
-			"Varberg",
-			"Roskilde",
-			"Sønderborg",
-			"Ertholmene",
-			"Femø",
-			"Fanø",
-			"Hirsholmene",
-			"Læsø",
-			"Samsø",
-			"Iceland",
-			"Faroe Islands",
-			"Greenland",
-			"Hanstholm",
-			"Jutland",
-			"Seyðisfjörður",
-			"Longyearbyen",
-			"Svalbard",
-			"Sweden",
-			"Frederikshavn",
-			"Grenaa",
-			"Hirtshals",
-			"Stevns",
-			"Grenå",
-			"Tórshavn"
+			"Aarhus"
 		],
 		"wb": "Q35",
 		"neighbors": [
@@ -3353,7 +3324,7 @@
 		"snippets": 8,
 		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Mound_Denmark.jpg",
-		"updated": "2026-12-28T00:49:27.802Z"
+		"updated": "2026-12-28T01:05:09.131Z"
 	},
 	"Djibouti": {
 		"thumbnail": "/images/upload_wikimedia_org_wikipedia_commons_thumb_d_dc_Lake_Assal_3-Djibouti_jpg_440px-Lake_Assal_3-Djibouti.jpg",
@@ -5131,15 +5102,7 @@
 		],
 		"links": [],
 		"destinations": [
-			"Port-au-Prince",
-			"Cap-Haïtien",
-			"Gonaïves",
-			"Jacmel",
-			"Jérémie",
-			"Les Cayes",
-			"Port-de-Paix",
-			"Port-Salut",
-			"Pétion-Ville"
+			"Port-au-Prince"
 		],
 		"wb": "Q790",
 		"neighbors": [
@@ -5157,7 +5120,7 @@
 		"snippets": 0,
 		"zoom": 7,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Statue_de_Dessalines_%281082761489%29.jpg",
-		"updated": "2025-08-23T03:59:02.180Z"
+		"updated": "2026-12-28T01:06:55.218Z"
 	},
 	"Honduras": {
 		"thumbnail": "/images/org_wikipedia_commons_thumb_d_da_Central_America_Tegucigalpa_urban_surroundings_JPG_700px-Central_America_Tegucigalpa_urban_surroundings.JPG",
@@ -5393,19 +5356,10 @@
 		],
 		"destinations": [
 			"Reykjavík",
+			"Ísafjörður",
 			"Akureyri",
 			"Egilsstaðir",
-			"Hafnarfjörður",
-			"Höfn",
-			"Húsavík",
-			"Ísafjörður",
-			"Selfoss",
-			"Stykkishólmur",
-			"Mývatn",
-			"Gullfoss",
-			"Geysir",
-			"Landmannalaugar",
-			"Upcountry Árnessýsla"
+			"Selfoss"
 		],
 		"wb": "Q189",
 		"neighbors": [
@@ -5422,7 +5376,7 @@
 		"snippets": 8,
 		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Thingvellir_village_from_above.JPG",
-		"updated": "2026-12-27T23:27:18.123Z"
+		"updated": "2026-12-28T01:06:55.219Z"
 	},
 	"India": {
 		"zoom": 3,
@@ -8645,7 +8599,7 @@
 			],
 			"currency": "NPR"
 		},
-		"snippets": 9,
+		"snippets": 10,
 		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Kathmandu_Valley.jpg",
 		"updated": "2026-12-28T00:49:27.917Z"
@@ -10165,18 +10119,7 @@
 			"Sinaia",
 			"Predeal",
 			"Saschiz",
-			"Mamaia",
-			"Suceava",
-			"Hunedoara (city)",
-			"Poiana Brașov",
-			"Băile Herculane",
-			"Biertan",
-			"Câlnic",
-			"Dârjiu",
-			"Prejmer",
-			"Viscri",
-			"Transylvania",
-			"Turda"
+			"Mamaia"
 		],
 		"wb": "Q218",
 		"neighbors": [
@@ -10197,7 +10140,7 @@
 		},
 		"snippets": 4,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:01_Chateau_Peles.jpg",
-		"updated": "2025-08-23T04:25:50.612Z"
+		"updated": "2026-12-28T01:03:48.251Z"
 	},
 	"Russia": {
 		"zoom": 1,
@@ -10285,15 +10228,11 @@
 		],
 		"destinations": [
 			"Moscow",
-			"Irkutsk",
-			"Kazan",
 			"Nizhny Novgorod",
 			"Saint Petersburg",
 			"Sochi",
 			"Vladivostok",
 			"Volgograd",
-			"Yekaterinburg",
-			"Kamchatka",
 			"Kizhi",
 			"Yuzhno-Sakhalinsk",
 			"Alexandrovsk-Sakhalinsky",
@@ -10301,13 +10240,7 @@
 			"Nogliki",
 			"Okha",
 			"Omsk",
-			"Novosibirsk",
-			"Golden Ring",
-			"Lake Baikal",
-			"Solovetsky Islands",
-			"Korsakov",
-			"Altai Krai",
-			"Sviyazhsk"
+			"Novosibirsk"
 		],
 		"wb": "Q159",
 		"neighbors": [
@@ -10371,7 +10304,7 @@
 		},
 		"snippets": 7,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Winter_Palace_Panorama_4.jpg",
-		"updated": "2025-08-23T04:25:50.612Z"
+		"updated": "2026-12-28T01:02:00.530Z"
 	},
 	"Rwanda": {
 		"thumbnail": "/images/pload_wikimedia_org_wikipedia_commons_thumb_4_49_Ballet_national_du_Rwanda-Tambours_(6)_jpg_440px-Ballet_national_du_Rwanda-Tambours_(6).jpg",
@@ -10474,10 +10407,7 @@
 		],
 		"destinations": [
 			"Castries",
-			"Vieux Fort",
-			"Soufriere",
-			"Gros Islet",
-			"Marigot Bay"
+			"Vieux Fort"
 		],
 		"wb": "Q760",
 		"neighbors": [
@@ -10494,7 +10424,7 @@
 		"snippets": 2,
 		"zoom": 8,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Kreuzf-Hafen-st-lucia.jpg",
-		"updated": "2025-08-23T04:08:52.522Z"
+		"updated": "2026-12-28T01:07:41.901Z"
 	},
 	"Saint Vincent and the Grenadines": {
 		"thumbnail": "/images/org_wikipedia_commons_thumb_b_bf_Saint_Vincent_and_the_Grenadines_Bequia_Island_jpg_440px-Saint_Vincent_and_the_Grenadines_Bequia_Island.jpg",
@@ -10513,9 +10443,7 @@
 			}
 		],
 		"destinations": [
-			"Kingstown",
-			"Barrouallie",
-			"Chateaubelair"
+			"Kingstown"
 		],
 		"wb": "Q757",
 		"neighbors": [
@@ -10532,7 +10460,7 @@
 		"snippets": 0,
 		"zoom": 8,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Saint_Vincent_and_the_Grenadines_Bequia_Island.jpg",
-		"updated": "2025-08-23T04:25:50.613Z"
+		"updated": "2026-12-28T01:00:37.662Z"
 	},
 	"Samoa": {
 		"thumbnail": "/images/upload_wikimedia_org_wikipedia_commons_6_69_Samoa_upolu.jpg",
@@ -10728,11 +10656,7 @@
 			"Dakar",
 			"Saint-Louis",
 			"Kaolack",
-			"Touba",
-			"Thiès",
-			"Ziguinchor",
-			"Tambacounda",
-			"Kafountine"
+			"Touba"
 		],
 		"wb": "Q1041",
 		"neighbors": [
@@ -10756,7 +10680,7 @@
 		"snippets": 0,
 		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:River_gambia_Niokolokoba_National_Park.gif",
-		"updated": "2025-08-23T04:25:50.614Z"
+		"updated": "2026-12-28T00:59:45.641Z"
 	},
 	"Serbia": {
 		"zoom": 6,
@@ -10798,12 +10722,7 @@
 			"Novi Sad",
 			"Sremska Mitrovica",
 			"Palić",
-			"Zlatibor",
-			"Požarevac",
-			"Subotica",
-			"Vršac",
-			"Prokletije",
-			"Sokobanja"
+			"Zlatibor"
 		],
 		"blogs": [
 			431,
@@ -10833,7 +10752,7 @@
 		},
 		"snippets": 16,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Subotica%2C_radnice.jpg",
-		"updated": "2026-12-28T00:41:55.282Z"
+		"updated": "2026-12-28T00:59:01.445Z"
 	},
 	"Seychelles": {
 		"thumbnail": "/images/media_org_wikipedia_commons_thumb_0_07_LA_DIGUE,_SEYCHELLES,_2015_-_panoramio_(24)_jpg_440px-LA_DIGUE,_SEYCHELLES,_2015_-_panoramio_(24).jpg",

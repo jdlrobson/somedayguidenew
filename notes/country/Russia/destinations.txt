@@ -1,13 +1,9 @@
 Moscow
-Irkutsk
-Kazan
 Nizhny Novgorod
 Saint Petersburg
 Sochi
 Vladivostok
 Volgograd
-Yekaterinburg
-Kamchatka
 Kizhi
 Yuzhno-Sakhalinsk
 Alexandrovsk-Sakhalinsky
@@ -16,9 +12,3 @@ Nogliki
 Okha
 Omsk
 Novosibirsk
-Golden Ring
-Lake Baikal
-Solovetsky Islands
-Korsakov
-Altai Krai
-Sviyazhsk

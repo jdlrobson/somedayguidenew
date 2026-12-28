@@ -73,394 +73,202 @@
 	],
 	"places": {
 		"Moscow": {
-			"climate": [
-				{
-					"heading": "Jan",
-					"precipitation": 52,
-					"high": null,
-					"low": null
-				},
-				{
-					"heading": "Feb",
-					"precipitation": 41,
-					"high": null,
-					"low": null
-				},
-				{
-					"heading": "Mar",
-					"precipitation": 35,
-					"high": 3,
-					"low": null
-				},
-				{
-					"heading": "Apr",
-					"precipitation": 37,
-					"high": 11,
-					"low": 2
-				},
-				{
-					"heading": "May",
-					"precipitation": 50,
-					"high": 19,
-					"low": 8
-				},
-				{
-					"heading": "Jun",
-					"precipitation": 80,
-					"high": 22,
-					"low": 12
-				},
-				{
-					"heading": "Jul",
-					"precipitation": 85,
-					"high": 24,
-					"low": 14
-				},
-				{
-					"heading": "Aug",
-					"precipitation": 82,
-					"high": 22,
-					"low": 13
-				},
-				{
-					"heading": "Sep",
-					"precipitation": 68,
-					"high": 16,
-					"low": 7
-				},
-				{
-					"heading": "Oct",
-					"precipitation": 71,
-					"high": 9,
-					"low": 3
-				},
-				{
-					"heading": "Nov",
-					"precipitation": 55,
-					"high": 1,
-					"low": null
-				},
-				{
-					"heading": "Dec",
-					"precipitation": 52,
-					"high": null,
-					"low": null
-				}
-			],
 			"lat": 55.75055556,
-			"lon": 37.6175
-		},
-		"Irkutsk": {
+			"lon": 37.6175,
 			"climate": [
 				{
-					"heading": "Jan",
-					"precipitation": 12,
-					"high": null,
-					"low": null
-				},
-				{
-					"heading": "Feb",
-					"precipitation": 8,
-					"high": null,
-					"low": null
-				},
-				{
-					"heading": "Mar",
-					"precipitation": 12,
-					"high": 0,
-					"low": null
-				},
-				{
-					"heading": "Apr",
-					"precipitation": 18,
-					"high": 9,
-					"low": null
-				},
-				{
-					"heading": "May",
-					"precipitation": 33,
-					"high": 18,
-					"low": 3
-				},
-				{
-					"heading": "Jun",
-					"precipitation": 71,
-					"high": 23,
-					"low": 9
-				},
-				{
-					"heading": "Jul",
-					"precipitation": 116,
-					"high": 24,
-					"low": 12
-				},
-				{
-					"heading": "Aug",
-					"precipitation": 89,
-					"high": 22,
-					"low": 11
-				},
-				{
-					"heading": "Sep",
 					"precipitation": 53,
-					"high": 16,
-					"low": 4
+					"low": -9,
+					"high": -4
 				},
 				{
-					"heading": "Oct",
-					"precipitation": 24,
-					"high": 9,
-					"low": null
-				},
-				{
-					"heading": "Nov",
-					"precipitation": 20,
-					"high": null,
-					"low": null
-				},
-				{
-					"heading": "Dec",
-					"precipitation": 16,
-					"high": null,
-					"low": null
-				}
-			],
-			"lat": 52.28916667,
-			"lon": 104.28
-		},
-		"Kazan": {
-			"climate": [
-				{
-					"heading": "Jan",
-					"precipitation": 35,
-					"high": null,
-					"low": null
-				},
-				{
-					"heading": "Feb",
-					"precipitation": 30,
-					"high": null,
-					"low": null
-				},
-				{
-					"heading": "Mar",
-					"precipitation": 25,
-					"high": null,
-					"low": null
-				},
-				{
-					"heading": "Apr",
-					"precipitation": 34,
-					"high": 10,
-					"low": 1
-				},
-				{
-					"heading": "May",
-					"precipitation": 38,
-					"high": 19,
-					"low": 8
-				},
-				{
-					"heading": "Jun",
-					"precipitation": 70,
-					"high": 24,
-					"low": 13
-				},
-				{
-					"heading": "Jul",
-					"precipitation": 66,
-					"high": 25,
-					"low": 15
-				},
-				{
-					"heading": "Aug",
-					"precipitation": 59,
-					"high": 22,
-					"low": 13
-				},
-				{
-					"heading": "Sep",
-					"precipitation": 55,
-					"high": 16,
-					"low": 8
-				},
-				{
-					"heading": "Oct",
-					"precipitation": 54,
-					"high": 7,
-					"low": 1
-				},
-				{
-					"heading": "Nov",
 					"precipitation": 44,
-					"high": null,
-					"low": null
+					"low": -9,
+					"high": -3
 				},
 				{
-					"heading": "Dec",
-					"precipitation": 38,
-					"high": null,
-					"low": null
+					"precipitation": 39,
+					"low": -4,
+					"high": 3
+				},
+				{
+					"precipitation": 37,
+					"low": 2,
+					"high": 12
+				},
+				{
+					"precipitation": 61,
+					"low": 8,
+					"high": 19
+				},
+				{
+					"precipitation": 78,
+					"low": 12,
+					"high": 22
+				},
+				{
+					"precipitation": 84,
+					"low": 15,
+					"high": 25
+				},
+				{
+					"precipitation": 78,
+					"low": 13,
+					"high": 23
+				},
+				{
+					"precipitation": 66,
+					"low": 8,
+					"high": 16
+				},
+				{
+					"precipitation": 70,
+					"low": 3,
+					"high": 9
+				},
+				{
+					"precipitation": 52,
+					"low": -2,
+					"high": 2
+				},
+				{
+					"precipitation": 51,
+					"low": -7,
+					"high": -2
 				}
-			],
-			"lat": 55.79638889,
-			"lon": 49.10888889
+			]
 		},
 		"Nizhny Novgorod": {
+			"lat": 56.32694444,
+			"lon": 44.0075,
 			"climate": [
 				{
-					"heading": "Jan",
-					"precipitation": 42,
-					"high": null,
-					"low": null
-				},
-				{
-					"heading": "Feb",
-					"precipitation": 33,
-					"high": null,
-					"low": null
-				},
-				{
-					"heading": "Mar",
-					"precipitation": 28,
-					"high": 1,
-					"low": null
-				},
-				{
-					"heading": "Apr",
-					"precipitation": 36,
-					"high": 11,
-					"low": 2
-				},
-				{
-					"heading": "May",
-					"precipitation": 52,
-					"high": 17,
-					"low": 8
-				},
-				{
-					"heading": "Jun",
-					"precipitation": 64,
-					"high": 23,
-					"low": 13
-				},
-				{
-					"heading": "Jul",
-					"precipitation": 76,
-					"high": 23,
-					"low": 14
-				},
-				{
-					"heading": "Aug",
-					"precipitation": 67,
-					"high": 21,
-					"low": 12
-				},
-				{
-					"heading": "Sep",
-					"precipitation": 57,
-					"high": 15,
-					"low": 7
-				},
-				{
-					"heading": "Oct",
-					"precipitation": 59,
-					"high": 7,
-					"low": 1
-				},
-				{
-					"heading": "Nov",
-					"precipitation": 56,
-					"high": null,
-					"low": null
-				},
-				{
-					"heading": "Dec",
 					"precipitation": 50,
-					"high": null,
-					"low": null
+					"low": -11,
+					"high": -6
+				},
+				{
+					"precipitation": 40,
+					"low": -11,
+					"high": -5
+				},
+				{
+					"precipitation": 40,
+					"low": -5,
+					"high": 2
+				},
+				{
+					"precipitation": 40,
+					"low": 2,
+					"high": 11
+				},
+				{
+					"precipitation": 42,
+					"low": 9,
+					"high": 19
+				},
+				{
+					"precipitation": 73,
+					"low": 13,
+					"high": 23
+				},
+				{
+					"precipitation": 75,
+					"low": 15,
+					"high": 25
+				},
+				{
+					"precipitation": 68,
+					"low": 13,
+					"high": 23
+				},
+				{
+					"precipitation": 59,
+					"low": 8,
+					"high": 16
+				},
+				{
+					"precipitation": 67,
+					"low": 3,
+					"high": 8
+				},
+				{
+					"precipitation": 52,
+					"low": -4,
+					"high": 0
+				},
+				{
+					"precipitation": 59,
+					"low": -9,
+					"high": -4
 				}
-			],
-			"lat": 56.32694444,
-			"lon": 44.0075
+			]
 		},
 		"Saint Petersburg": {
+			"lat": 59.9375,
+			"lon": 30.30861111,
 			"climate": [
 				{
-					"heading": "Jan",
+					"precipitation": 46,
+					"low": -7,
+					"high": -3
+				},
+				{
+					"precipitation": 36,
+					"low": -8,
+					"high": -2
+				},
+				{
+					"precipitation": 36,
+					"low": -4,
+					"high": 2
+				},
+				{
 					"precipitation": 37,
-					"high": null,
-					"low": null
+					"low": 2,
+					"high": 10
 				},
 				{
-					"heading": "Feb",
-					"precipitation": 30,
-					"high": null,
-					"low": null
+					"precipitation": 47,
+					"low": 7,
+					"high": 16
 				},
 				{
-					"heading": "Mar",
-					"precipitation": 34,
-					"high": 2,
-					"low": null
-				},
-				{
-					"heading": "Apr",
-					"precipitation": 33,
-					"high": 9,
-					"low": 1
-				},
-				{
-					"heading": "May",
-					"precipitation": 37,
-					"high": 16,
-					"low": 7
-				},
-				{
-					"heading": "Jun",
-					"precipitation": 57,
-					"high": 20,
-					"low": 12
-				},
-				{
-					"heading": "Jul",
-					"precipitation": 77,
-					"high": 22,
-					"low": 14
-				},
-				{
-					"heading": "Aug",
-					"precipitation": 80,
-					"high": 20,
-					"low": 13
-				},
-				{
-					"heading": "Sep",
 					"precipitation": 69,
-					"high": 14,
-					"low": 8
+					"low": 12,
+					"high": 21
 				},
 				{
-					"heading": "Oct",
-					"precipitation": 66,
-					"high": 8,
-					"low": 3
+					"precipitation": 84,
+					"low": 15,
+					"high": 23
 				},
 				{
-					"heading": "Nov",
-					"precipitation": 55,
-					"high": 2,
-					"low": null
+					"precipitation": 87,
+					"low": 14,
+					"high": 21
 				},
 				{
-					"heading": "Dec",
-					"precipitation": 50,
-					"high": null,
-					"low": null
+					"precipitation": 57,
+					"low": 9,
+					"high": 16
+				},
+				{
+					"precipitation": 64,
+					"low": 4,
+					"high": 9
+				},
+				{
+					"precipitation": 56,
+					"low": -1,
+					"high": 3
+				},
+				{
+					"precipitation": 51,
+					"low": -5,
+					"high": -1
 				}
-			],
-			"lat": 59.9375,
-			"lon": 30.30861111
+			]
 		},
 		"Sochi": {
 			"climate": [
@@ -541,243 +349,136 @@
 			"lon": 39.72027778
 		},
 		"Vladivostok": {
+			"lat": 43.115,
+			"lon": 131.88527778,
 			"climate": [
 				{
-					"heading": "Jan",
-					"precipitation": 9,
-					"high": null,
-					"low": null
+					"precipitation": 12,
+					"low": -15,
+					"high": -8
 				},
 				{
-					"heading": "Feb",
-					"precipitation": 13,
-					"high": null,
-					"low": null
+					"precipitation": 16,
+					"low": -11,
+					"high": -4
 				},
 				{
-					"heading": "Mar",
-					"precipitation": 23,
-					"high": 2,
-					"low": null
+					"precipitation": 27,
+					"low": -5,
+					"high": 3
 				},
 				{
-					"heading": "Apr",
-					"precipitation": 49,
-					"high": 9,
-					"low": 2
+					"precipitation": 43,
+					"low": 2,
+					"high": 10
 				},
 				{
-					"heading": "May",
-					"precipitation": 74,
-					"high": 15,
-					"low": 7
+					"precipitation": 97,
+					"low": 7,
+					"high": 15
 				},
 				{
-					"heading": "Jun",
-					"precipitation": 116,
-					"high": 17,
-					"low": 11
+					"precipitation": 105,
+					"low": 11,
+					"high": 18
 				},
 				{
-					"heading": "Jul",
-					"precipitation": 139,
-					"high": 21,
-					"low": 16
-				},
-				{
-					"heading": "Aug",
 					"precipitation": 159,
-					"high": 23,
-					"low": 18
+					"low": 16,
+					"high": 22
 				},
 				{
-					"heading": "Sep",
-					"precipitation": 139,
-					"high": 19,
-					"low": 13
+					"precipitation": 176,
+					"low": 18,
+					"high": 23
 				},
 				{
-					"heading": "Oct",
-					"precipitation": 65,
-					"high": 13,
-					"low": 6
+					"precipitation": 103,
+					"low": 14,
+					"high": 20
 				},
 				{
-					"heading": "Nov",
-					"precipitation": 26,
-					"high": 3,
-					"low": null
+					"precipitation": 67,
+					"low": 6,
+					"high": 13
 				},
 				{
-					"heading": "Dec",
-					"precipitation": 14,
-					"high": null,
-					"low": null
+					"precipitation": 36,
+					"low": -4,
+					"high": 3
+				},
+				{
+					"precipitation": 19,
+					"low": -12,
+					"high": -5
 				}
-			],
-			"lat": 43.115,
-			"lon": 131.88527778
+			]
 		},
 		"Volgograd": {
-			"climate": [
-				{
-					"heading": "Jan",
-					"precipitation": 37,
-					"high": null,
-					"low": null
-				},
-				{
-					"heading": "Feb",
-					"precipitation": 29,
-					"high": null,
-					"low": null
-				},
-				{
-					"heading": "Mar",
-					"precipitation": 26,
-					"high": 3,
-					"low": null
-				},
-				{
-					"heading": "Apr",
-					"precipitation": 25,
-					"high": 15,
-					"low": 5
-				},
-				{
-					"heading": "May",
-					"precipitation": 37,
-					"high": 23,
-					"low": 12
-				},
-				{
-					"heading": "Jun",
-					"precipitation": 37,
-					"high": 27,
-					"low": 16
-				},
-				{
-					"heading": "Jul",
-					"precipitation": 36,
-					"high": 29,
-					"low": 18
-				},
-				{
-					"heading": "Aug",
-					"precipitation": 37,
-					"high": 28,
-					"low": 17
-				},
-				{
-					"heading": "Sep",
-					"precipitation": 26,
-					"high": 22,
-					"low": 12
-				},
-				{
-					"heading": "Oct",
-					"precipitation": 24,
-					"high": 12,
-					"low": 4
-				},
-				{
-					"heading": "Nov",
-					"precipitation": 43,
-					"high": 4,
-					"low": null
-				},
-				{
-					"heading": "Dec",
-					"precipitation": 46,
-					"high": null,
-					"low": null
-				}
-			],
 			"lat": 48.70861111,
-			"lon": 44.51472222
-		},
-		"Yekaterinburg": {
+			"lon": 44.51472222,
 			"climate": [
 				{
-					"heading": "Jan",
-					"precipitation": 23,
-					"high": null,
-					"low": null
-				},
-				{
-					"heading": "Feb",
-					"precipitation": 19,
-					"high": null,
-					"low": null
-				},
-				{
-					"heading": "Mar",
-					"precipitation": 16,
-					"high": 1,
-					"low": null
-				},
-				{
-					"heading": "Apr",
-					"precipitation": 28,
-					"high": 10,
-					"low": 0
-				},
-				{
-					"heading": "May",
-					"precipitation": 44,
-					"high": 17,
-					"low": 6
-				},
-				{
-					"heading": "Jun",
-					"precipitation": 69,
-					"high": 23,
-					"low": 12
-				},
-				{
-					"heading": "Jul",
-					"precipitation": 92,
-					"high": 24,
-					"low": 14
-				},
-				{
-					"heading": "Aug",
-					"precipitation": 68,
-					"high": 21,
-					"low": 11
-				},
-				{
-					"heading": "Sep",
-					"precipitation": 55,
-					"high": 14,
-					"low": 6
-				},
-				{
-					"heading": "Oct",
 					"precipitation": 39,
-					"high": 6,
-					"low": 0
+					"low": -8,
+					"high": -3
 				},
 				{
-					"heading": "Nov",
-					"precipitation": 30,
-					"high": null,
-					"low": null
+					"precipitation": 32,
+					"low": -8,
+					"high": -2
 				},
 				{
-					"heading": "Dec",
-					"precipitation": 25,
-					"high": null,
-					"low": null
+					"precipitation": 34,
+					"low": -2,
+					"high": 5
+				},
+				{
+					"precipitation": 26,
+					"low": 6,
+					"high": 16
+				},
+				{
+					"precipitation": 41,
+					"low": 12,
+					"high": 23
+				},
+				{
+					"precipitation": 34,
+					"low": 17,
+					"high": 28
+				},
+				{
+					"precipitation": 29,
+					"low": 20,
+					"high": 31
+				},
+				{
+					"precipitation": 19,
+					"low": 18,
+					"high": 30
+				},
+				{
+					"precipitation": 33,
+					"low": 12,
+					"high": 23
+				},
+				{
+					"precipitation": 33,
+					"low": 6,
+					"high": 14
+				},
+				{
+					"precipitation": 27,
+					"low": -1,
+					"high": 4
+				},
+				{
+					"precipitation": 43,
+					"low": -6,
+					"high": -1
 				}
-			],
-			"lat": 56.83555556,
-			"lon": 60.61277778
-		},
-		"Kamchatka": {
-			"climate": [],
-			"lat": 57,
-			"lon": 160
+			]
 		},
 		"Kizhi": {
 			"climate": [
@@ -1402,30 +1103,6 @@
 			],
 			"lat": 55.05,
 			"lon": 82.95
-		},
-		"Golden Ring": {
-			"lat": 56.8,
-			"lon": 39.79
-		},
-		"Lake Baikal": {
-			"lat": 53.5,
-			"lon": 108
-		},
-		"Solovetsky Islands": {
-			"lat": 65.02444445,
-			"lon": 35.71055557
-		},
-		"Korsakov": {
-			"lat": 46.6333,
-			"lon": 142.7667
-		},
-		"Altai Krai": {
-			"lat": 52.7667,
-			"lon": 82.6167
-		},
-		"Sviyazhsk": {
-			"lat": 55.77222222,
-			"lon": 48.65972222
 		}
 	}
 }
