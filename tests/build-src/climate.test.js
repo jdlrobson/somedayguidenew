@@ -3,9 +3,13 @@ import Utqiagvik from './fixtures/Utqiagvik.json';
 import ArizonaCities from './fixtures/ArizonaCities.json';
 import CaliCities from './fixtures/CaliforniaCities.json';
 import Zhengzhou from './fixtures/Zhengzhou.json';
+import Ceske from './fixtures/WikipediaCeske.json';
+import Kampong from './fixtures/Kampong_Thom_city.json';
+import Butte from './fixtures/Butte.json';
 
 import {
     importClimateWikivoyage,
+    importClimateWikipedia,
     calculateRegionClimate
 } from '../../build-src/climate';
 
@@ -75,6 +79,9 @@ describe( 'calculateRegionClimate', () => {
             }
         );
     } );
+} );
+
+describe( 'importClimateWikivoyage', () => {
     test( 'it extracts climates assuming metric system', () => {
         const expected = [
             { high: 39, low: 24, precipitation: 1.4 },
@@ -141,3 +148,87 @@ describe( 'calculateRegionClimate', () => {
     } );
 } );
 
+describe( 'importClimateWikipedia', () => {
+    test( 'it extracts climates assuming metric system', () => {
+        const expected = [
+            { high: 3.3, low: -3.5, precipitation: 29.3 },
+            { high: 5.3, low: -3.2, precipitation: 23.2 },
+            { high: 9.9, low: 0.0, precipitation: 38.9 },
+            { high: 15.7, low: 3.5, precipitation: 37.9 },
+            { high: 20.3, low: 7.9, precipitation: 74.3 },
+            { high: 23.8, low: 11.5, precipitation: 102.0 },
+            { high: 26.0, low: 13.2, precipitation: 95.0 },
+            { high: 25.8, low: 12.9, precipitation: 92.2 },
+            { high: 20.1, low: 9.0, precipitation: 57.9 },
+            { high: 14.2, low: 5.1, precipitation: 43.0 },
+            { high: 7.8, low: 1.3, precipitation: 36.9 },
+            { high: 4.0, low: -2.3, precipitation: 28.7 }
+        ];
+        expect(
+            importClimateWikipedia(Ceske),
+        ).toStrictEqual(
+            expected
+        );
+    } );
+
+    test('it extracts from smaller tables too', () => {
+        const expected = [
+            {
+                high: 31.7, low: 20.1, precipitation: 1.8
+            },
+            {
+                high: 32.6, low: 20.4, precipitation: 4.5
+            },
+            {
+                high: 34.3, low: 22.6, precipitation: 44.3
+            },
+            {
+                high: 33.7, low: 23.1, precipitation: 97
+            },
+            {
+                high: 34.6, low: 23.6, precipitation: 169.5
+            },
+            {
+                high: 33.7, low: 22.8, precipitation: 207.2
+            },
+            {
+                high: 32.9, low: 22.1, precipitation: 164.2
+            },
+            {
+                high: 31.4, low: 22.6, precipitation: 203.3
+            },
+            {
+                high: 32.4, low: 23.1, precipitation: 306.2
+            },
+            {
+                high: 31.7, low: 22.9, precipitation: 253.1
+            },
+            {
+                high: 31.3, low: 21.7, precipitation: 99.3
+            },
+            {
+                high: 30.4, low: 20.4, precipitation: 13.5
+            }
+        ];
+        expect(
+            importClimateWikipedia(Kampong),
+        ).toStrictEqual(
+            expected
+        );
+    });
+
+    test('it extracts from Butte', () => {
+        const climate = importClimateWikipedia(Butte, true);
+        expect(
+            climate[0],
+        ).toStrictEqual(
+            { high: 0.1, low: -13.4, precipitation: 11 }
+        );
+
+        expect(
+            climate[5],
+        ).toStrictEqual(
+            { high: 21.1, low: 5.1, precipitation: 62 }
+        );
+    });
+} );
