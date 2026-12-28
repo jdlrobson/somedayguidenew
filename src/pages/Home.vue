@@ -37,8 +37,8 @@ const filterChange = ( newCountries ) => {
                     :href="c.href"
                     :thumbnailSource="c.thumbnailSource"
                     :style="i % 2 === 0 ? `transform: rotate(3deg)` : `transform: rotate(-3deg)`">
-                    <span class="no noL" v-if="c.seenL">✔️{{ c.seenL }}</span>
-                    <span class="no" v-if="c.seen">✔️{{ c.seen }}</span>
+                    <span class="no noL" v-if="c.seenL">✔️<span v-if="c.UN !== false">{{ c.seenL }}</span></span>
+                    <span class="no" v-if="c.seen">✔️<span v-if="c.UN !== false">{{ c.seen }}</span></span>
                     <span class="no noSnip">✂{{ c.snippets }}</span>
                 </Postit>
             </InspirationBoard>
