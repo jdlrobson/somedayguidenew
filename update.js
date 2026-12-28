@@ -120,7 +120,11 @@ function transformSnippet( filePath ) {
     let title = snip[1];
     let url = snip[2];
     let type = 'url';
-    const id = filePath.match(/\/([0-9]*)\.txt/)[1];
+    const snippetMatch = filePath.match(/\/([0-9]*)\.txt/);
+    if ( !snippetMatch) {
+        console.log(`Bad file found: `, filePath);
+    }
+    const id = snippetMatch[1];
     if ( snip.length === 1 ) {
         if ( snip[ 0 ].charAt( 0 ) === '"') {
             text = snip[0];
@@ -352,7 +356,7 @@ function prepareCountryRegionFromNotes( region, country ) {
 
     countryRegionJson.snippets = prepareFromSnippets( `${regionPath}/${SNIPPETS_DIR}` );
     countryRegionJson.note = filePathToMarkDown( `${regionPath}/note.txt` );
-    fs.writeFileSync( publicCountryRegionPath, JSON.stringify( countryRegionJson, null, "\t" ) );
+    writeJsonToFile( publicCountryRegionPath, countryRegionJson );
     return countryRegionJson;
 }
 
@@ -403,8 +407,10 @@ function prepareFromNotes() {
                 } else {
                     const regionJson = prepareCountryRegionFromNotes( path, c );
                     const noteCount = regionJson.note.includes('n/a') ? 0 : 1;
+                    const { seenL, seen } = regionJson;
                     countryRegions[ c ].push( {
                         name: path,
+                        seenL, seen,
                         climate: calculateRegionClimate( Object.values( regionJson.places ) ),
                         snippets: regionJson.snippets.length + noteCount
                     } );
@@ -448,6 +454,10 @@ function prepareRegionsFromNotes() {
 const destinationCoordinates = {};
 
 function writeJsonToFile( path, json ) {
+    const dir = path.split( '/' ).slice( 0, -1 ).join('/');
+    if ( !fs.existsSync( dir ) ) {
+        fs.mkdirSync( dir );
+    }
     fs.writeFileSync(path, JSON.stringify( json, null, "\t") );
 }
 
@@ -524,7 +534,7 @@ function updateCountries() {
         } );
         const hasNote = !countryNotes[c].includes('n/a');   
         const countryRegionSnippetsCount = ( country.regions || [] ).reduce( ( acc, region ) => acc + region.snippets, 0 );
-        let snippetTotal = country.snippets.length + countryRegionSnippetsCount;
+        let snippetTotal = ( country.snippets || [] ).length + countryRegionSnippetsCount;
         if ( hasNote ) {
             snippetTotal++;
         }
@@ -534,48 +544,12 @@ function updateCountries() {
         }
         country.snippets = countrySnippets[c];
         json[c].snippets = snippetTotal;
-        fs.writeFileSync( countryDataPath, JSON.stringify( country, null, "\t"))
+        writeJsonToFile( countryDataPath, country );
     } );
     console.log(
         'Duplicate airports',
         allAirports.filter((a, i) => allAirports.indexOf(a) !== i)
     );
-}
-
-/**
- * Imports blog posts from our Wordpress site
- */
-function importBlogs() {
-    function cleanup(str) {
-        return str.replace(/&#8211;/g, '–').replace('<p>', '').replace('</p>', '')
-            .replace(/&nbsp;/g, '')
-            .replace(/&#8217;/g, '\'')
-            .replace(/&#8211/g, '–')
-            .replace(/&#8220;/g, '“')
-            .replace(/&#8221;/g, '”')
-            .replace(/&#8217;/,'\'')
-            .replace(/&#8230;/g, '…').replace('[&hellip;]', '');
-    }
-    return fetch('https://public-api.wordpress.com/rest/v1.1/sites/somedaywewillseetheworld.wordpress.com/posts/?order_by=modified')
-        .then((resp)=>resp.json())
-        .then((blogjson) => {
-            blogjson.posts.forEach((blog) => {
-                const id = blog.ID;
-                const countries = Object.keys(blog.terms.category);
-                countries.forEach((country) => {
-                    if ( json[country] ) {
-                        console.log(`Found blog ${id} for ${country}`);
-                        saveSnippet(
-                           `notes/country/${country}/${SNIPPETS_DIR}/${id}.txt`,
-                            cleanup(blog.title),
-                            blog.URL,
-                            blog.featured_image,
-                            cleanup(blog.excerpt)
-                        );
-                    }
-                });
-            });
-        })
 }
 
 function pullLocationFromProjects( lackingLonLat ) {
@@ -629,9 +603,6 @@ function pullLocations() {
  */
 function remoteUpdates() {
     const promises = [ Promise.resolve() ];
-    if ( hrsSinceLastUpdate > 24 ) {
-        promises.push( importBlogs() );
-    }
     if ( hrsSinceLastUpdate > 1 ) {
         promises.push( pullLocations() );
     }
