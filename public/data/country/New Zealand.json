@@ -792,84 +792,6 @@
 			"lat": -38.13777778,
 			"lon": 176.25138889
 		},
-		"Aoraki / Mount Cook National Park": {
-			"climate": [
-				{
-					"heading": "Jan",
-					"high": 20.5,
-					"low": 9,
-					"precipitation": 457.5
-				},
-				{
-					"heading": "Feb",
-					"high": 20.7,
-					"low": 8.8,
-					"precipitation": 278.4
-				},
-				{
-					"heading": "Mar",
-					"high": 17.9,
-					"low": 6.8,
-					"precipitation": 417.9
-				},
-				{
-					"heading": "Apr",
-					"high": 14.5,
-					"low": 4,
-					"precipitation": 363
-				},
-				{
-					"heading": "May",
-					"high": 11,
-					"low": 1.5,
-					"precipitation": 357.1
-				},
-				{
-					"heading": "Jun",
-					"high": 7.6,
-					"low": -1,
-					"precipitation": 314.5
-				},
-				{
-					"heading": "Jul",
-					"high": 6.5,
-					"low": -2.2,
-					"precipitation": 305.2
-				},
-				{
-					"heading": "Aug",
-					"high": 8.6,
-					"low": -0.8,
-					"precipitation": 313.4
-				},
-				{
-					"heading": "Sep",
-					"high": 11.9,
-					"low": 1.5,
-					"precipitation": 297.4
-				},
-				{
-					"heading": "Oct",
-					"high": 14.2,
-					"low": 3.6,
-					"precipitation": 478.9
-				},
-				{
-					"heading": "Nov",
-					"high": 16.5,
-					"low": 5.4,
-					"precipitation": 414.2
-				},
-				{
-					"heading": "Dec",
-					"high": 18.2,
-					"low": 7.3,
-					"precipitation": 487.2
-				}
-			],
-			"lat": -43.7333,
-			"lon": 170.1
-		},
 		"Milford Sound": {
 			"climate": [
 				{
@@ -1026,10 +948,6 @@
 			"lat": -38.6875,
 			"lon": 176.0694
 		},
-		"Abel Tasman National Park": {
-			"lat": -40.833333,
-			"lon": 172.9
-		},
 		"Coromandel Peninsula": {
 			"lat": -36.9,
 			"lon": 175.58
@@ -1037,10 +955,6 @@
 		"Marlborough (New Zealand)": {
 			"lat": -41.7,
 			"lon": 173.6
-		},
-		"Tongariro National Park": {
-			"lat": -39.2,
-			"lon": 175.5833
 		}
 	}
 }

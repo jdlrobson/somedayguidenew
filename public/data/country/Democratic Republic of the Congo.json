@@ -458,26 +458,6 @@
 		"Matadi": {
 			"lat": -5.85087,
 			"lon": 13.46274
-		},
-		"Virunga National Park": {
-			"lat": -0.5,
-			"lon": 29.5
-		},
-		"Garamba National Park": {
-			"lat": 4,
-			"lon": 29.25
-		},
-		"Salonga National Park": {
-			"lat": -2,
-			"lon": 21
-		},
-		"Maiko National Park": {
-			"lat": -0.4,
-			"lon": 27.566667
-		},
-		"Kahuzi-Biéga National Park": {
-			"lat": -2.5,
-			"lon": 28.75
 		}
 	}
 }

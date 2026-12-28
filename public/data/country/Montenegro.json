@@ -596,18 +596,6 @@
 			"lat": 42.43,
 			"lon": 18.7
 		},
-		"Biogradska Gora National Park": {
-			"lat": 42.8771,
-			"lon": 19.63634
-		},
-		"Durmitor National Park": {
-			"lat": 43.139,
-			"lon": 19.212
-		},
-		"Lovćen National Park": {
-			"lat": 42.3667,
-			"lon": 18.8667
-		},
 		"Mount Ostrog": {
 			"lat": 42.675,
 			"lon": 19.0292
@@ -615,10 +603,6 @@
 		"Perast": {
 			"lat": 42.486944,
 			"lon": 18.699167
-		},
-		"Skadar Lake National Park": {
-			"lat": 42.24,
-			"lon": 19.2097
 		},
 		"Sveti Stefan": {
 			"lat": 42.255,

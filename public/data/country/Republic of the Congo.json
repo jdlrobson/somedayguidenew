@@ -227,84 +227,6 @@
 			"lat": -4.2,
 			"lon": 12.66666667
 		},
-		"Nouabalé-Ndoki National Park": {
-			"climate": [
-				{
-					"heading": "Jan",
-					"precipitation": 54,
-					"high": 23,
-					"low": 18
-				},
-				{
-					"heading": "Feb",
-					"precipitation": 85,
-					"high": 25,
-					"low": 19
-				},
-				{
-					"heading": "Mar",
-					"precipitation": 119,
-					"high": 24,
-					"low": 21
-				},
-				{
-					"heading": "Apr",
-					"precipitation": 114,
-					"high": 24,
-					"low": 21
-				},
-				{
-					"heading": "May",
-					"precipitation": 193,
-					"high": 24,
-					"low": 21
-				},
-				{
-					"heading": "Jun",
-					"precipitation": 169,
-					"high": 22,
-					"low": 20
-				},
-				{
-					"heading": "Jul",
-					"precipitation": 89,
-					"high": 22,
-					"low": 20
-				},
-				{
-					"heading": "Aug",
-					"precipitation": 247,
-					"high": 23,
-					"low": 22
-				},
-				{
-					"heading": "Sep",
-					"precipitation": 261,
-					"high": 23,
-					"low": 20
-				},
-				{
-					"heading": "Oct",
-					"precipitation": 242,
-					"high": 22,
-					"low": 20
-				},
-				{
-					"heading": "Nov",
-					"precipitation": 205,
-					"high": 23,
-					"low": 20
-				},
-				{
-					"heading": "Dec",
-					"precipitation": 79,
-					"high": 23,
-					"low": 19
-				}
-			],
-			"lat": 2.46666667,
-			"lon": 16.45
-		},
 		"Pointe-Noire": {
 			"climate": [
 				{
@@ -398,10 +320,6 @@
 		"Ile Mbamou": {
 			"lat": -4.2227,
 			"lon": 15.406
-		},
-		"Lesio Louna Gorilla Reserve": {
-			"lat": -2,
-			"lon": 15
 		}
 	}
 }

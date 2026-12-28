@@ -737,84 +737,6 @@
 			"lat": -42.67666667,
 			"lon": -73.99333333
 		},
-		"Laguna San Rafael National Park": {
-			"climate": [
-				{
-					"heading": "Jan",
-					"high": 14.3,
-					"low": 8.7,
-					"precipitation": 149.1
-				},
-				{
-					"heading": "Feb",
-					"high": 14,
-					"low": 8.5,
-					"precipitation": 132
-				},
-				{
-					"heading": "Mar",
-					"high": 13.6,
-					"low": 7.9,
-					"precipitation": 149.4
-				},
-				{
-					"heading": "Apr",
-					"high": 12.5,
-					"low": 7,
-					"precipitation": 155.5
-				},
-				{
-					"heading": "May",
-					"high": 11.1,
-					"low": 6,
-					"precipitation": 162.7
-				},
-				{
-					"heading": "Jun",
-					"high": 10,
-					"low": 4.6,
-					"precipitation": 158
-				},
-				{
-					"heading": "Jul",
-					"high": 9.4,
-					"low": 4.3,
-					"precipitation": 166
-				},
-				{
-					"heading": "Aug",
-					"high": 8.9,
-					"low": 4.1,
-					"precipitation": 147.8
-				},
-				{
-					"heading": "Sep",
-					"high": 9.6,
-					"low": 4.7,
-					"precipitation": 121.5
-				},
-				{
-					"heading": "Oct",
-					"high": 10.5,
-					"low": 5.3,
-					"precipitation": 136.2
-				},
-				{
-					"heading": "Nov",
-					"high": 11.5,
-					"low": 6.6,
-					"precipitation": 146.6
-				},
-				{
-					"heading": "Dec",
-					"high": 12.9,
-					"low": 7.6,
-					"precipitation": 142.2
-				}
-			],
-			"lat": -46.66666667,
-			"lon": -73.91666667
-		},
 		"Viña del Mar": {
 			"climate": [
 				{
@@ -893,91 +815,9 @@
 			"lat": -33.02444444,
 			"lon": -71.55166667
 		},
-		"Juan Fernández Islands": {
-			"climate": [
-				{
-					"heading": "Jan",
-					"high": 21.5,
-					"low": 16.4,
-					"precipitation": 32.5
-				},
-				{
-					"heading": "Feb",
-					"high": 21.4,
-					"low": 16.6,
-					"precipitation": 34.5
-				},
-				{
-					"heading": "Mar",
-					"high": 21.1,
-					"low": 16.1,
-					"precipitation": 60.3
-				},
-				{
-					"heading": "Apr",
-					"high": 19.3,
-					"low": 14.6,
-					"precipitation": 91.1
-				},
-				{
-					"heading": "May",
-					"high": 17.6,
-					"low": 13.1,
-					"precipitation": 160.8
-				},
-				{
-					"heading": "Jun",
-					"high": 16.2,
-					"low": 11.8,
-					"precipitation": 180.1
-				},
-				{
-					"heading": "Jul",
-					"high": 15,
-					"low": 10.8,
-					"precipitation": 160.2
-				},
-				{
-					"heading": "Aug",
-					"high": 14.8,
-					"low": 10.4,
-					"precipitation": 126.3
-				},
-				{
-					"heading": "Sep",
-					"high": 15,
-					"low": 10.4,
-					"precipitation": 87.7
-				},
-				{
-					"heading": "Oct",
-					"high": 16,
-					"low": 11.3,
-					"precipitation": 54.1
-				},
-				{
-					"heading": "Nov",
-					"high": 17.6,
-					"low": 12.7,
-					"precipitation": 35.1
-				},
-				{
-					"heading": "Dec",
-					"high": 19.8,
-					"low": 14.7,
-					"precipitation": 24.1
-				}
-			],
-			"lat": -33.64138889,
-			"lon": -78.84111111
-		},
 		"La Serena": {
 			"lat": -29.9,
 			"lon": -71.25
-		},
-		"Lauca National Park": {
-			"lat": -18.2444,
-			"lon": -69.3539
 		},
 		"Pichilemu": {
 			"lat": -34.3833,
@@ -986,10 +826,6 @@
 		"Robinson Crusoe Island": {
 			"lat": -33.64138889,
 			"lon": -78.84111111
-		},
-		"Torres del Paine National Park": {
-			"lat": -51.03,
-			"lon": -73.09
 		},
 		"Villarrica": {
 			"lat": -39.2666,

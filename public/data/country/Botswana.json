@@ -335,84 +335,6 @@
 			"lat": -19.4,
 			"lon": 22.9
 		},
-		"Chobe National Park": {
-			"climate": [
-				{
-					"heading": "Jan",
-					"precipitation": 177,
-					"high": 30,
-					"low": 19
-				},
-				{
-					"heading": "Feb",
-					"precipitation": 112,
-					"high": 28,
-					"low": 19
-				},
-				{
-					"heading": "Mar",
-					"precipitation": 105,
-					"high": 30,
-					"low": 19
-				},
-				{
-					"heading": "Apr",
-					"precipitation": 11,
-					"high": 30,
-					"low": 17
-				},
-				{
-					"heading": "May",
-					"precipitation": 1,
-					"high": 30,
-					"low": 12
-				},
-				{
-					"heading": "Jun",
-					"precipitation": 1,
-					"high": 27,
-					"low": 11
-				},
-				{
-					"heading": "Jul",
-					"precipitation": 1,
-					"high": 27,
-					"low": 10
-				},
-				{
-					"heading": "Aug",
-					"precipitation": 1,
-					"high": 33,
-					"low": 13
-				},
-				{
-					"heading": "Sep",
-					"precipitation": 2,
-					"high": 39,
-					"low": 17
-				},
-				{
-					"heading": "Oct",
-					"precipitation": 5,
-					"high": 43,
-					"low": 19
-				},
-				{
-					"heading": "Nov",
-					"precipitation": 53,
-					"high": 42,
-					"low": 19
-				},
-				{
-					"heading": "Dec",
-					"precipitation": 231,
-					"high": 33,
-					"low": 20
-				}
-			],
-			"lat": -18.65,
-			"lon": 24.4
-		},
 		"Francistown": {
 			"lat": -21.1736,
 			"lon": 27.5125
@@ -436,18 +358,6 @@
 		"Tsabong": {
 			"lat": -26.05,
 			"lon": 22.45
-		},
-		"Central Kalahari Game Reserve": {
-			"lat": -21.8895,
-			"lon": 23.7565
-		},
-		"Nxai Pan National Park": {
-			"lat": -20.041667,
-			"lon": 24.768889
-		},
-		"Northern Tuli Game Reserve": {
-			"lat": -22.160699,
-			"lon": 29.126816
 		}
 	}
 }

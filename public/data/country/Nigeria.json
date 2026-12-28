@@ -407,22 +407,6 @@
 		"Port Harcourt": {
 			"lat": 4.75,
 			"lon": 7
-		},
-		"Kainji National Park": {
-			"lat": 10.3684,
-			"lon": 4.55472
-		},
-		"Niger": {
-			"lat": 17,
-			"lon": 10
-		},
-		"Cameroon": {
-			"lat": 7,
-			"lon": 12
-		},
-		"Benin": {
-			"lat": 8.8,
-			"lon": 2.2
 		}
 	}
 }

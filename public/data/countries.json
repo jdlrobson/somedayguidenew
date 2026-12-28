@@ -22,7 +22,6 @@
 			"Kandahar",
 			"Kunduz",
 			"Mazar-i-Sharif",
-			"Band-e Amir National Park",
 			"Bagram",
 			"Balkh",
 			"Khyber Pass",
@@ -48,7 +47,7 @@
 		},
 		"snippets": 2,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Lake_Band-e-Amir.jpg",
-		"updated": "2025-03-15T18:37:31.419Z"
+		"updated": "2026-12-28T00:49:27.761Z"
 	},
 	"Albania": {
 		"zoom": 6,
@@ -251,10 +250,7 @@
 			"Lobito",
 			"M'banza-Kongo",
 			"Menongue",
-			"Cangandala National Park",
 			"Great Escarpment (Angola)",
-			"Iona National Park",
-			"Kissama National Park",
 			"Mussulo Island",
 			"Malanje",
 			"Moçâmedes"
@@ -277,7 +273,7 @@
 		"snippets": 4,
 		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Namibia_Ruacana_Falls.jpg",
-		"updated": "2025-06-08T17:23:46.730Z"
+		"updated": "2026-12-28T00:49:27.768Z"
 	},
 	"Antigua and Barbuda": {
 		"thumbnail": "/images/upload_wikimedia_org_wikipedia_commons_thumb_8_8a_Hafen_von_St_John's_jpg_440px-Hafen_von_St_John's.jpg",
@@ -431,8 +427,7 @@
 			"La Plata",
 			"Salta",
 			"San Carlos de Bariloche",
-			"El Calafate",
-			"Nahuel Huapi National Park"
+			"El Calafate"
 		],
 		"wb": "Q414",
 		"neighbors": [
@@ -453,7 +448,7 @@
 		"snippets": 11,
 		"zoom": 3,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:El_Faro_de_C%C3%B3rdoba.jpg",
-		"updated": "2026-11-23T12:12:14.127Z"
+		"updated": "2026-12-28T00:49:27.769Z"
 	},
 	"Armenia": {
 		"zoom": 6,
@@ -554,13 +549,7 @@
 			"Melbourne",
 			"Perth",
 			"Sydney",
-			"Uluṟu-Kata Tjuṯa National Park",
-			"Watarrka National Park",
-			"Kuranda",
-			"Blue Mountains",
-			"Dandenong Ranges",
-			"Great Ocean Road",
-			"Kakadu National Park"
+			"Kuranda"
 		],
 		"wb": "Q408",
 		"neighbors": [
@@ -580,7 +569,7 @@
 		},
 		"snippets": 8,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Sydney_Harbour_Bridge_night.jpg",
-		"updated": "2025-03-15T18:34:21.340Z"
+		"updated": "2026-12-28T00:49:27.770Z"
 	},
 	"Austria": {
 		"zoom": 5,
@@ -693,7 +682,6 @@
 			"Qabala",
 			"Sheki",
 			"Qobustan",
-			"Göygöl National Park",
 			"Khinalug",
 			"Quba",
 			"Lahich",
@@ -725,7 +713,7 @@
 		},
 		"snippets": 3,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Sheki_-_Bergdorf_Kish.JPG",
-		"updated": "2025-06-08T17:23:46.734Z"
+		"updated": "2026-12-28T00:49:27.772Z"
 	},
 	"Bahamas": {
 		"thumbnail": "/images/upload_wikimedia_org_wikipedia_commons_thumb_b_bf_Junkanoo_Valleyboys_NewYrs_parade_jpg_440px-Junkanoo_Valleyboys_NewYrs_parade.jpg",
@@ -1023,7 +1011,6 @@
 			"Mogilev",
 			"Nesvizh",
 			"Vitebsk",
-			"Belovezhskaya Pushcha National Park",
 			"Minsk",
 			"Polotsk",
 			"Mir"
@@ -1047,7 +1034,7 @@
 		},
 		"snippets": 2,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Miensk_-_Plac_Niezale%C5%BEna%C5%9Bci.jpg",
-		"updated": "2025-03-15T18:37:35.563Z"
+		"updated": "2026-12-28T00:49:27.774Z"
 	},
 	"Belgium": {
 		"seen": 22,
@@ -1242,7 +1229,6 @@
 			"Abomey",
 			"Cotonou",
 			"Parakou",
-			"Pendjari National Park",
 			"Kétou",
 			"Malanville",
 			"Natitingou",
@@ -1267,7 +1253,7 @@
 		"snippets": 0,
 		"zoom": 6,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Royal_Palaces_of_Abomey-133477.jpg",
-		"updated": "2025-03-15T18:42:32.333Z"
+		"updated": "2026-12-28T00:49:27.776Z"
 	},
 	"Bhutan": {
 		"zoom": 6,
@@ -1295,19 +1281,7 @@
 			"Paro",
 			"Punakha",
 			"Samdrup Jongkhar",
-			"Trashigang",
-			"Jigme Dorji National Park",
-			"Jigme Singye Wangchuck National Park",
-			"Royal Manas National Park",
-			"Phrumsengla National Park",
-			"Wangchuck Centennial National Park",
-			"Bumdeling Wildlife Sanctuary",
-			"Jomotsangkha Wildlife Sanctuary",
-			"Phibsoo Wildlife Sanctuary",
-			"Sakteng Wildlife Sanctuary",
-			"Jigme Khesar Strict Nature Reserve",
-			"Nepal",
-			"Thailand"
+			"Trashigang"
 		],
 		"wb": "Q917",
 		"neighbors": [
@@ -1323,7 +1297,7 @@
 		},
 		"snippets": 3,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Jakar_tshechu%2C_Ging_Tsholing_Cham_%2815844504202%29.jpg",
-		"updated": "2025-03-15T18:39:11.947Z"
+		"updated": "2026-12-28T00:49:27.776Z"
 	},
 	"Bolivia": {
 		"seen": 45,
@@ -1358,15 +1332,12 @@
 			"Sucre",
 			"Chacaltaya",
 			"Isla del Sol",
-			"Noel Kempff Mercado National Park",
 			"Salar de Uyuni",
 			"La Paz",
 			"Oruro",
 			"Quime",
 			"Sorata",
 			"Tarija",
-			"Madidi National Park",
-			"Sajama National Park",
 			"Tiwanaku"
 		],
 		"wb": "Q750",
@@ -1391,7 +1362,7 @@
 		"snippets": 15,
 		"zoom": 4,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Vista_Posterior_de_la_Puerta_del_Sol.jpg",
-		"updated": "2025-03-16T01:16:57.159Z"
+		"updated": "2026-12-28T00:49:27.778Z"
 	},
 	"Bosnia and Herzegovina": {
 		"thumbnail": "/images/upload_wikimedia_org_wikipedia_commons_thumb_1_10_Travnik_Panorama_1_JPG_600px-Travnik_Panorama_1.JPG",
@@ -1472,16 +1443,12 @@
 			"Kasane",
 			"Maun",
 			"Okavango Delta",
-			"Chobe National Park",
 			"Francistown",
 			"Ghanzi",
 			"Gweta",
 			"Kanye",
 			"Nata",
-			"Tsabong",
-			"Central Kalahari Game Reserve",
-			"Nxai Pan National Park",
-			"Northern Tuli Game Reserve"
+			"Tsabong"
 		],
 		"wb": "Q963",
 		"neighbors": [
@@ -1501,7 +1468,7 @@
 		"snippets": 2,
 		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Kalahari_PICT0036.JPG",
-		"updated": "2025-03-15T18:40:56.609Z"
+		"updated": "2026-12-28T00:49:27.778Z"
 	},
 	"Brazil": {
 		"seen": 48,
@@ -1574,7 +1541,6 @@
 			"Salvador",
 			"São Paulo",
 			"Amazonas (Brazil)",
-			"Chapada Diamantina National Park",
 			"Fernando de Noronha",
 			"Iguaçu Falls",
 			"Brasília",
@@ -1615,7 +1581,7 @@
 		"snippets": 23,
 		"zoom": 3,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Igua%C3%A7u_falls1_11-11-13.JPG",
-		"updated": "2025-03-16T01:22:43.349Z"
+		"updated": "2026-12-28T00:49:27.779Z"
 	},
 	"Brunei": {
 		"zoom": 6,
@@ -1714,12 +1680,9 @@
 			"Ruse",
 			"Varna",
 			"Veliko Tarnovo",
-			"Rhodope Mountains",
 			"Pleven",
 			"Sliven",
-			"Dragoman Marsh",
-			"Nature Park Bulgarka",
-			"Pirin National Park"
+			"Dragoman Marsh"
 		],
 		"wb": "Q219",
 		"neighbors": [
@@ -1739,7 +1702,7 @@
 		},
 		"snippets": 8,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Plovdiv_Bulgaria.jpg",
-		"updated": "2025-03-15T18:41:02.587Z"
+		"updated": "2026-12-28T00:49:27.780Z"
 	},
 	"Burkina Faso": {
 		"thumbnail": "/images/upload_wikimedia_org_wikipedia_commons_thumb_b_b3_Arli_National_Park_Burkina_Faso_png_440px-Arli_National_Park_Burkina_Faso.png",
@@ -1759,8 +1722,7 @@
 			"Dédougou",
 			"Gaoua",
 			"Koudougou",
-			"Ouahigouya",
-			"Arli National Park"
+			"Ouahigouya"
 		],
 		"wb": "Q965",
 		"neighbors": [
@@ -1781,7 +1743,7 @@
 		"snippets": 3,
 		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Arli_National_Park_Burkina_Faso.png",
-		"updated": "2025-03-16T01:25:56.131Z"
+		"updated": "2026-12-28T00:49:27.781Z"
 	},
 	"Burundi": {
 		"thumbnail": "/images/Burundi_Gitega_and_Bujumbura_-_Flickr_-_Dave_Proffer_(4)_jpg_440px-Road_between_Burundi_Gitega_and_Bujumbura_-_Flickr_-_Dave_Proffer_(4).jpg",
@@ -1798,10 +1760,7 @@
 			"Bururi",
 			"Cibitoke",
 			"Gitega",
-			"Muyinga",
-			"Bururi Forest Natural Reserve",
-			"Kibira National Park",
-			"Ruvubu National Park"
+			"Muyinga"
 		],
 		"wb": "Q967",
 		"neighbors": [
@@ -1822,7 +1781,7 @@
 		"snippets": 1,
 		"zoom": 7,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Road_between_Burundi_Gitega_and_Bujumbura_-_Flickr_-_Dave_Proffer_%284%29.jpg",
-		"updated": "2025-08-23T04:25:50.530Z"
+		"updated": "2026-12-28T00:49:27.781Z"
 	},
 	"Cambodia": {
 		"zoom": 5,
@@ -1849,14 +1808,8 @@
 			"Koh Kong",
 			"Kampong Thom city",
 			"Kratie",
-			"Angkor Archaeological Park",
-			"Bokor National Park",
 			"Kep",
 			"Poipet",
-			"Tonle Sap Lake",
-			"Laos",
-			"Eastern Thailand",
-			"Vietnam",
 			"Kampong Thom"
 		],
 		"wb": "Q424",
@@ -1875,7 +1828,7 @@
 		},
 		"snippets": 2,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:PreahTineahChanchhaya.JPG",
-		"updated": "2025-03-15T18:47:51.865Z"
+		"updated": "2026-12-28T00:49:27.782Z"
 	},
 	"Cameroon": {
 		"thumbnail": "/images/upload_wikimedia_org_wikipedia_commons_thumb_f_fa_Yaoundé_Cathédrale_jpg_440px-Yaoundé_Cathédrale.jpg",
@@ -1902,10 +1855,7 @@
 			"Bamenda",
 			"Buea",
 			"Garoua",
-			"Korup National Park",
-			"Mount Cameroon",
 			"Ngoketunjia",
-			"Waza National Park",
 			"Bafia"
 		],
 		"wb": "Q1009",
@@ -1929,7 +1879,7 @@
 		"snippets": 4,
 		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Yaound%C3%A9_Cath%C3%A9drale.jpg",
-		"updated": "2025-08-23T04:25:50.531Z"
+		"updated": "2026-12-28T00:49:27.782Z"
 	},
 	"Canada": {
 		"zoom": 2,
@@ -2065,7 +2015,6 @@
 			"Dartmouth (Nova Scotia)",
 			"Guysborough",
 			"Sydney (Nova Scotia)",
-			"Kejimkujik National Park",
 			"Newfoundland and Labrador",
 			"Bruce Peninsula",
 			"Ontario",
@@ -2089,7 +2038,7 @@
 		},
 		"snippets": 19,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:False_Creek_morning.jpg",
-		"updated": "2026-12-28T00:35:01.354Z"
+		"updated": "2026-12-28T00:49:27.783Z"
 	},
 	"Cape Verde": {
 		"thumbnail": "/images/upload_wikimedia_org_wikipedia_commons_thumb_a_a2_Casal_na_Praia_de_Leste_jpg_440px-Casal_na_Praia_de_Leste.jpg",
@@ -2147,8 +2096,7 @@
 			"Birao",
 			"Bouar",
 			"Kaga-Bandoro",
-			"Mbaiki",
-			"Manovo-Gounda St. Floris National Park"
+			"Mbaiki"
 		],
 		"wb": "Q929",
 		"neighbors": [
@@ -2171,7 +2119,7 @@
 		"snippets": 1,
 		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:The_Paddlers_%285229094366%29.jpg",
-		"updated": "2025-08-23T03:54:58.196Z"
+		"updated": "2026-12-28T00:49:27.784Z"
 	},
 	"Chad": {
 		"thumbnail": "/images/upload_wikimedia_org_wikipedia_commons_thumb_5_5c_Chadian_delegation_jpg_440px-Chadian_delegation.jpg",
@@ -2256,14 +2204,10 @@
 			"Valdivia",
 			"Valparaíso",
 			"Chiloé Island",
-			"Laguna San Rafael National Park",
 			"Viña del Mar",
-			"Juan Fernández Islands",
 			"La Serena",
-			"Lauca National Park",
 			"Pichilemu",
 			"Robinson Crusoe Island",
-			"Torres del Paine National Park",
 			"Villarrica",
 			"Northern Chile",
 			"Valle de la Luna"
@@ -2285,7 +2229,7 @@
 		"snippets": 11,
 		"zoom": 3,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Parinacota_volcano.jpg",
-		"updated": "2025-03-16T01:21:28.376Z"
+		"updated": "2026-12-28T00:49:27.785Z"
 	},
 	"China": {
 		"seen": 47,
@@ -2544,10 +2488,7 @@
 			"San Agustin",
 			"Popayán",
 			"Barranquilla",
-			"Amacayacu National Park",
 			"Ciudad Perdida",
-			"Isla Gorgona",
-			"Los Nevados National Park",
 			"Leticia"
 		],
 		"wb": "Q739",
@@ -2570,7 +2511,7 @@
 		"snippets": 4,
 		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Nevado_del_Ruiz_Valle_de_los_muertos.JPG",
-		"updated": "2025-03-16T01:16:57.164Z"
+		"updated": "2026-12-28T00:49:27.792Z"
 	},
 	"Comoros": {
 		"thumbnail": "/images/g_wikipedia_commons_thumb_5_51_Grande_Comore_Harbor_Bay_Photo_by_Sascha_Grabow_JPG_440px-Grande_Comore_Harbor_Bay_Photo_by_Sascha_Grabow.JPG",
@@ -2639,12 +2580,7 @@
 			"Bukavu",
 			"Kananga",
 			"Kindu",
-			"Matadi",
-			"Virunga National Park",
-			"Garamba National Park",
-			"Salonga National Park",
-			"Maiko National Park",
-			"Kahuzi-Biéga National Park"
+			"Matadi"
 		],
 		"wb": "Q974",
 		"neighbors": [
@@ -2672,7 +2608,7 @@
 		"snippets": 5,
 		"zoom": 4,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Sunrise_near_Mossaka_%28Congo%29.JPG",
-		"updated": "2025-03-16T01:25:56.135Z"
+		"updated": "2026-12-28T00:49:27.793Z"
 	},
 	"Republic of the Congo": {
 		"thumbnail": "/images/upload_wikimedia_org_wikipedia_commons_thumb_1_17_Alima_-_Congo_JPG_440px-Alima_-_Congo.JPG",
@@ -2688,13 +2624,11 @@
 		"destinations": [
 			"Brazzaville",
 			"Dolisie",
-			"Nouabalé-Ndoki National Park",
 			"Pointe-Noire",
 			"Djambala",
 			"Mossendjo",
 			"Owando",
-			"Ile Mbamou",
-			"Lesio Louna Gorilla Reserve"
+			"Ile Mbamou"
 		],
 		"wb": "Q971",
 		"neighbors": [
@@ -2715,7 +2649,7 @@
 		"snippets": 7,
 		"zoom": 6,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Alima_-_Congo.JPG",
-		"updated": "2026-11-23T11:50:47.639Z"
+		"updated": "2026-12-28T00:49:27.794Z"
 	},
 	"Cook Islands": {
 		"thumbnail": "/images/upload_wikimedia_org_wikipedia_commons_thumb_2_26_Rarotonga_Airport_Tower_jpg_440px-Rarotonga_Airport_Tower.jpg",
@@ -2778,14 +2712,9 @@
 			"Heredia",
 			"Liberia (Costa Rica)",
 			"Quesada",
-			"Manuel Antonio National Park",
 			"Tortuguero",
 			"Cartago (Costa Rica)",
 			"Puerto Limón",
-			"Cahuita National Park",
-			"Chirripo National Park",
-			"Cocos Island National Park",
-			"Corcovado National Park",
 			"La Fortuna",
 			"La Fortuna, San Carlos"
 		],
@@ -2805,7 +2734,7 @@
 		"snippets": 10,
 		"zoom": 6,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Cartago%2C_costa_rica_-_panoramio.jpg",
-		"updated": "2026-11-23T12:20:56.157Z"
+		"updated": "2026-12-28T00:49:27.795Z"
 	},
 	"Côte d'Ivoire": {
 		"thumbnail": "/images/upload_wikimedia_org_wikipedia_commons_thumb_3_34_Rond-point_Liberté_Adjamé_jpg_440px-Rond-point_Liberté_Adjamé.jpg",
@@ -2825,9 +2754,7 @@
 			"Grand-Bassam",
 			"Aboisso",
 			"Dabou",
-			"Taï National Park",
-			"San-Pédro, Ivory Coast",
-			"Comoé National Park"
+			"San-Pédro, Ivory Coast"
 		],
 		"wb": "Q1008",
 		"neighbors": [
@@ -2847,7 +2774,7 @@
 		"snippets": 1,
 		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Rond-point_Libert%C3%A9_Adjam%C3%A9.jpg",
-		"updated": "2025-06-08T17:36:50.391Z"
+		"updated": "2026-12-28T00:49:27.795Z"
 	},
 	"Croatia": {
 		"seen": 38,
@@ -3014,7 +2941,6 @@
 			"Hvar",
 			"Brač",
 			"Poreč",
-			"Krka National Park",
 			"Krk",
 			"Solta",
 			"Makarska",
@@ -3039,7 +2965,7 @@
 		"snippets": 9,
 		"zoom": 6,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Zut_srednji_kanal.jpg",
-		"updated": "2025-03-16T01:25:56.136Z"
+		"updated": "2026-12-28T00:49:27.796Z"
 	},
 	"Cuba": {
 		"thumbnail": "/images/upload_wikimedia_org_wikipedia_commons_thumb_6_62_Statue_du_Che_à_Santa_Clara,_Cuba_JPG_400px-Statue_du_Che_à_Santa_Clara,_Cuba.JPG",
@@ -3391,7 +3317,6 @@
 			"Femø",
 			"Fanø",
 			"Hirsholmene",
-			"Kongernes Nordsjælland National Park",
 			"Læsø",
 			"Samsø",
 			"Iceland",
@@ -3428,7 +3353,7 @@
 		"snippets": 8,
 		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Mound_Denmark.jpg",
-		"updated": "2026-11-23T12:12:14.139Z"
+		"updated": "2026-12-28T00:49:27.802Z"
 	},
 	"Djibouti": {
 		"thumbnail": "/images/upload_wikimedia_org_wikipedia_commons_thumb_d_dc_Lake_Assal_3-Djibouti_jpg_440px-Lake_Assal_3-Djibouti.jpg",
@@ -3445,7 +3370,6 @@
 			"Galafi",
 			"Obock",
 			"Tadjoura",
-			"Day Forest National Park",
 			"Moucha Island"
 		],
 		"wb": "Q977",
@@ -3466,7 +3390,7 @@
 		"snippets": 0,
 		"zoom": 7,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Lake_Assal_3-Djibouti.jpg",
-		"updated": "2025-03-16T01:34:14.914Z"
+		"updated": "2026-12-28T00:49:27.802Z"
 	},
 	"Dominica": {
 		"thumbnail": "/images/upload_wikimedia_org_wikipedia_commons_thumb_3_3e_Scotts_Head_Dominica_JPG_700px-Scotts_Head_Dominica.JPG",
@@ -3655,14 +3579,9 @@
 			"Puyo",
 			"Tena",
 			"Vilcabamba",
-			"Cuyabeno Wildlife Reserve",
 			"Cotopaxi",
-			"Podocarpus National Park",
-			"Sangay National Park",
 			"Nuevo Rocafuerte",
 			"Montañita",
-			"El Cajas National Park",
-			"Yasuní National Park",
 			"Puerto Francisco de Orellana"
 		],
 		"wb": "Q736",
@@ -3683,7 +3602,7 @@
 		"snippets": 4,
 		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:EC_Cotopaxi_NRouteISlope_2012.jpg",
-		"updated": "2025-06-08T17:33:03.852Z"
+		"updated": "2026-12-28T00:49:27.803Z"
 	},
 	"Egypt": {
 		"seen": 24,
@@ -3859,7 +3778,6 @@
 			"Evinayong",
 			"Mbini",
 			"Mongomo",
-			"Monte Alén National Park",
 			"Ebibeyin"
 		],
 		"wb": "Q983",
@@ -3880,7 +3798,7 @@
 		"snippets": 0,
 		"zoom": 6,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Santa_Isabel_Malabo_20131224_140204.jpg",
-		"updated": "2025-07-04T05:22:44.003Z"
+		"updated": "2026-12-28T00:49:27.805Z"
 	},
 	"Eritrea": {
 		"thumbnail": "/images/upload_wikimedia_org_wikipedia_commons_thumb_4_45_Asmara_street_jpg_600px-Asmara_street.jpg",
@@ -4059,12 +3977,7 @@
 			"Lobamba",
 			"Nhlangano",
 			"Siteki",
-			"Mkhaya Game Reserve",
-			"Hlane Royal National Park",
-			"Malolotja Nature Reserve",
-			"Mantenga Nature Reserve",
-			"Big Bend, Eswatini",
-			"Mlilwane Wildlife Sanctuary"
+			"Big Bend, Eswatini"
 		],
 		"wb": "Q1050",
 		"neighbors": [
@@ -4083,7 +3996,7 @@
 		"snippets": 0,
 		"zoom": 7,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:De_kok_aan_het_werk%2C_maispuree_%28pap%29_op_het_menu_vanavond_%286336544806%29.jpg",
-		"updated": "2025-07-04T05:22:44.004Z"
+		"updated": "2026-12-28T00:49:27.805Z"
 	},
 	"Ethiopia": {
 		"thumbnail": "/images/kipedia_commons_thumb_3_34_Musée_national_d'Ethiopie-Trône_de_Hailé_Sélassié_jpg_440px-Musée_national_d'Ethiopie-Trône_de_Hailé_Sélassié.jpg",
@@ -4109,14 +4022,9 @@
 			"Gondar",
 			"Harar",
 			"Mekele",
-			"Simien National Park",
 			"Danakil Depression",
 			"Adama",
 			"Lalibela",
-			"Abijatta Shalla Lakes National Park",
-			"Awash National Park",
-			"Mago National Park",
-			"Omo National Park",
 			"Sodere",
 			"Konso"
 		],
@@ -4139,7 +4047,7 @@
 		"snippets": 6,
 		"zoom": 4,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_national_d%27Ethiopie-Tr%C3%B4ne_de_Hail%C3%A9_S%C3%A9lassi%C3%A9.jpg",
-		"updated": "2025-07-04T05:22:10.040Z"
+		"updated": "2026-12-28T00:49:27.806Z"
 	},
 	"Fiji": {
 		"thumbnail": "/images/upload_wikimedia_org_wikipedia_commons_thumb_d_d3_Denarau_Island_in_Fiji,_2013_jpg_480px-Denarau_Island_in_Fiji,_2013.jpg",
@@ -4292,15 +4200,7 @@
 			"Vyborg",
 			"Petrozavodsk",
 			"Rauma",
-			"Savonlinna",
-			"Koli National Park",
-			"Lemmenjoki National Park",
-			"Nuuksio National Park",
-			"Sweden",
-			"Estonia",
-			"Norway",
-			"Levi",
-			"Pallas-Yllästunturi National Park"
+			"Savonlinna"
 		],
 		"wb": "Q33",
 		"neighbors": [
@@ -4321,7 +4221,7 @@
 		"snippets": 6,
 		"zoom": 4,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Koli_hill_view.jpg",
-		"updated": "2025-07-04T05:22:07.329Z"
+		"updated": "2026-12-28T00:49:27.807Z"
 	},
 	"France": {
 		"zoom": 5,
@@ -4543,15 +4443,7 @@
 			"Franceville",
 			"Gamba",
 			"Mayumba",
-			"Port-Gentil",
-			"Akanda National Park",
-			"Batéké Plateau National Park",
-			"Crystal Mountains National Park",
-			"Ivindo National Park",
-			"Loango National Park",
-			"Lopé National Park",
-			"Mayumba National Park",
-			"Minkébé National Park"
+			"Port-Gentil"
 		],
 		"wb": "Q1000",
 		"neighbors": [
@@ -4570,7 +4462,7 @@
 		"snippets": 0,
 		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Rainforest_Gabon.jpg",
-		"updated": "2025-07-04T05:27:29.631Z"
+		"updated": "2026-12-28T00:49:27.809Z"
 	},
 	"Gambia": {
 		"thumbnail": "/images/upload_wikimedia_org_wikipedia_commons_thumb_4_49_Gambia_111_from_KG_jpg_580px-Gambia_111_from_KG.jpg",
@@ -4839,8 +4731,6 @@
 			"Obuasi",
 			"Sekondi-Takoradi",
 			"Boti Falls",
-			"Kakum National Park",
-			"Mole National Park",
 			"Paga"
 		],
 		"wb": "Q117",
@@ -4859,7 +4749,7 @@
 		"snippets": 3,
 		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Ghana_footbridge1.jpg",
-		"updated": "2025-08-23T04:07:27.171Z"
+		"updated": "2026-12-28T00:49:27.811Z"
 	},
 	"Greece": {
 		"seen": 34,
@@ -5127,8 +5017,7 @@
 			"Kindia",
 			"Labé",
 			"Mamou",
-			"Loos Islands",
-			"National Park of the Upper Niger"
+			"Loos Islands"
 		],
 		"wb": "Q1006",
 		"neighbors": [
@@ -5148,7 +5037,7 @@
 		"snippets": 0,
 		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Fouta_Djallon_%2814582291826%29.jpg",
-		"updated": "2025-08-23T04:25:50.578Z"
+		"updated": "2026-12-28T00:49:27.814Z"
 	},
 	"Guinea-Bissau": {
 		"thumbnail": "/images/org_wikipedia_commons_thumb_f_f1_Paesaggio_savana_con_termitai_in_Guinea-Bissau_JPG_440px-Paesaggio_savana_con_termitai_in_Guinea-Bissau.JPG",
@@ -5209,8 +5098,7 @@
 			"New Amsterdam (Guyana)",
 			"Linden (Guyana)",
 			"Parika",
-			"Port Kaituma",
-			"Kaieteur National Park"
+			"Port Kaituma"
 		],
 		"wb": "Q734",
 		"neighbors": [
@@ -5229,7 +5117,7 @@
 		"snippets": 5,
 		"zoom": 6,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Georgetown_street%2C_Guyana.jpg",
-		"updated": "2025-08-23T03:54:58.213Z"
+		"updated": "2026-12-28T00:49:27.815Z"
 	},
 	"Haiti": {
 		"thumbnail": "/images/upload_wikimedia_org_wikipedia_commons_thumb_1_18_Statue_de_Dessalines_(1082761489)_jpg_440px-Statue_de_Dessalines_(1082761489).jpg",
@@ -6528,7 +6416,6 @@
 			"Baikonur",
 			"Aktobe",
 			"Aksu-Zhabagly",
-			"Karkaraly National Park",
 			"Talgar"
 		],
 		"wb": "Q232",
@@ -6549,7 +6436,7 @@
 		},
 		"snippets": 0,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Kazakhstan_Altay_2.jpg",
-		"updated": "2025-08-23T04:25:50.587Z"
+		"updated": "2026-12-28T00:49:27.826Z"
 	},
 	"Kenya": {
 		"thumbnail": "/images/upload_wikimedia_org_wikipedia_commons_thumb_0_09_Mt_Kenya_landscape_jpg_440px-Mt_Kenya_landscape.jpg",
@@ -6589,16 +6476,7 @@
 			"Voi",
 			"Lake Naivasha",
 			"Nyeri",
-			"Mtwapa",
-			"Tsavo West National Park",
-			"Tsavo East National Park",
-			"Maasai Mara National Reserve",
-			"Amboseli National Park",
-			"Lake Nakuru National Park",
-			"Nairobi National Park",
-			"Aberdare National Park",
-			"Sibiloi National Park",
-			"Shimba Hills National Reserve"
+			"Mtwapa"
 		],
 		"wb": "Q114",
 		"neighbors": [
@@ -6621,7 +6499,7 @@
 		"snippets": 5,
 		"zoom": 6,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Mt_Kenya_landscape.jpg",
-		"updated": "2025-08-23T04:17:13.780Z"
+		"updated": "2026-12-28T00:49:27.827Z"
 	},
 	"Kiribati": {
 		"thumbnail": "/images/upload_wikimedia_org_wikipedia_commons_thumb_a_a9_KiribatiPresidential_Residence_jpg_440px-KiribatiPresidential_Residence.jpg",
@@ -7060,7 +6938,6 @@
 			"Monrovia",
 			"Robertsport",
 			"Harper",
-			"Sapo National Park",
 			"Lake Piso"
 		],
 		"wb": "Q1014",
@@ -7079,7 +6956,7 @@
 		"snippets": 0,
 		"zoom": 8,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Downtown_Monrovia_3348917715_67a2002529.jpg",
-		"updated": "2025-08-23T04:25:50.590Z"
+		"updated": "2026-12-28T00:49:27.829Z"
 	},
 	"Libya": {
 		"thumbnail": "/images/upload_wikimedia_org_wikipedia_commons_thumb_5_5b_Sabratha_-_Forumsgelände_02_jpg_440px-Sabratha_-_Forumsgelände_02.jpg",
@@ -7238,9 +7115,7 @@
 			"Jonava",
 			"Panevėžys",
 			"Trakai",
-			"Aukštaitija National Park",
 			"Curonian Spit",
-			"Dzūkija National Park",
 			"Kernavė",
 			"Žemaičių Kalvarija",
 			"Dzūkija"
@@ -7262,7 +7137,7 @@
 		},
 		"snippets": 4,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Merkin%C4%97001.JPG",
-		"updated": "2025-08-23T04:25:50.591Z"
+		"updated": "2026-12-28T00:49:27.830Z"
 	},
 	"Luxembourg": {
 		"thumbnail": "/images/b_3_3f_Musee_Nationale_d'Histoire_Militaire,_Diekirch_(5271045504)_jpg_440px-Musee_Nationale_d'Histoire_Militaire,_Diekirch_(5271045504).jpg",
@@ -7436,12 +7311,7 @@
 			"Morondava",
 			"Taolagnaro",
 			"Toliara",
-			"Anakao",
-			"Andasibe-Mantadia National Park",
-			"Andringitra National Park",
-			"Isalo National Park",
-			"Masoala National Park",
-			"Ranomafana National Park"
+			"Anakao"
 		],
 		"wb": "Q1019",
 		"neighbors": [
@@ -7461,7 +7331,7 @@
 		"snippets": 5,
 		"zoom": 4,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Katta_csal%C3%A1d.jpg",
-		"updated": "2025-08-23T04:25:50.592Z"
+		"updated": "2026-12-28T00:49:27.831Z"
 	},
 	"Malawi": {
 		"thumbnail": "/images/upload_wikimedia_org_wikipedia_commons_thumb_a_a6_Liwonde_NP_crocodiles_jpg_440px-Liwonde_NP_crocodiles.jpg",
@@ -7489,19 +7359,12 @@
 			"Karonga",
 			"Nkhata Bay",
 			"Zomba",
-			"Liwonde National Park",
 			"Mangochi",
 			"Monkey Bay",
 			"Nkhotakota",
 			"Cape Maclear",
 			"Mua",
-			"Zomba Plateau",
-			"Lake Malawi National Park",
-			"Nyika National Park",
-			"Ntchisi Forest Reserve",
-			"Tanzania",
-			"Mozambique",
-			"South Luangwa National Park"
+			"Zomba Plateau"
 		],
 		"wb": "Q1020",
 		"neighbors": [
@@ -7521,7 +7384,7 @@
 		"snippets": 2,
 		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Liwonde_NP_crocodiles.jpg",
-		"updated": "2025-08-23T04:25:50.592Z"
+		"updated": "2026-12-28T00:49:27.831Z"
 	},
 	"Malaysia": {
 		"zoom": 4,
@@ -7834,8 +7697,7 @@
 			"Atar",
 			"Chinguetti",
 			"Nouadhibou",
-			"Tichit",
-			"Banc d'Arguin National Park"
+			"Tichit"
 		],
 		"wb": "Q1025",
 		"neighbors": [
@@ -7857,7 +7719,7 @@
 		"snippets": 0,
 		"zoom": 4,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Mauritania_desert.jpg",
-		"updated": "2025-08-23T04:08:52.502Z"
+		"updated": "2026-12-28T00:49:27.834Z"
 	},
 	"Mauritius": {
 		"thumbnail": "/images/upload_wikimedia_org_wikipedia_commons_thumb_a_a6_Chamarel_Falls_Mauritius_2_JPG_440px-Chamarel_Falls_Mauritius_2.JPG",
@@ -8385,11 +8247,6 @@
 			"Dalanzadgad",
 			"Choibalsan",
 			"Öndörkhaan",
-			"Altai Tavan Bogd National Park",
-			"Gun-Galuut Nature Reserve",
-			"Gorkhi-Terelj National Park",
-			"Khustain Nuruu National Park",
-			"Gobi Gurvan Saikhan National Park",
 			"Erlian",
 			"Jining (Inner Mongolia)"
 		],
@@ -8408,7 +8265,7 @@
 		"snippets": 14,
 		"zoom": 3,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:USMC-100903-M-1294R-001.jpg",
-		"updated": "2025-08-23T04:25:50.599Z"
+		"updated": "2026-12-28T00:49:27.839Z"
 	},
 	"Montenegro": {
 		"seen": 59,
@@ -8433,12 +8290,8 @@
 			"Kotor",
 			"Nikšić",
 			"Tivat",
-			"Biogradska Gora National Park",
-			"Durmitor National Park",
-			"Lovćen National Park",
 			"Mount Ostrog",
 			"Perast",
-			"Skadar Lake National Park",
 			"Sveti Stefan"
 		],
 		"blogs": [
@@ -8469,7 +8322,7 @@
 		"snippets": 15,
 		"zoom": 7,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Budva6.jpg",
-		"updated": "2025-08-23T04:25:50.600Z"
+		"updated": "2026-12-28T00:49:27.840Z"
 	},
 	"Morocco": {
 		"seen": 49,
@@ -8579,16 +8432,11 @@
 			"Inhambane",
 			"Nampula",
 			"Pemba",
-			"Bazaruto Archipelago National Park",
-			"Bazaruto Archipelago",
 			"Cahora Bassa",
-			"Gorongosa National Park",
-			"Limpopo National Park",
 			"Ponta d'Ouro",
 			"Quirimbas Islands",
 			"Tofo Beach",
-			"Vilanculos",
-			"Northern Mozambique"
+			"Vilanculos"
 		],
 		"wb": "Q1029",
 		"neighbors": [
@@ -8611,7 +8459,7 @@
 		"snippets": 0,
 		"zoom": 6,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Fortaleza_de_S%C3%A3o_Sebasti%C3%A3o-01.jpg",
-		"updated": "2025-08-23T04:08:52.513Z"
+		"updated": "2026-12-28T00:49:27.840Z"
 	},
 	"Myanmar": {
 		"zoom": 4,
@@ -8697,7 +8545,6 @@
 			"Keetmanshoop",
 			"Lüderitz",
 			"Swakopmund",
-			"Etosha National Park",
 			"Sossusvlei"
 		],
 		"wb": "Q1030",
@@ -8718,7 +8565,7 @@
 		"snippets": 5,
 		"zoom": 6,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Robbenkolonie_Sklelettk%C3%BCste_anagoria.JPG",
-		"updated": "2025-08-23T04:25:50.601Z"
+		"updated": "2026-12-28T00:49:27.842Z"
 	},
 	"Nauru": {
 		"thumbnail": "/images/upload_wikimedia_org_wikipedia_commons_thumb_5_50_Nauru(07)_jpg_600px-Nauru(07).jpg",
@@ -8801,7 +8648,7 @@
 		"snippets": 9,
 		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Kathmandu_Valley.jpg",
-		"updated": "2026-12-28T00:44:39.649Z"
+		"updated": "2026-12-28T00:49:27.917Z"
 	},
 	"Netherlands": {
 		"seen": 9,
@@ -9017,13 +8864,10 @@
 			"Nelson (New Zealand)",
 			"Queenstown (New Zealand)",
 			"Rotorua",
-			"Aoraki / Mount Cook National Park",
 			"Milford Sound",
 			"Taupō",
-			"Abel Tasman National Park",
 			"Coromandel Peninsula",
-			"Marlborough (New Zealand)",
-			"Tongariro National Park"
+			"Marlborough (New Zealand)"
 		],
 		"wb": "Q664",
 		"neighbors": [
@@ -9042,7 +8886,7 @@
 		},
 		"snippets": 9,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:WellingtonPanorama.jpg",
-		"updated": "2025-08-23T04:25:50.603Z"
+		"updated": "2026-12-28T00:49:27.844Z"
 	},
 	"Nicaragua": {
 		"seen": 42,
@@ -9126,7 +8970,6 @@
 			"Maradi",
 			"Tahoua",
 			"Zinder",
-			"W National Park",
 			"Koure",
 			"Bilma"
 		],
@@ -9151,7 +8994,7 @@
 		"snippets": 0,
 		"zoom": 4,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Elephants_bath_park_w_Niger_2006.jpg",
-		"updated": "2025-08-23T04:25:50.604Z"
+		"updated": "2026-12-28T00:49:27.844Z"
 	},
 	"Nigeria": {
 		"thumbnail": "/images/upload_wikimedia_org_wikipedia_commons_thumb_8_8f_Pitakwa_jpg_440px-Pitakwa.jpg",
@@ -9184,11 +9027,7 @@
 			"Calabar",
 			"Enugu",
 			"Ibadan",
-			"Port Harcourt",
-			"Kainji National Park",
-			"Niger",
-			"Cameroon",
-			"Benin"
+			"Port Harcourt"
 		],
 		"wb": "Q1033",
 		"neighbors": [
@@ -9209,7 +9048,7 @@
 		"snippets": 0,
 		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Pitakwa.jpg",
-		"updated": "2025-08-23T04:25:50.604Z"
+		"updated": "2026-12-28T00:49:27.845Z"
 	},
 	"North Korea": {
 		"thumbnail": "/images/oad_wikimedia_org_wikipedia_commons_thumb_c_c2_Party_Foundation_Monument_(10875731074)_jpg_440px-Party_Foundation_Monument_(10875731074).jpg",
@@ -9820,17 +9659,13 @@
 			"Puno",
 			"Trujillo (Peru)",
 			"Lake Titicaca",
-			"Machu Picchu",
-			"Manú National Park",
 			"Nazca",
 			"Tarapoto",
 			"Pucallpa",
 			"Ayacucho",
 			"Chiclayo",
-			"Huascarán National Park",
 			"Paracas",
-			"Máncora",
-			"Rio Abiseo National Park"
+			"Máncora"
 		],
 		"wb": "Q419",
 		"neighbors": [
@@ -9853,7 +9688,7 @@
 		"snippets": 20,
 		"zoom": 4,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:023_Uros_Islands_of_Reeds_Lake_Titicaca_Peru_3074_%2815181518852%29.jpg",
-		"updated": "2025-08-23T04:25:50.609Z"
+		"updated": "2026-12-28T00:49:27.851Z"
 	},
 	"Taiwan": {
 		"UN": false,
@@ -11474,7 +11309,6 @@
 			"Polokwane",
 			"Port Elizabeth",
 			"Upington",
-			"Kruger National Park",
 			"Kimberley (Northern Cape)"
 		],
 		"wb": "Q258",
@@ -11507,7 +11341,7 @@
 		"snippets": 7,
 		"zoom": 4,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Downtown_Kimberley_seen_from_the_west_2015.JPG",
-		"updated": "2025-08-23T04:25:50.618Z"
+		"updated": "2026-12-28T00:49:27.860Z"
 	},
 	"South Korea": {
 		"seen": 51,
@@ -12715,9 +12549,7 @@
 			"Arua",
 			"Entebbe",
 			"Gulu",
-			"Kisoro",
-			"Bwindi Impenetrable National Park",
-			"Queen Elizabeth National Park"
+			"Kisoro"
 		],
 		"wb": "Q1036",
 		"neighbors": [
@@ -12740,7 +12572,7 @@
 		"snippets": 4,
 		"zoom": 6,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Lions_in_tree_uganda_Queen_eliznp.jpg",
-		"updated": "2025-08-23T04:25:50.626Z"
+		"updated": "2026-12-28T00:49:27.867Z"
 	},
 	"Ukraine": {
 		"zoom": 4,
@@ -13285,7 +13117,6 @@
 			"Maracaibo",
 			"San Cristóbal (Venezuela)",
 			"Margarita Island",
-			"Mochima National Park",
 			"Mérida (city, Venezuela)"
 		],
 		"wb": "Q717",
@@ -13313,7 +13144,7 @@
 		"snippets": 2,
 		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Salto_Angel_desde_la_curiara.jpg",
-		"updated": "2025-08-23T04:25:50.643Z"
+		"updated": "2026-12-28T00:49:27.883Z"
 	},
 	"Vietnam": {
 		"zoom": 4,

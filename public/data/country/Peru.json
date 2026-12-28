@@ -772,162 +772,6 @@
 			"lat": -15.825,
 			"lon": -69.325
 		},
-		"Machu Picchu": {
-			"climate": [
-				{
-					"heading": "Jan",
-					"precipitation": 155,
-					"high": 16,
-					"low": 1
-				},
-				{
-					"heading": "Feb",
-					"precipitation": 145,
-					"high": 16,
-					"low": 2
-				},
-				{
-					"heading": "Mar",
-					"precipitation": 133,
-					"high": 16,
-					"low": 1
-				},
-				{
-					"heading": "Apr",
-					"precipitation": 47,
-					"high": 16,
-					"low": null
-				},
-				{
-					"heading": "May",
-					"precipitation": 13,
-					"high": 16,
-					"low": null
-				},
-				{
-					"heading": "Jun",
-					"precipitation": 3,
-					"high": 16,
-					"low": null
-				},
-				{
-					"heading": "Jul",
-					"precipitation": 4,
-					"high": 15,
-					"low": null
-				},
-				{
-					"heading": "Aug",
-					"precipitation": 8,
-					"high": 16,
-					"low": null
-				},
-				{
-					"heading": "Sep",
-					"precipitation": 26,
-					"high": 17,
-					"low": null
-				},
-				{
-					"heading": "Oct",
-					"precipitation": 48,
-					"high": 18,
-					"low": null
-				},
-				{
-					"heading": "Nov",
-					"precipitation": 73,
-					"high": 18,
-					"low": null
-				},
-				{
-					"heading": "Dec",
-					"precipitation": 116,
-					"high": 16,
-					"low": 1
-				}
-			],
-			"lat": -13.16333333,
-			"lon": -72.54555556
-		},
-		"Manú National Park": {
-			"climate": [
-				{
-					"heading": "Jan",
-					"precipitation": 507,
-					"high": 23,
-					"low": 21
-				},
-				{
-					"heading": "Feb",
-					"precipitation": 531,
-					"high": 23,
-					"low": 18
-				},
-				{
-					"heading": "Mar",
-					"precipitation": 390,
-					"high": 23,
-					"low": 20
-				},
-				{
-					"heading": "Apr",
-					"precipitation": 236,
-					"high": 23,
-					"low": 20
-				},
-				{
-					"heading": "May",
-					"precipitation": 156,
-					"high": 22,
-					"low": 18
-				},
-				{
-					"heading": "Jun",
-					"precipitation": 87,
-					"high": 21,
-					"low": 19
-				},
-				{
-					"heading": "Jul",
-					"precipitation": 71,
-					"high": 22,
-					"low": 19
-				},
-				{
-					"heading": "Aug",
-					"precipitation": 151,
-					"high": 24,
-					"low": 20
-				},
-				{
-					"heading": "Sep",
-					"precipitation": 158,
-					"high": 26,
-					"low": 20
-				},
-				{
-					"heading": "Oct",
-					"precipitation": 264,
-					"high": 25,
-					"low": 20
-				},
-				{
-					"heading": "Nov",
-					"precipitation": 262,
-					"high": 24,
-					"low": 20
-				},
-				{
-					"heading": "Dec",
-					"precipitation": 288,
-					"high": 24,
-					"low": 19
-				}
-			],
-			"lat": -11.8564,
-			"lon": -71.7214
-		},
 		"Nazca": {
 			"climate": [
 				{
@@ -1170,10 +1014,6 @@
 			"lat": -6.762961,
 			"lon": -79.836614
 		},
-		"Huascarán National Park": {
-			"lat": -9.24,
-			"lon": -77.484
-		},
 		"Paracas": {
 			"lat": -14.1,
 			"lon": -76.2
@@ -1181,10 +1021,6 @@
 		"Máncora": {
 			"lat": -4.1,
 			"lon": -81.05
-		},
-		"Rio Abiseo National Park": {
-			"lat": -7.92,
-			"lon": -77.28
 		}
 	}
 }

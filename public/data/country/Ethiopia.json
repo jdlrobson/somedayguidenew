@@ -599,84 +599,6 @@
 			"lat": 13.4833,
 			"lon": 39.4667
 		},
-		"Simien National Park": {
-			"climate": [
-				{
-					"heading": "Jan",
-					"precipitation": 29,
-					"high": 33,
-					"low": 5
-				},
-				{
-					"heading": "Feb",
-					"precipitation": 24,
-					"high": 36,
-					"low": 7
-				},
-				{
-					"heading": "Mar",
-					"precipitation": 74,
-					"high": 34,
-					"low": 5
-				},
-				{
-					"heading": "Apr",
-					"precipitation": 168,
-					"high": 33,
-					"low": 4
-				},
-				{
-					"heading": "May",
-					"precipitation": 172,
-					"high": 28,
-					"low": 5
-				},
-				{
-					"heading": "Jun",
-					"precipitation": 85,
-					"high": 22,
-					"low": 0
-				},
-				{
-					"heading": "Jul",
-					"precipitation": 204,
-					"high": 12,
-					"low": -1
-				},
-				{
-					"heading": "Aug",
-					"precipitation": 249,
-					"high": 13,
-					"low": -3
-				},
-				{
-					"heading": "Sep",
-					"precipitation": 91,
-					"high": 18,
-					"low": 4
-				},
-				{
-					"heading": "Oct",
-					"precipitation": 74,
-					"high": 24,
-					"low": 5
-				},
-				{
-					"heading": "Nov",
-					"precipitation": 66,
-					"high": 27,
-					"low": 4
-				},
-				{
-					"heading": "Dec",
-					"precipitation": 90,
-					"high": 31,
-					"low": 3
-				}
-			],
-			"lat": 13.18,
-			"lon": 38.06
-		},
 		"Danakil Depression": {
 			"climate": [
 				{
@@ -762,22 +684,6 @@
 		"Lalibela": {
 			"lat": 12.0333,
 			"lon": 39.0333
-		},
-		"Abijatta Shalla Lakes National Park": {
-			"lat": 7.5,
-			"lon": 38.5
-		},
-		"Awash National Park": {
-			"lat": 9,
-			"lon": 40
-		},
-		"Mago National Park": {
-			"lat": 5.6667,
-			"lon": 36.1667
-		},
-		"Omo National Park": {
-			"lat": 6,
-			"lon": 35.8333
 		},
 		"Sodere": {
 			"lat": 8.4,

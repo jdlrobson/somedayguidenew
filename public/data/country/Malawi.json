@@ -410,84 +410,6 @@
 			"lat": -15.3833,
 			"lon": 35.3333
 		},
-		"Liwonde National Park": {
-			"climate": [
-				{
-					"heading": "Jan",
-					"precipitation": 271,
-					"high": 26,
-					"low": 21
-				},
-				{
-					"heading": "Feb",
-					"precipitation": 270,
-					"high": 25,
-					"low": 20
-				},
-				{
-					"heading": "Mar",
-					"precipitation": 161,
-					"high": 23,
-					"low": 19
-				},
-				{
-					"heading": "Apr",
-					"precipitation": 51,
-					"high": 26,
-					"low": 19
-				},
-				{
-					"heading": "May",
-					"precipitation": 31,
-					"high": 26,
-					"low": 17
-				},
-				{
-					"heading": "Jun",
-					"precipitation": 36,
-					"high": 26,
-					"low": 15
-				},
-				{
-					"heading": "Jul",
-					"precipitation": 45,
-					"high": 26,
-					"low": 15
-				},
-				{
-					"heading": "Aug",
-					"precipitation": 57,
-					"high": 31,
-					"low": 17
-				},
-				{
-					"heading": "Sep",
-					"precipitation": 37,
-					"high": 37,
-					"low": 20
-				},
-				{
-					"heading": "Oct",
-					"precipitation": 25,
-					"high": 40,
-					"low": 22
-				},
-				{
-					"heading": "Nov",
-					"precipitation": 49,
-					"high": 41,
-					"low": 23
-				},
-				{
-					"heading": "Dec",
-					"precipitation": 217,
-					"high": 29,
-					"low": 22
-				}
-			],
-			"lat": -14.83333333,
-			"lon": 35.33333333
-		},
 		"Mangochi": {
 			"lat": -14.47222222,
 			"lon": 35.26388889
@@ -511,30 +433,6 @@
 		"Zomba Plateau": {
 			"lat": -15.3272,
 			"lon": 35.3208
-		},
-		"Lake Malawi National Park": {
-			"lat": -14.047,
-			"lon": 34.878
-		},
-		"Nyika National Park": {
-			"lat": -10.66666667,
-			"lon": 33.83333333
-		},
-		"Ntchisi Forest Reserve": {
-			"lat": -13.3261,
-			"lon": 34.0403
-		},
-		"Tanzania": {
-			"lat": -6.307,
-			"lon": 34.854
-		},
-		"Mozambique": {
-			"lat": -19,
-			"lon": 35
-		},
-		"South Luangwa National Park": {
-			"lat": -13,
-			"lon": 31.5
 		}
 	}
 }

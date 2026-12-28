@@ -563,84 +563,6 @@
 			"lat": 10.333,
 			"lon": -84.433
 		},
-		"Manuel Antonio National Park": {
-			"climate": [
-				{
-					"heading": "Jan",
-					"precipitation": 102,
-					"high": 27,
-					"low": 21
-				},
-				{
-					"heading": "Feb",
-					"precipitation": 40,
-					"high": 28,
-					"low": 22
-				},
-				{
-					"heading": "Mar",
-					"precipitation": 81,
-					"high": 29,
-					"low": 22
-				},
-				{
-					"heading": "Apr",
-					"precipitation": 254,
-					"high": 27,
-					"low": 22
-				},
-				{
-					"heading": "May",
-					"precipitation": 408,
-					"high": 26,
-					"low": 22
-				},
-				{
-					"heading": "Jun",
-					"precipitation": 438,
-					"high": 23,
-					"low": 20
-				},
-				{
-					"heading": "Jul",
-					"precipitation": 417,
-					"high": 27,
-					"low": 21
-				},
-				{
-					"heading": "Aug",
-					"precipitation": 498,
-					"high": 24,
-					"low": 20
-				},
-				{
-					"heading": "Sep",
-					"precipitation": 569,
-					"high": 23,
-					"low": 19
-				},
-				{
-					"heading": "Oct",
-					"precipitation": 560,
-					"high": 24,
-					"low": 22
-				},
-				{
-					"heading": "Nov",
-					"precipitation": 341,
-					"high": 22,
-					"low": 20
-				},
-				{
-					"heading": "Dec",
-					"precipitation": 189,
-					"high": 27,
-					"low": 23
-				}
-			],
-			"lat": 9.37555556,
-			"lon": -84.13583333
-		},
 		"Tortuguero": {
 			"climate": [
 				{
@@ -800,22 +722,6 @@
 		"Puerto Limón": {
 			"lat": 9.98333333,
 			"lon": -83.03333333
-		},
-		"Cahuita National Park": {
-			"lat": 9.7292,
-			"lon": -82.825
-		},
-		"Chirripo National Park": {
-			"lat": 9.48,
-			"lon": -83.48
-		},
-		"Cocos Island National Park": {
-			"lat": 5.518889,
-			"lon": -87.071667
-		},
-		"Corcovado National Park": {
-			"lat": 8.55,
-			"lon": -83.5833
 		},
 		"La Fortuna": {
 			"lat": 10.471396,

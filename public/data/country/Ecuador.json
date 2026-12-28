@@ -567,21 +567,9 @@
 			"lat": -4.255833,
 			"lon": -79.218889
 		},
-		"Cuyabeno Wildlife Reserve": {
-			"lat": -0.1167,
-			"lon": -75.8333
-		},
 		"Cotopaxi": {
 			"lat": -0.68055556,
 			"lon": -78.43777778
-		},
-		"Podocarpus National Park": {
-			"lat": -4.28333333,
-			"lon": -79
-		},
-		"Sangay National Park": {
-			"lat": -1.83333333,
-			"lon": -78.33333333
 		},
 		"Nuevo Rocafuerte": {
 			"lat": -0.93,
@@ -590,14 +578,6 @@
 		"Montañita": {
 			"lat": -1.8333,
 			"lon": -80.75
-		},
-		"El Cajas National Park": {
-			"lat": -2.84611111,
-			"lon": -79.22027778
-		},
-		"Yasuní National Park": {
-			"lat": -1.08333333,
-			"lon": -75.91666667
 		},
 		"Puerto Francisco de Orellana": {
 			"lat": -0.4625,

@@ -340,54 +340,6 @@
 		"Trashigang": {
 			"lat": 27.3333,
 			"lon": 91.55
-		},
-		"Jigme Dorji National Park": {
-			"lat": 27.75,
-			"lon": 89.5167
-		},
-		"Jigme Singye Wangchuck National Park": {
-			"lat": 27.1667,
-			"lon": 90.4333
-		},
-		"Royal Manas National Park": {
-			"lat": 26.8994,
-			"lon": 90.7581
-		},
-		"Phrumsengla National Park": {
-			"lat": 27.2831,
-			"lon": 90.9778
-		},
-		"Wangchuck Centennial National Park": {
-			"lat": 27.81194444,
-			"lon": 90.65777778
-		},
-		"Bumdeling Wildlife Sanctuary": {
-			"lat": 27.7972,
-			"lon": 91.4378
-		},
-		"Jomotsangkha Wildlife Sanctuary": {
-			"lat": 27.7972,
-			"lon": 91.4378
-		},
-		"Phibsoo Wildlife Sanctuary": {
-			"lat": 26.79805556,
-			"lon": 90.04472222
-		},
-		"Sakteng Wildlife Sanctuary": {
-			"lat": 27.28,
-			"lon": 91.95
-		},
-		"Jigme Khesar Strict Nature Reserve": {
-			"lat": 27.3294,
-			"lon": 89.0633
-		},
-		"Nepal": {
-			"lat": 28,
-			"lon": 84
-		},
-		"Thailand": {
-			"lat": 14,
-			"lon": 101
 		}
 	}
 }

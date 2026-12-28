@@ -617,84 +617,6 @@
 			"lat": 43.07777778,
 			"lon": 25.61666667
 		},
-		"Rhodope Mountains": {
-			"climate": [
-				{
-					"heading": "Jan",
-					"precipitation": 145,
-					"high": 1,
-					"low": -4
-				},
-				{
-					"heading": "Feb",
-					"precipitation": 117,
-					"high": 5,
-					"low": -2
-				},
-				{
-					"heading": "Mar",
-					"precipitation": 83,
-					"high": 9,
-					"low": 0
-				},
-				{
-					"heading": "Apr",
-					"precipitation": 90,
-					"high": 13,
-					"low": 4
-				},
-				{
-					"heading": "May",
-					"precipitation": 94,
-					"high": 17,
-					"low": 9
-				},
-				{
-					"heading": "Jun",
-					"precipitation": 84,
-					"high": 21,
-					"low": 13
-				},
-				{
-					"heading": "Jul",
-					"precipitation": 29,
-					"high": 22,
-					"low": 15
-				},
-				{
-					"heading": "Aug",
-					"precipitation": 31,
-					"high": 22,
-					"low": 17
-				},
-				{
-					"heading": "Sep",
-					"precipitation": 70,
-					"high": 19,
-					"low": 11
-				},
-				{
-					"heading": "Oct",
-					"precipitation": 78,
-					"high": 15,
-					"low": 7
-				},
-				{
-					"heading": "Nov",
-					"precipitation": 66,
-					"high": 9,
-					"low": 3
-				},
-				{
-					"heading": "Dec",
-					"precipitation": 124,
-					"high": 2,
-					"low": -3
-				}
-			],
-			"lat": 41.60111111,
-			"lon": 24.57416667
-		},
 		"Pleven": {
 			"lat": 43.4167,
 			"lon": 24.6167
@@ -706,14 +628,6 @@
 		"Dragoman Marsh": {
 			"lat": 42.93,
 			"lon": 22.96
-		},
-		"Nature Park Bulgarka": {
-			"lat": 42.82,
-			"lon": 25.34
-		},
-		"Pirin National Park": {
-			"lat": 41.55,
-			"lon": 23.5667
 		}
 	}
 }

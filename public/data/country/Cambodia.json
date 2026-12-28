@@ -505,14 +505,6 @@
 			"lat": 12.48,
 			"lon": 106.03
 		},
-		"Angkor Archaeological Park": {
-			"lat": 13.4333,
-			"lon": 103.8333
-		},
-		"Bokor National Park": {
-			"lat": 10.862,
-			"lon": 104.0322
-		},
 		"Kep": {
 			"lat": 10.4833,
 			"lon": 104.3167
@@ -520,22 +512,6 @@
 		"Poipet": {
 			"lat": 13.65,
 			"lon": 102.5667
-		},
-		"Tonle Sap Lake": {
-			"lat": 12.88333333,
-			"lon": 104.06666667
-		},
-		"Laos": {
-			"lat": 18.2,
-			"lon": 104
-		},
-		"Eastern Thailand": {
-			"lat": 13.18647,
-			"lon": 101.70044
-		},
-		"Vietnam": {
-			"lat": 16,
-			"lon": 108
 		},
 		"Kampong Thom": {
 			"lat": 12.7,

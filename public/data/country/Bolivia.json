@@ -585,84 +585,6 @@
 			"lat": -16.02055556,
 			"lon": -69.17638889
 		},
-		"Noel Kempff Mercado National Park": {
-			"climate": [
-				{
-					"heading": "Jan",
-					"precipitation": 250,
-					"high": 26,
-					"low": 19
-				},
-				{
-					"heading": "Feb",
-					"precipitation": 353,
-					"high": 25,
-					"low": 20
-				},
-				{
-					"heading": "Mar",
-					"precipitation": 262,
-					"high": 24,
-					"low": 19
-				},
-				{
-					"heading": "Apr",
-					"precipitation": 154,
-					"high": 24,
-					"low": 20
-				},
-				{
-					"heading": "May",
-					"precipitation": 115,
-					"high": 23,
-					"low": 19
-				},
-				{
-					"heading": "Jun",
-					"precipitation": 57,
-					"high": 25,
-					"low": 18
-				},
-				{
-					"heading": "Jul",
-					"precipitation": 21,
-					"high": 24,
-					"low": 18
-				},
-				{
-					"heading": "Aug",
-					"precipitation": 17,
-					"high": 28,
-					"low": 19
-				},
-				{
-					"heading": "Sep",
-					"precipitation": 73,
-					"high": 28,
-					"low": 20
-				},
-				{
-					"heading": "Oct",
-					"precipitation": 114,
-					"high": 27,
-					"low": 21
-				},
-				{
-					"heading": "Nov",
-					"precipitation": 164,
-					"high": 27,
-					"low": 20
-				},
-				{
-					"heading": "Dec",
-					"precipitation": 204,
-					"high": 25,
-					"low": 20
-				}
-			],
-			"lat": -14.26666667,
-			"lon": -60.86666667
-		},
 		"Salar de Uyuni": {
 			"climate": [
 				{
@@ -834,14 +756,6 @@
 		"Tarija": {
 			"lat": -21.533333,
 			"lon": -64.733333
-		},
-		"Madidi National Park": {
-			"lat": -12.5,
-			"lon": -67.5
-		},
-		"Sajama National Park": {
-			"lat": -18.0833,
-			"lon": -68.9167
 		},
 		"Tiwanaku": {
 			"lat": -16.55472,

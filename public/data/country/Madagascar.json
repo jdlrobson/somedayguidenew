@@ -318,26 +318,6 @@
 		"Anakao": {
 			"lat": -23.6667,
 			"lon": 43.65
-		},
-		"Andasibe-Mantadia National Park": {
-			"lat": -18.83,
-			"lon": 48.45
-		},
-		"Andringitra National Park": {
-			"lat": -22.112778,
-			"lon": 46.923056
-		},
-		"Isalo National Park": {
-			"lat": -22.558333,
-			"lon": 45.4
-		},
-		"Masoala National Park": {
-			"lat": -15.515,
-			"lon": 50.162
-		},
-		"Ranomafana National Park": {
-			"lat": -21.216667,
-			"lon": 47.416667
 		}
 	}
 }
