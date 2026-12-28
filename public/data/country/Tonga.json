@@ -2,47 +2,81 @@
 	"note": "<p>n/a</p>\n",
 	"snippets": [],
 	"places": {
-		"Vava'u": {
+		"Nukuʻalofa": {
 			"climate": [
 				{
-					"heading": "Січ"
+					"heading": "Jan",
+					"high": 29.4,
+					"low": 23.4,
+					"precipitation": 174
 				},
 				{
-					"heading": "Лют"
+					"heading": "Feb",
+					"high": 29.9,
+					"low": 23.7,
+					"precipitation": 210
 				},
 				{
-					"heading": "Бер"
+					"heading": "Mar",
+					"high": 29.6,
+					"low": 23.6,
+					"precipitation": 206
 				},
 				{
-					"heading": "Кві"
+					"heading": "Apr",
+					"high": 28.5,
+					"low": 22.1,
+					"precipitation": 165
 				},
 				{
-					"heading": "Тра"
+					"heading": "May",
+					"high": 26.8,
+					"low": 20.3,
+					"precipitation": 111
 				},
 				{
-					"heading": "Чер"
+					"heading": "Jun",
+					"high": 25.8,
+					"low": 19.5,
+					"precipitation": 95
 				},
 				{
-					"heading": "Лип"
+					"heading": "Jul",
+					"high": 24.9,
+					"low": 18.1,
+					"precipitation": 95
 				},
 				{
-					"heading": "Сер"
+					"heading": "Aug",
+					"high": 24.8,
+					"low": 18.2,
+					"precipitation": 117
 				},
 				{
-					"heading": "Вер"
+					"heading": "Sep",
+					"high": 25.3,
+					"low": 18.6,
+					"precipitation": 122
 				},
 				{
-					"heading": "Жов"
+					"heading": "Oct",
+					"high": 26.4,
+					"low": 19.7,
+					"precipitation": 128
 				},
 				{
-					"heading": "Лис"
+					"heading": "Nov",
+					"high": 27.6,
+					"low": 21.1,
+					"precipitation": 123
 				},
 				{
-					"heading": "Гру"
+					"heading": "Dec",
+					"high": 28.7,
+					"low": 22.5,
+					"precipitation": 175
 				}
-			],
-			"lat": -18.63,
-			"lon": -173.97
+			]
 		}
 	}
 }

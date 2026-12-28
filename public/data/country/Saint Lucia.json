@@ -26,48 +26,80 @@
 		"Castries": {
 			"climate": [
 				{
-					"heading": "Січ"
+					"heading": "Jan",
+					"high": 29,
+					"low": 23,
+					"precipitation": 125
 				},
 				{
-					"heading": "Лют"
+					"heading": "Feb",
+					"high": 29,
+					"low": 23,
+					"precipitation": 95
 				},
 				{
-					"heading": "Бер"
+					"heading": "Mar",
+					"high": 29,
+					"low": 24,
+					"precipitation": 75
 				},
 				{
-					"heading": "Кві"
+					"heading": "Apr",
+					"high": 30,
+					"low": 24,
+					"precipitation": 90
 				},
 				{
-					"heading": "Тра"
+					"heading": "May",
+					"high": 31,
+					"low": 25,
+					"precipitation": 125
 				},
 				{
-					"heading": "Чер"
+					"heading": "Jun",
+					"high": 31,
+					"low": 25,
+					"precipitation": 200
 				},
 				{
-					"heading": "Лип"
+					"heading": "Jul",
+					"high": 31,
+					"low": 25,
+					"precipitation": 245
 				},
 				{
-					"heading": "Сер"
+					"heading": "Aug",
+					"high": 31,
+					"low": 25,
+					"precipitation": 205
 				},
 				{
-					"heading": "Вер"
+					"heading": "Sep",
+					"high": 31,
+					"low": 25,
+					"precipitation": 225
 				},
 				{
-					"heading": "Жов"
+					"heading": "Oct",
+					"high": 31,
+					"low": 25,
+					"precipitation": 260
 				},
 				{
-					"heading": "Лис"
+					"heading": "Nov",
+					"high": 30,
+					"low": 24,
+					"precipitation": 215
 				},
 				{
-					"heading": "Гру"
+					"heading": "Dec",
+					"high": 29,
+					"low": 24,
+					"precipitation": 160
 				}
 			],
 			"lat": 14.01083333,
 			"lon": -60.98944444
-		},
-		"Vieux Fort": {
-			"lat": 13.768,
-			"lon": -60.956
 		}
 	}
 }

@@ -2,6 +2,69 @@
 	"note": "<p>Only 150 people visit his tiny island in a year. It&#39;s only 8 square miles. Naura has a curious history making lots of money from bird poop.</p>\n",
 	"snippets": [],
 	"places": {
-		"": {}
+		"Nauru": {
+			"climate": [
+				{
+					"precipitation": 280,
+					"low": 25,
+					"high": 30
+				},
+				{
+					"precipitation": 250,
+					"low": 25,
+					"high": 30
+				},
+				{
+					"precipitation": 190,
+					"low": 25,
+					"high": 30
+				},
+				{
+					"precipitation": 190,
+					"low": 25,
+					"high": 30
+				},
+				{
+					"precipitation": 120,
+					"low": 25,
+					"high": 30
+				},
+				{
+					"precipitation": 110,
+					"low": 25,
+					"high": 30
+				},
+				{
+					"precipitation": 150,
+					"low": 25,
+					"high": 30
+				},
+				{
+					"precipitation": 130,
+					"low": 25,
+					"high": 30
+				},
+				{
+					"precipitation": 120,
+					"low": 25,
+					"high": 30
+				},
+				{
+					"precipitation": 100,
+					"low": 25,
+					"high": 31
+				},
+				{
+					"precipitation": 120,
+					"low": 25,
+					"high": 31
+				},
+				{
+					"precipitation": 280,
+					"low": 25,
+					"high": 31
+				}
+			]
+		}
 	}
 }

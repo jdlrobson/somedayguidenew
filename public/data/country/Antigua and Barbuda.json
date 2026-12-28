@@ -2,25 +2,157 @@
 	"note": "<p>n/a</p>\n",
 	"snippets": [],
 	"places": {
-		"Codrington, Barbuda": {
-			"lat": 17.63333333,
-			"lon": -61.83333333
+		"Barbuda": {
+			"climate": [
+				{
+					"heading": "Jan",
+					"high": 28,
+					"low": 23,
+					"precipitation": 53
+				},
+				{
+					"heading": "Feb",
+					"high": 28,
+					"low": 23,
+					"precipitation": 36
+				},
+				{
+					"heading": "Mar",
+					"high": 29,
+					"low": 23,
+					"precipitation": 34
+				},
+				{
+					"heading": "Apr",
+					"high": 29,
+					"low": 23,
+					"precipitation": 52
+				},
+				{
+					"heading": "May",
+					"high": 30,
+					"low": 24,
+					"precipitation": 76
+				},
+				{
+					"heading": "Jun",
+					"high": 31,
+					"low": 26,
+					"precipitation": 67
+				},
+				{
+					"heading": "Jul",
+					"high": 31,
+					"low": 26,
+					"precipitation": 80
+				},
+				{
+					"heading": "Aug",
+					"high": 31,
+					"low": 26,
+					"precipitation": 89
+				},
+				{
+					"heading": "Sep",
+					"high": 31,
+					"low": 25,
+					"precipitation": 100
+				},
+				{
+					"heading": "Oct",
+					"high": 31,
+					"low": 25,
+					"precipitation": 111
+				},
+				{
+					"heading": "Nov",
+					"high": 30,
+					"low": 24,
+					"precipitation": 109
+				},
+				{
+					"heading": "Dec",
+					"high": 29,
+					"low": 23,
+					"precipitation": 74
+				}
+			]
 		},
-		"Dickenson Bay": {
-			"lat": 17.159,
-			"lon": -61.85
-		},
-		"English Harbour": {
-			"lat": 17,
-			"lon": -61.76666667
-		},
-		"Falmouth (Antigua)": {
-			"lat": 17.021,
-			"lon": -61.7777
-		},
-		"Freetown, Antigua and Barbuda": {
-			"lat": 17.05,
-			"lon": -61.7
+		"Saint John's": {
+			"climate": [
+				{
+					"heading": "Jan",
+					"high": 28,
+					"low": 22,
+					"precipitation": 55.9
+				},
+				{
+					"heading": "Feb",
+					"high": 28,
+					"low": 22,
+					"precipitation": 38.1
+				},
+				{
+					"heading": "Mar",
+					"high": 29,
+					"low": 22,
+					"precipitation": 38.1
+				},
+				{
+					"heading": "Apr",
+					"high": 29,
+					"low": 23,
+					"precipitation": 66
+				},
+				{
+					"heading": "May",
+					"high": 30,
+					"low": 24,
+					"precipitation": 88.9
+				},
+				{
+					"heading": "Jun",
+					"high": 31,
+					"low": 25,
+					"precipitation": 63.5
+				},
+				{
+					"heading": "Jul",
+					"high": 31,
+					"low": 25,
+					"precipitation": 81.3
+				},
+				{
+					"heading": "Aug",
+					"high": 31,
+					"low": 25,
+					"precipitation": 99.1
+				},
+				{
+					"heading": "Sep",
+					"high": 31,
+					"low": 25,
+					"precipitation": 127
+				},
+				{
+					"heading": "Oct",
+					"high": 31,
+					"low": 24,
+					"precipitation": 127
+				},
+				{
+					"heading": "Nov",
+					"high": 30,
+					"low": 24,
+					"precipitation": 134.6
+				},
+				{
+					"heading": "Dec",
+					"high": 29,
+					"low": 23,
+					"precipitation": 81.3
+				}
+			]
 		}
 	}
 }

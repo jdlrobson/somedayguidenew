@@ -120,82 +120,70 @@
 	],
 	"places": {
 		"Ulaanbaatar": {
+			"lat": 47.92194444,
+			"lon": 106.91527778,
 			"climate": [
 				{
-					"heading": "Jan",
-					"precipitation": 1.1,
-					"high": null,
-					"low": null
+					"precipitation": 2.1,
+					"low": -26,
+					"high": -16
 				},
 				{
-					"heading": "Feb",
-					"precipitation": 1.7,
-					"high": null,
-					"low": null
+					"precipitation": 2.8,
+					"low": -22,
+					"high": -9
 				},
 				{
-					"heading": "Mar",
-					"precipitation": 2.7,
-					"high": null,
-					"low": null
+					"precipitation": 4.6,
+					"low": -13,
+					"high": 0
 				},
 				{
-					"heading": "Apr",
-					"precipitation": 8.3,
-					"high": 8,
-					"low": null
+					"precipitation": 8.4,
+					"low": -3,
+					"high": 10
 				},
 				{
-					"heading": "May",
-					"precipitation": 13,
-					"high": 17,
-					"low": 3
+					"precipitation": 22,
+					"low": 4,
+					"high": 18
 				},
 				{
-					"heading": "Jun",
-					"precipitation": 42,
-					"high": 22,
-					"low": 8
+					"precipitation": 47,
+					"low": 10,
+					"high": 23
 				},
 				{
-					"heading": "Jul",
-					"precipitation": 58,
-					"high": 23,
-					"low": 11
+					"precipitation": 75,
+					"low": 14,
+					"high": 25
 				},
 				{
-					"heading": "Aug",
-					"precipitation": 52,
-					"high": 22,
-					"low": 9
+					"precipitation": 65,
+					"low": 11,
+					"high": 23
 				},
 				{
-					"heading": "Sep",
-					"precipitation": 26,
-					"high": 16,
-					"low": 2
+					"precipitation": 28,
+					"low": 4,
+					"high": 17
 				},
 				{
-					"heading": "Oct",
-					"precipitation": 6.4,
-					"high": 7,
-					"low": null
+					"precipitation": 8.6,
+					"low": -5,
+					"high": 8
 				},
 				{
-					"heading": "Nov",
-					"precipitation": 3.2,
-					"high": null,
-					"low": null
+					"precipitation": 6.3,
+					"low": -15,
+					"high": -5
 				},
 				{
-					"heading": "Dec",
-					"precipitation": 2.5,
-					"high": null,
-					"low": null
+					"precipitation": 3.5,
+					"low": -23,
+					"high": -14
 				}
-			],
-			"lat": 47.92194444,
-			"lon": 106.91527778
+			]
 		},
 		"Erdenet": {
 			"climate": [
@@ -276,566 +264,456 @@
 			"lon": 104.04444444
 		},
 		"Hovd": {
+			"lat": 48.004167,
+			"lon": 91.640556,
 			"climate": [
 				{
-					"heading": "Jan",
-					"precipitation": 1.4,
-					"high": null,
-					"low": null
+					"precipitation": 1,
+					"low": -28,
+					"high": -16
 				},
 				{
-					"heading": "Feb",
-					"precipitation": 0.9,
-					"high": null,
-					"low": null
+					"precipitation": 2,
+					"low": -23,
+					"high": -10
 				},
 				{
-					"heading": "Mar",
-					"precipitation": 2.3,
-					"high": 0,
-					"low": null
+					"precipitation": 3,
+					"low": -12,
+					"high": 3
 				},
 				{
-					"heading": "Apr",
-					"precipitation": 5.9,
-					"high": 11,
-					"low": null
+					"precipitation": 7,
+					"low": -1,
+					"high": 13
 				},
 				{
-					"heading": "May",
-					"precipitation": 9.5,
-					"high": 19,
-					"low": 5
+					"precipitation": 14,
+					"low": 6,
+					"high": 20
 				},
 				{
-					"heading": "Jun",
-					"precipitation": 27,
-					"high": 24,
-					"low": 10
+					"precipitation": 26,
+					"low": 12,
+					"high": 25
 				},
 				{
-					"heading": "Jul",
 					"precipitation": 35,
-					"high": 25,
-					"low": 12
+					"low": 14,
+					"high": 26
 				},
 				{
-					"heading": "Aug",
-					"precipitation": 23,
-					"high": 23,
-					"low": 10
+					"precipitation": 26,
+					"low": 12,
+					"high": 25
 				},
 				{
-					"heading": "Sep",
-					"precipitation": 11,
-					"high": 18,
-					"low": 4
+					"precipitation": 10,
+					"low": 5,
+					"high": 19
 				},
 				{
-					"heading": "Oct",
-					"precipitation": 4.6,
-					"high": 9,
-					"low": null
+					"precipitation": 4,
+					"low": -3,
+					"high": 10
 				},
 				{
-					"heading": "Nov",
-					"precipitation": 1.8,
-					"high": null,
-					"low": null
+					"precipitation": 2,
+					"low": -14,
+					"high": -1
 				},
 				{
-					"heading": "Dec",
-					"precipitation": 1.6,
-					"high": null,
-					"low": null
+					"precipitation": 2,
+					"low": -23,
+					"high": -12
 				}
-			],
-			"lat": 48.004167,
-			"lon": 91.640556
+			]
 		},
 		"Mörön": {
+			"lat": 49.63555556,
+			"lon": 100.15555556,
 			"climate": [
 				{
-					"heading": "Jan",
+					"precipitation": 1.5,
+					"low": -27,
+					"high": -15
+				},
+				{
 					"precipitation": 1.3,
-					"high": null,
-					"low": null
+					"low": -22,
+					"high": -8
 				},
 				{
-					"heading": "Feb",
-					"precipitation": 1,
-					"high": null,
-					"low": null
+					"precipitation": 1.7,
+					"low": -12,
+					"high": 3
 				},
 				{
-					"heading": "Mar",
-					"precipitation": 0.8,
-					"high": 1,
-					"low": null
+					"precipitation": 8,
+					"low": -3,
+					"high": 12
 				},
 				{
-					"heading": "Apr",
-					"precipitation": 7,
-					"high": 10,
-					"low": null
+					"precipitation": 17,
+					"low": 3,
+					"high": 18
 				},
 				{
-					"heading": "May",
-					"precipitation": 15,
-					"high": 18,
-					"low": 1
+					"precipitation": 44,
+					"low": 10,
+					"high": 24
 				},
 				{
-					"heading": "Jun",
-					"precipitation": 43,
-					"high": 23,
-					"low": 8
+					"precipitation": 75,
+					"low": 13,
+					"high": 26
 				},
 				{
-					"heading": "Jul",
-					"precipitation": 60,
-					"high": 23,
-					"low": 10
+					"precipitation": 58,
+					"low": 10,
+					"high": 24
 				},
 				{
-					"heading": "Aug",
-					"precipitation": 54,
-					"high": 22,
-					"low": 8
+					"precipitation": 21,
+					"low": 3,
+					"high": 18
 				},
 				{
-					"heading": "Sep",
-					"precipitation": 18,
-					"high": 17,
-					"low": 0
+					"precipitation": 7.2,
+					"low": -6,
+					"high": 9
 				},
 				{
-					"heading": "Oct",
-					"precipitation": 5.3,
-					"high": 8,
-					"low": null
+					"precipitation": 2.9,
+					"low": -15,
+					"high": -3
 				},
 				{
-					"heading": "Nov",
-					"precipitation": 1.9,
-					"high": null,
-					"low": null
-				},
-				{
-					"heading": "Dec",
-					"precipitation": 1.4,
-					"high": null,
-					"low": null
+					"precipitation": 3.3,
+					"low": -23,
+					"high": -12
 				}
-			],
-			"lat": 49.63555556,
-			"lon": 100.15555556
+			]
 		},
 		"Ölgii": {
 			"climate": [
 				{
-					"heading": "Jan",
-					"precipitation": 0.6,
-					"high": null,
-					"low": null
+					"precipitation": 0.9,
+					"low": -22,
+					"high": -11
 				},
 				{
-					"heading": "Feb",
-					"precipitation": 0.5,
-					"high": null,
-					"low": null
-				},
-				{
-					"heading": "Mar",
-					"precipitation": 1.3,
-					"high": 1,
-					"low": null
-				},
-				{
-					"heading": "Apr",
-					"precipitation": 4.5,
-					"high": 9,
-					"low": null
-				},
-				{
-					"heading": "May",
-					"precipitation": 11,
-					"high": 16,
-					"low": 3
-				},
-				{
-					"heading": "Jun",
-					"precipitation": 25,
-					"high": 21,
-					"low": 8
-				},
-				{
-					"heading": "Jul",
-					"precipitation": 34,
-					"high": 23,
-					"low": 10
-				},
-				{
-					"heading": "Aug",
-					"precipitation": 20,
-					"high": 21,
-					"low": 9
-				},
-				{
-					"heading": "Sep",
-					"precipitation": 13,
-					"high": 16,
-					"low": 3
-				},
-				{
-					"heading": "Oct",
-					"precipitation": 3,
-					"high": 7,
-					"low": null
-				},
-				{
-					"heading": "Nov",
 					"precipitation": 0.7,
-					"high": null,
-					"low": null
+					"low": -19,
+					"high": -5
 				},
 				{
-					"heading": "Dec",
+					"precipitation": 2,
+					"low": -12,
+					"high": 2
+				},
+				{
+					"precipitation": 5,
+					"low": -3,
+					"high": 11
+				},
+				{
+					"precipitation": 15,
+					"low": 4,
+					"high": 17
+				},
+				{
+					"precipitation": 25,
+					"low": 10,
+					"high": 22
+				},
+				{
+					"precipitation": 35,
+					"low": 12,
+					"high": 24
+				},
+				{
+					"precipitation": 26,
+					"low": 10,
+					"high": 22
+				},
+				{
+					"precipitation": 7,
+					"low": 3,
+					"high": 16
+				},
+				{
+					"precipitation": 2,
+					"low": -4,
+					"high": 8
+				},
+				{
+					"precipitation": 2,
+					"low": -12,
+					"high": -2
+				},
+				{
 					"precipitation": 1,
-					"high": null,
-					"low": null
+					"low": -19,
+					"high": -9
 				}
-			],
-			"lat": 48.968333,
-			"lon": 89.968611
+			]
 		},
 		"Tsetserleg": {
 			"climate": [
 				{
-					"heading": "Jan",
-					"precipitation": 1.9,
-					"high": null,
-					"low": null
+					"precipitation": 2.9,
+					"low": -21,
+					"high": -8
 				},
 				{
-					"heading": "Feb",
-					"precipitation": 2.7,
-					"high": null,
-					"low": null
+					"precipitation": 3.4,
+					"low": -18,
+					"high": -5
 				},
 				{
-					"heading": "Mar",
-					"precipitation": 5.8,
-					"high": 0,
-					"low": null
+					"precipitation": 8.2,
+					"low": -11,
+					"high": 2
 				},
 				{
-					"heading": "Apr",
-					"precipitation": 16,
-					"high": 8,
-					"low": null
+					"precipitation": 15,
+					"low": -3,
+					"high": 11
 				},
 				{
-					"heading": "May",
-					"precipitation": 33,
-					"high": 16,
-					"low": 2
+					"precipitation": 35,
+					"low": 3,
+					"high": 17
 				},
 				{
-					"heading": "Jun",
-					"precipitation": 64,
-					"high": 20,
-					"low": 7
+					"precipitation": 55,
+					"low": 8,
+					"high": 21
 				},
 				{
-					"heading": "Jul",
-					"precipitation": 75,
-					"high": 21,
-					"low": 9
+					"precipitation": 88,
+					"low": 11,
+					"high": 23
 				},
 				{
-					"heading": "Aug",
-					"precipitation": 67,
-					"high": 19,
-					"low": 7
+					"precipitation": 73,
+					"low": 9,
+					"high": 21
 				},
 				{
-					"heading": "Sep",
 					"precipitation": 27,
-					"high": 15,
-					"low": 2
+					"low": 3,
+					"high": 17
 				},
 				{
-					"heading": "Oct",
 					"precipitation": 13,
-					"high": 8,
-					"low": null
+					"low": -5,
+					"high": 9
 				},
 				{
-					"heading": "Nov",
-					"precipitation": 5.8,
-					"high": null,
-					"low": null
+					"precipitation": 6.4,
+					"low": -13,
+					"high": -1
 				},
 				{
-					"heading": "Dec",
-					"precipitation": 2.6,
-					"high": null,
-					"low": null
+					"precipitation": 3.2,
+					"low": -18,
+					"high": -6
 				}
-			],
-			"lat": 47.47694444,
-			"lon": 101.45027778
+			]
 		},
 		"Ulan Ude": {
 			"climate": [
 				{
-					"heading": "Jan",
 					"precipitation": 5,
-					"high": null,
-					"low": null
+					"low": -27,
+					"high": -18
 				},
 				{
-					"heading": "Feb",
 					"precipitation": 3,
-					"high": null,
-					"low": null
+					"low": -24,
+					"high": -11
 				},
 				{
-					"heading": "Mar",
 					"precipitation": 3,
-					"high": 0,
-					"low": null
+					"low": -13,
+					"high": 0
 				},
 				{
-					"heading": "Apr",
 					"precipitation": 6,
-					"high": 10,
-					"low": null
+					"low": -3,
+					"high": 11
 				},
 				{
-					"heading": "May",
 					"precipitation": 18,
-					"high": 19,
-					"low": 4
+					"low": 4,
+					"high": 19
 				},
 				{
-					"heading": "Jun",
-					"precipitation": 43,
-					"high": 25,
-					"low": 11
+					"precipitation": 34,
+					"low": 11,
+					"high": 26
 				},
 				{
-					"heading": "Jul",
-					"precipitation": 65,
-					"high": 27,
-					"low": 14
+					"precipitation": 64,
+					"low": 15,
+					"high": 28
 				},
 				{
-					"heading": "Aug",
-					"precipitation": 68,
-					"high": 24,
-					"low": 12
+					"precipitation": 63,
+					"low": 12,
+					"high": 24
 				},
 				{
-					"heading": "Sep",
-					"precipitation": 28,
-					"high": 17,
-					"low": 4
+					"precipitation": 27,
+					"low": 5,
+					"high": 17
 				},
 				{
-					"heading": "Oct",
 					"precipitation": 7,
-					"high": 7,
-					"low": null
+					"low": -4,
+					"high": 7
 				},
 				{
-					"heading": "Nov",
-					"precipitation": 10,
-					"high": null,
-					"low": null
-				},
-				{
-					"heading": "Dec",
 					"precipitation": 9,
-					"high": null,
-					"low": null
+					"low": -14,
+					"high": -5
+				},
+				{
+					"precipitation": 11,
+					"low": -23,
+					"high": -15
 				}
-			],
-			"lat": 51.8333,
-			"lon": 107.6
-		},
-		"Zamyn-Üüd": {
-			"climate": [
-				{
-					"heading": "Jan",
-					"high": -11,
-					"low": -24.7,
-					"precipitation": 1.9
-				},
-				{
-					"heading": "Feb",
-					"high": -6,
-					"low": -21.8,
-					"precipitation": 1.3
-				},
-				{
-					"heading": "Mar",
-					"high": 4.8,
-					"low": -11.9,
-					"precipitation": 1.6
-				},
-				{
-					"heading": "Apr",
-					"high": 14.4,
-					"low": -2,
-					"precipitation": 3.8
-				},
-				{
-					"heading": "May",
-					"high": 23,
-					"low": 6.8,
-					"precipitation": 7.1
-				},
-				{
-					"heading": "Jun",
-					"high": 27.8,
-					"low": 12.4,
-					"precipitation": 14.9
-				},
-				{
-					"heading": "Jul",
-					"high": 29.8,
-					"low": 16.2,
-					"precipitation": 28.5
-				},
-				{
-					"heading": "Aug",
-					"high": 27.7,
-					"low": 14.3,
-					"precipitation": 29.1
-				},
-				{
-					"heading": "Sep",
-					"high": 21.4,
-					"low": 6.7,
-					"precipitation": 14
-				},
-				{
-					"heading": "Oct",
-					"high": 13,
-					"low": -2.3,
-					"precipitation": 5.8
-				},
-				{
-					"heading": "Nov",
-					"high": 1.4,
-					"low": -12.7,
-					"precipitation": 1.9
-				},
-				{
-					"heading": "Dec",
-					"high": -8.6,
-					"low": -21.8,
-					"precipitation": 1.1
-				}
-			],
-			"lat": 43.71694444,
-			"lon": 111.90555556
+			]
 		},
 		"Dalanzadgad": {
 			"climate": [
 				{
-					"heading": "Jan",
-					"precipitation": 1.4,
-					"high": null,
-					"low": null
-				},
-				{
-					"heading": "Feb",
-					"precipitation": 1.1,
-					"high": null,
-					"low": null
-				},
-				{
-					"heading": "Mar",
-					"precipitation": 3.3,
-					"high": 4,
-					"low": null
-				},
-				{
-					"heading": "Apr",
-					"precipitation": 5.3,
-					"high": 14,
-					"low": null
-				},
-				{
-					"heading": "May",
-					"precipitation": 12,
-					"high": 21,
-					"low": 7
-				},
-				{
-					"heading": "Jun",
-					"precipitation": 18,
-					"high": 26,
-					"low": 12
-				},
-				{
-					"heading": "Jul",
-					"precipitation": 33,
-					"high": 28,
-					"low": 15
-				},
-				{
-					"heading": "Aug",
-					"precipitation": 32,
-					"high": 26,
-					"low": 13
-				},
-				{
-					"heading": "Sep",
-					"precipitation": 13,
-					"high": 20,
-					"low": 7
-				},
-				{
-					"heading": "Oct",
-					"precipitation": 4.4,
-					"high": 12,
-					"low": null
-				},
-				{
-					"heading": "Nov",
 					"precipitation": 2,
-					"high": 2,
-					"low": null
+					"low": -19,
+					"high": -7
 				},
 				{
-					"heading": "Dec",
-					"precipitation": 1,
-					"high": null,
-					"low": null
+					"precipitation": 3,
+					"low": -15,
+					"high": -2
+				},
+				{
+					"precipitation": 4,
+					"low": -8,
+					"high": 6
+				},
+				{
+					"precipitation": 4,
+					"low": -1,
+					"high": 15
+				},
+				{
+					"precipitation": 11,
+					"low": 8,
+					"high": 21
+				},
+				{
+					"precipitation": 22,
+					"low": 14,
+					"high": 27
+				},
+				{
+					"precipitation": 33,
+					"low": 17,
+					"high": 29
+				},
+				{
+					"precipitation": 29,
+					"low": 15,
+					"high": 27
+				},
+				{
+					"precipitation": 15,
+					"low": 9,
+					"high": 21
+				},
+				{
+					"precipitation": 5,
+					"low": 0,
+					"high": 13
+				},
+				{
+					"precipitation": 3,
+					"low": -10,
+					"high": 3
+				},
+				{
+					"precipitation": 3,
+					"low": -17,
+					"high": -5
 				}
-			],
-			"lat": 43.57,
-			"lon": 104.42583333
+			]
 		},
 		"Choibalsan": {
-			"lat": 48.08032,
-			"lon": 114.52754
-		},
-		"Öndörkhaan": {
-			"lat": 47.32333333,
-			"lon": 110.66111111
-		},
-		"Erlian": {
-			"lat": 43.648,
-			"lon": 111.973
-		},
-		"Jining (Inner Mongolia)": {
-			"lat": 41.03,
-			"lon": 113.1
+			"climate": [
+				{
+					"precipitation": 2,
+					"low": -25,
+					"high": -15
+				},
+				{
+					"precipitation": 2,
+					"low": -21,
+					"high": -9
+				},
+				{
+					"precipitation": 4,
+					"low": -13,
+					"high": 0
+				},
+				{
+					"precipitation": 6,
+					"low": -2,
+					"high": 12
+				},
+				{
+					"precipitation": 17,
+					"low": 5,
+					"high": 20
+				},
+				{
+					"precipitation": 38,
+					"low": 12,
+					"high": 26
+				},
+				{
+					"precipitation": 68,
+					"low": 16,
+					"high": 28
+				},
+				{
+					"precipitation": 52,
+					"low": 13,
+					"high": 26
+				},
+				{
+					"precipitation": 28,
+					"low": 6,
+					"high": 20
+				},
+				{
+					"precipitation": 10,
+					"low": -3,
+					"high": 9
+				},
+				{
+					"precipitation": 4,
+					"low": -14,
+					"high": -3
+				},
+				{
+					"precipitation": 4,
+					"low": -22,
+					"high": -12
+				}
+			]
 		}
 	}
 }

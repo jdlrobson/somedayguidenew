@@ -84,13 +84,81 @@
 		}
 	],
 	"places": {
-		"Hillsborough, Carriacou": {
-			"lat": 12.48333333,
-			"lon": -61.46666667
-		},
-		"Petite Martinique": {
-			"lat": 12.518,
-			"lon": -61.385
+		"Grenada": {
+			"climate": [
+				{
+					"heading": "Jan",
+					"high": 28.9,
+					"low": 23.9,
+					"precipitation": 22.9
+				},
+				{
+					"heading": "Feb",
+					"high": 28.9,
+					"low": 23.9,
+					"precipitation": 10.2
+				},
+				{
+					"heading": "Mar",
+					"high": 29.4,
+					"low": 24.4,
+					"precipitation": 10.2
+				},
+				{
+					"heading": "Apr",
+					"high": 29.4,
+					"low": 25.6,
+					"precipitation": 22.9
+				},
+				{
+					"heading": "May",
+					"high": 30,
+					"low": 26.1,
+					"precipitation": 58.4
+				},
+				{
+					"heading": "Jun",
+					"high": 30,
+					"low": 26.1,
+					"precipitation": 116.8
+				},
+				{
+					"heading": "Jul",
+					"high": 30,
+					"low": 25.6,
+					"precipitation": 124.5
+				},
+				{
+					"heading": "Aug",
+					"high": 30,
+					"low": 25.6,
+					"precipitation": 121.9
+				},
+				{
+					"heading": "Sep",
+					"high": 30.6,
+					"low": 26.1,
+					"precipitation": 111.8
+				},
+				{
+					"heading": "Oct",
+					"high": 30.6,
+					"low": 25.6,
+					"precipitation": 114.3
+				},
+				{
+					"heading": "Nov",
+					"high": 30,
+					"low": 25,
+					"precipitation": 124.5
+				},
+				{
+					"heading": "Dec",
+					"high": 29.4,
+					"low": 24.4,
+					"precipitation": 68.6
+				}
+			]
 		}
 	}
 }

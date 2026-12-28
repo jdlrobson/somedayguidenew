@@ -3,6 +3,80 @@
 	"snippets": [],
 	"places": {
 		"Basseterre": {
+			"climate": [
+				{
+					"heading": "Jan",
+					"high": 29,
+					"low": 22,
+					"precipitation": 150
+				},
+				{
+					"heading": "Feb",
+					"high": 29,
+					"low": 22,
+					"precipitation": 102
+				},
+				{
+					"heading": "Mar",
+					"high": 29,
+					"low": 22,
+					"precipitation": 99
+				},
+				{
+					"heading": "Apr",
+					"high": 29,
+					"low": 23,
+					"precipitation": 153
+				},
+				{
+					"heading": "May",
+					"high": 30,
+					"low": 24,
+					"precipitation": 219
+				},
+				{
+					"heading": "Jun",
+					"high": 31,
+					"low": 25,
+					"precipitation": 181
+				},
+				{
+					"heading": "Jul",
+					"high": 31,
+					"low": 25,
+					"precipitation": 214
+				},
+				{
+					"heading": "Aug",
+					"high": 31,
+					"low": 25,
+					"precipitation": 232
+				},
+				{
+					"heading": "Sep",
+					"high": 31,
+					"low": 25,
+					"precipitation": 222
+				},
+				{
+					"heading": "Oct",
+					"high": 31,
+					"low": 24,
+					"precipitation": 289
+				},
+				{
+					"heading": "Nov",
+					"high": 30,
+					"low": 24,
+					"precipitation": 286
+				},
+				{
+					"heading": "Dec",
+					"high": 29,
+					"low": 23,
+					"precipitation": 225
+				}
+			],
 			"lat": 17.3,
 			"lon": -62.7333
 		},
@@ -10,17 +84,6 @@
 			"lat": 17.35,
 			"lon": -62.73333333
 		},
-		"Dieppe Bay Town": {
-			"lat": 17.41666667,
-			"lon": -62.81666667
-		},
-		"Old Road Town": {
-			"lat": 17.31666667,
-			"lon": -62.8
-		},
-		"Sandy Point Town": {
-			"lat": 17.35,
-			"lon": -62.83333333
-		}
+		"Gingerland": {}
 	}
 }

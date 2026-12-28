@@ -7,6 +7,80 @@
 			"lon": 158.15888889
 		},
 		"Kolonia": {
+			"climate": [
+				{
+					"heading": "Jan",
+					"high": 31,
+					"low": 24,
+					"precipitation": 333
+				},
+				{
+					"heading": "Feb",
+					"high": 31,
+					"low": 25,
+					"precipitation": 260
+				},
+				{
+					"heading": "Mar",
+					"high": 31,
+					"low": 24,
+					"precipitation": 381
+				},
+				{
+					"heading": "Apr",
+					"high": 31,
+					"low": 24,
+					"precipitation": 444
+				},
+				{
+					"heading": "May",
+					"high": 31,
+					"low": 24,
+					"precipitation": 470
+				},
+				{
+					"heading": "Jun",
+					"high": 31,
+					"low": 24,
+					"precipitation": 409
+				},
+				{
+					"heading": "Jul",
+					"high": 32,
+					"low": 24,
+					"precipitation": 383
+				},
+				{
+					"heading": "Aug",
+					"high": 32,
+					"low": 23,
+					"precipitation": 365
+				},
+				{
+					"heading": "Sep",
+					"high": 32,
+					"low": 23,
+					"precipitation": 355
+				},
+				{
+					"heading": "Oct",
+					"high": 32,
+					"low": 23,
+					"precipitation": 359
+				},
+				{
+					"heading": "Nov",
+					"high": 32,
+					"low": 24,
+					"precipitation": 385
+				},
+				{
+					"heading": "Dec",
+					"high": 31,
+					"low": 24,
+					"precipitation": 377
+				}
+			],
 			"lat": 6.963889,
 			"lon": 158.208056
 		},

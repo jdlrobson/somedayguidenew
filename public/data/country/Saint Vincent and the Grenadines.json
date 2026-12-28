@@ -3,6 +3,80 @@
 	"snippets": [],
 	"places": {
 		"Kingstown": {
+			"climate": [
+				{
+					"heading": "Jan",
+					"high": 29,
+					"low": 24,
+					"precipitation": 110
+				},
+				{
+					"heading": "Feb",
+					"high": 29,
+					"low": 24,
+					"precipitation": 90
+				},
+				{
+					"heading": "Mar",
+					"high": 29,
+					"low": 24,
+					"precipitation": 90
+				},
+				{
+					"heading": "Apr",
+					"high": 30,
+					"low": 25,
+					"precipitation": 70
+				},
+				{
+					"heading": "May",
+					"high": 31,
+					"low": 25,
+					"precipitation": 125
+				},
+				{
+					"heading": "Jun",
+					"high": 31,
+					"low": 26,
+					"precipitation": 205
+				},
+				{
+					"heading": "Jul",
+					"high": 31,
+					"low": 25,
+					"precipitation": 210
+				},
+				{
+					"heading": "Aug",
+					"high": 31,
+					"low": 25,
+					"precipitation": 255
+				},
+				{
+					"heading": "Sep",
+					"high": 31,
+					"low": 25,
+					"precipitation": 225
+				},
+				{
+					"heading": "Oct",
+					"high": 31,
+					"low": 25,
+					"precipitation": 205
+				},
+				{
+					"heading": "Nov",
+					"high": 30,
+					"low": 25,
+					"precipitation": 205
+				},
+				{
+					"heading": "Dec",
+					"high": 30,
+					"low": 25,
+					"precipitation": 175
+				}
+			],
 			"lat": 13.1667,
 			"lon": -61.2333
 		}
