@@ -2,7 +2,73 @@
 	"seenL": 0,
 	"seen": 0,
 	"places": {
-		"Frederick": {},
+		"Frederick": {
+			"wikipedia": "Frederick, Maryland",
+			"climate": [
+				{
+					"high": 6.2,
+					"low": -3.1,
+					"precipitation": 66
+				},
+				{
+					"high": 8.8,
+					"low": -1.9,
+					"precipitation": 75
+				},
+				{
+					"high": 12.9,
+					"low": 2,
+					"precipitation": 94
+				},
+				{
+					"high": 20.3,
+					"low": 7.1,
+					"precipitation": 90
+				},
+				{
+					"high": 25.2,
+					"low": 12.8,
+					"precipitation": 101
+				},
+				{
+					"high": 29.6,
+					"low": 17.4,
+					"precipitation": 108
+				},
+				{
+					"high": 31.4,
+					"low": 20.2,
+					"precipitation": 99
+				},
+				{
+					"high": 30.4,
+					"low": 19.1,
+					"precipitation": 73
+				},
+				{
+					"high": 26.7,
+					"low": 15.2,
+					"precipitation": 147
+				},
+				{
+					"high": 20.4,
+					"low": 8.4,
+					"precipitation": 83
+				},
+				{
+					"high": 13.5,
+					"low": 3.2,
+					"precipitation": 68
+				},
+				{
+					"high": 8.4,
+					"low": -0.7,
+					"precipitation": 101
+				}
+			],
+			"lat": 39.411903,
+			"lon": -77.405553
+		},
 		"Baltimore": {
 			"climate": [
 				{
@@ -65,12 +131,17 @@
 					"low": 1.7,
 					"high": 8.9
 				}
-			]
+			],
+			"lat": 39.2839,
+			"lon": -76.61236
 		}
 	},
 	"snippets": [],
 	"note": "n/a",
 	"airports": [
 		"BWI"
-	]
+	],
+	"zoom": 6,
+	"lat": 39.347901500000006,
+	"lon": -77.0089565
 }

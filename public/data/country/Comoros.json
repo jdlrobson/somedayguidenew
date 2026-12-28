@@ -2,162 +2,6 @@
 	"note": "<p>n/a</p>\n",
 	"snippets": [],
 	"places": {
-		"Grand Comore": {
-			"climate": [
-				{
-					"heading": "Jan",
-					"precipitation": 378,
-					"high": 24,
-					"low": 20
-				},
-				{
-					"heading": "Feb",
-					"precipitation": 256,
-					"high": 23,
-					"low": 18
-				},
-				{
-					"heading": "Mar",
-					"precipitation": 358,
-					"high": 23,
-					"low": 18
-				},
-				{
-					"heading": "Apr",
-					"precipitation": 236,
-					"high": 25,
-					"low": 18
-				},
-				{
-					"heading": "May",
-					"precipitation": 105,
-					"high": 24,
-					"low": 17
-				},
-				{
-					"heading": "Jun",
-					"precipitation": 34,
-					"high": 23,
-					"low": 18
-				},
-				{
-					"heading": "Jul",
-					"precipitation": 26,
-					"high": 25,
-					"low": 16
-				},
-				{
-					"heading": "Aug",
-					"precipitation": 18,
-					"high": 25,
-					"low": 17
-				},
-				{
-					"heading": "Sep",
-					"precipitation": 38,
-					"high": 27,
-					"low": 17
-				},
-				{
-					"heading": "Oct",
-					"precipitation": 88,
-					"high": 26,
-					"low": 16
-				},
-				{
-					"heading": "Nov",
-					"precipitation": 75,
-					"high": 27,
-					"low": 17
-				},
-				{
-					"heading": "Dec",
-					"precipitation": 199,
-					"high": 25,
-					"low": 19
-				}
-			],
-			"lat": -11.5833,
-			"lon": 43.3333
-		},
-		"Anjouan": {
-			"climate": [
-				{
-					"heading": "Jan",
-					"precipitation": 200,
-					"high": 22,
-					"low": 19
-				},
-				{
-					"heading": "Feb",
-					"precipitation": 229,
-					"high": 25,
-					"low": 20
-				},
-				{
-					"heading": "Mar",
-					"precipitation": 205,
-					"high": 22,
-					"low": 19
-				},
-				{
-					"heading": "Apr",
-					"precipitation": 202,
-					"high": 23,
-					"low": 19
-				},
-				{
-					"heading": "May",
-					"precipitation": 50,
-					"high": 22,
-					"low": 18
-				},
-				{
-					"heading": "Jun",
-					"precipitation": 9,
-					"high": 21,
-					"low": 18
-				},
-				{
-					"heading": "Jul",
-					"precipitation": 20,
-					"high": 21,
-					"low": 16
-				},
-				{
-					"heading": "Aug",
-					"precipitation": 1,
-					"high": 23,
-					"low": 18
-				},
-				{
-					"heading": "Sep",
-					"precipitation": 58,
-					"high": 24,
-					"low": 17
-				},
-				{
-					"heading": "Oct",
-					"precipitation": 40,
-					"high": 24,
-					"low": 18
-				},
-				{
-					"heading": "Nov",
-					"precipitation": 53,
-					"high": 24,
-					"low": 19
-				},
-				{
-					"heading": "Dec",
-					"precipitation": 147,
-					"high": 24,
-					"low": 19
-				}
-			],
-			"lat": -12.215,
-			"lon": 44.425
-		},
 		"Moroni (Comoros)": {
 			"climate": [
 				{
@@ -236,31 +80,18 @@
 			"lat": -11.7036111,
 			"lon": 43.2536111
 		},
-		"Moheli": {
-			"lat": -12.33,
-			"lon": 43.75
-		},
 		"Mayotte": {
+			"climate": false,
 			"lat": -12.843056,
 			"lon": 45.138333
 		},
-		"France": {
-			"lat": 47,
-			"lon": 2
-		},
-		"Domoni": {
-			"lat": -12.25861111,
-			"lon": 44.53027778
-		},
 		"Fomboni": {
+			"climate": false,
 			"lat": -12.28,
 			"lon": 43.7425
 		},
-		"Nioumachoua": {
-			"lat": -12.361,
-			"lon": 43.715
-		},
 		"Mutsamudu": {
+			"climate": false,
 			"lat": -12.1675,
 			"lon": 44.39388889
 		}

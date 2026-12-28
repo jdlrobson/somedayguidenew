@@ -2,7 +2,10 @@
 	"seenL": 0,
 	"seen": 0,
 	"places": {
-		"Brattleboro": {},
+		"Brattleboro": {
+			"lat": 42.850885,
+			"lon": -72.556637
+		},
 		"Montpelier": {
 			"climate": [
 				{
@@ -65,9 +68,14 @@
 					"low": -9.4,
 					"high": -0.6
 				}
-			]
+			],
+			"lat": 44.2616,
+			"lon": -72.5829
 		}
 	},
 	"snippets": [],
-	"note": "n/a"
+	"note": "n/a",
+	"zoom": 6,
+	"lat": 43.556242499999996,
+	"lon": -72.5697685
 }

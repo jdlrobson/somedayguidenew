@@ -913,60 +913,6 @@
 			"lat": 43.32,
 			"lon": 6.665
 		},
-		"Loire Valley": {
-			"climate": [
-				{
-					"heading": "Jan",
-					"precipitation": 62.1
-				},
-				{
-					"heading": "Feb",
-					"precipitation": 50.8
-				},
-				{
-					"heading": "March",
-					"precipitation": 51.7
-				},
-				{
-					"heading": "Apr",
-					"precipitation": 44.6
-				},
-				{
-					"heading": "May",
-					"precipitation": 54.4
-				},
-				{
-					"heading": "June",
-					"precipitation": 41.2
-				},
-				{
-					"heading": "July",
-					"precipitation": 43.8
-				},
-				{
-					"heading": "Aug",
-					"precipitation": 44.9
-				},
-				{
-					"heading": "Sept",
-					"precipitation": 52.2
-				},
-				{
-					"heading": "Oct",
-					"precipitation": 59.6
-				},
-				{
-					"heading": "Nov",
-					"precipitation": 64.5
-				},
-				{
-					"heading": "Dec",
-					"precipitation": 63.4
-				}
-			],
-			"lat": 47.21638889,
-			"lon": 0.06222222
-		},
 		"Saint-Tropez": {
 			"climate": [
 				{
@@ -1824,58 +1770,6 @@
 			],
 			"lat": 43.83333333,
 			"lon": 7.16666667
-		},
-		"Camargue": {
-			"lat": 43.53,
-			"lon": 4.5
-		},
-		"Disneyland Paris": {
-			"lat": 48.868719,
-			"lon": 2.7818
-		},
-		"Luberon": {
-			"lat": 43.79611111,
-			"lon": 5.22388889
-		},
-		"Èze": {
-			"lat": 43.7286,
-			"lon": 7.3617
-		},
-		"Bayeux": {
-			"lat": 49.2794,
-			"lon": -0.7028
-		},
-		"Cherbourg": {
-			"lat": 49.63,
-			"lon": -1.62
-		},
-		"Honfleur": {
-			"lat": 49.4194,
-			"lon": 0.2325
-		},
-		"Giverny": {
-			"lat": 49.0833,
-			"lon": 1.5333
-		},
-		"Centre-Val de Loire": {
-			"lat": 47.5,
-			"lon": 1.75
-		},
-		"Hauts-de-France": {
-			"lat": 49.9206,
-			"lon": 2.703
-		},
-		"Pays de la Loire": {
-			"lat": 47.4666667,
-			"lon": -0.8333333
-		},
-		"Normandy": {
-			"lat": 49.2,
-			"lon": 0.0167
-		},
-		"Réunion": {
-			"lat": -21.114444,
-			"lon": 55.5325
 		}
 	}
 }

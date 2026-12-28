@@ -3,58 +3,9 @@
 	"snippets": [],
 	"places": {
 		"Porto-Novo": {
-			"climate": [
-				{
-					"heading": "Jan",
-					"precipitation": 23
-				},
-				{
-					"heading": "Feb",
-					"precipitation": 34
-				},
-				{
-					"heading": "Mar",
-					"precipitation": 86
-				},
-				{
-					"heading": "Apr",
-					"precipitation": 127
-				},
-				{
-					"heading": "May",
-					"precipitation": 215
-				},
-				{
-					"heading": "Jun",
-					"precipitation": 370
-				},
-				{
-					"heading": "Jul",
-					"precipitation": 129
-				},
-				{
-					"heading": "Aug",
-					"precipitation": 44
-				},
-				{
-					"heading": "Sep",
-					"precipitation": 89
-				},
-				{
-					"heading": "Oct",
-					"precipitation": 140
-				},
-				{
-					"heading": "Nov",
-					"precipitation": 52
-				},
-				{
-					"heading": "Dec",
-					"precipitation": 16
-				}
-			],
 			"lat": 6.49722222,
-			"lon": 2.605
+			"lon": 2.605,
+			"climate": false
 		},
 		"Abomey": {
 			"climate": [
@@ -289,26 +240,6 @@
 			],
 			"lat": 9.35,
 			"lon": 2.61666667
-		},
-		"Kétou": {
-			"lat": 7.358056,
-			"lon": 2.6075
-		},
-		"Malanville": {
-			"lat": 11.8667,
-			"lon": 3.3833
-		},
-		"Natitingou": {
-			"lat": 10.3,
-			"lon": 1.3667
-		},
-		"Tanguiéta": {
-			"lat": 10.6167,
-			"lon": 1.2667
-		},
-		"Grand-Popo": {
-			"lat": 6.283333,
-			"lon": 1.833333
 		}
 	}
 }

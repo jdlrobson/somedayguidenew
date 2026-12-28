@@ -772,54 +772,6 @@
 			"lat": 41.65,
 			"lon": -0.88333333
 		},
-		"Galicia": {
-			"climate": [
-				{
-					"heading": "Jan",
-					"precipitation": null,
-					"high": null,
-					"low": null
-				},
-				{
-					"heading": "Feb",
-					"precipitation": 19,
-					"high": null,
-					"low": null
-				},
-				{
-					"heading": "Mar",
-					"precipitation": 10.8,
-					"high": null,
-					"low": null
-				},
-				{
-					"heading": "Apr",
-					"precipitation": 1,
-					"high": null,
-					"low": null
-				},
-				{
-					"heading": "May",
-					"precipitation": null,
-					"high": null,
-					"low": null
-				},
-				{
-					"heading": "Jun",
-					"precipitation": null,
-					"high": null,
-					"low": null
-				},
-				{
-					"heading": "Jul",
-					"precipitation": null,
-					"high": null,
-					"low": null
-				}
-			],
-			"lat": 42.9,
-			"lon": -8.1
-		},
 		"Gran Canaria": {
 			"climate": [
 				{

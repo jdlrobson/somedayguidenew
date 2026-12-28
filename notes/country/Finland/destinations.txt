@@ -8,5 +8,3 @@ Vaasa
 Kilpisjärvi
 Vyborg
 Petrozavodsk
-Rauma
-Savonlinna

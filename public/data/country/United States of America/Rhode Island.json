@@ -2,7 +2,11 @@
 	"seenL": 0,
 	"seen": 0,
 	"places": {
-		"Pawtucket": {},
+		"Pawtucket": {
+			"wikipedia": "Pawtucket, Rhode Island",
+			"lat": 41.871915,
+			"lon": -71.344756
+		},
 		"Providence": {
 			"climate": [
 				{
@@ -65,12 +69,17 @@
 					"low": -2.2,
 					"high": 6.1
 				}
-			]
+			],
+			"lat": 41.82421,
+			"lon": -71.41698
 		}
 	},
 	"snippets": [],
 	"note": "n/a",
 	"airports": [
 		"PVD"
-	]
+	],
+	"zoom": 10,
+	"lat": 41.8480625,
+	"lon": -71.38086799999999
 }

@@ -280,46 +280,70 @@
 			"lon": 16.60833333
 		},
 		"České Budějovice": {
+			"lat": 48.97472222,
+			"lon": 14.47472222,
 			"climate": [
 				{
-					"heading": "Січ"
+					"high": 3.3,
+					"low": -3.5,
+					"precipitation": 29.3
 				},
 				{
-					"heading": "Лют"
+					"high": 5.3,
+					"low": -3.2,
+					"precipitation": 23.2
 				},
 				{
-					"heading": "Бер"
+					"high": 9.9,
+					"low": 0,
+					"precipitation": 38.9
 				},
 				{
-					"heading": "Кві"
+					"high": 15.7,
+					"low": 3.5,
+					"precipitation": 37.9
 				},
 				{
-					"heading": "Тра"
+					"high": 20.3,
+					"low": 7.9,
+					"precipitation": 74.3
 				},
 				{
-					"heading": "Чер"
+					"high": 23.8,
+					"low": 11.5,
+					"precipitation": 102
 				},
 				{
-					"heading": "Лип"
+					"high": 26,
+					"low": 13.2,
+					"precipitation": 95
 				},
 				{
-					"heading": "Сер"
+					"high": 25.8,
+					"low": 12.9,
+					"precipitation": 92.2
 				},
 				{
-					"heading": "Вер"
+					"high": 20.1,
+					"low": 9,
+					"precipitation": 57.9
 				},
 				{
-					"heading": "Жов"
+					"high": 14.2,
+					"low": 5.1,
+					"precipitation": 43
 				},
 				{
-					"heading": "Лис"
+					"high": 7.8,
+					"low": 1.3,
+					"precipitation": 36.9
 				},
 				{
-					"heading": "Гру"
+					"high": 4,
+					"low": -2.3,
+					"precipitation": 28.7
 				}
-			],
-			"lat": 48.97472222,
-			"lon": 14.47472222
+			]
 		},
 		"Český Krumlov": {
 			"climate": [
@@ -776,30 +800,6 @@
 			],
 			"lat": 49.96472222,
 			"lon": 12.70111111
-		},
-		"Kutná Hora": {
-			"lat": 49.94871,
-			"lon": 15.26808
-		},
-		"Olomouc": {
-			"lat": 49.59424,
-			"lon": 17.25068
-		},
-		"Bohemian Paradise": {
-			"lat": 50.519722,
-			"lon": 15.170556
-		},
-		"Giant Mountains National Park": {
-			"lat": 50.75,
-			"lon": 15.583333
-		},
-		"Nové Město na Moravě": {
-			"lat": 49.56174,
-			"lon": 16.07411
-		},
-		"Litomyšl": {
-			"lat": 49.87,
-			"lon": 16.3128
 		}
 	}
 }

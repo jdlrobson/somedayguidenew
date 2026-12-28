@@ -511,25 +511,71 @@
 			"lat": -6.26777778,
 			"lon": 14.24805556
 		},
-		"Menongue": {
-			"lat": -14.655556,
-			"lon": 17.684167
-		},
-		"Great Escarpment (Angola)": {
-			"lat": -14.9114,
-			"lon": 13.2819
-		},
-		"Mussulo Island": {
-			"lat": -8.96376,
-			"lon": 13.05176
-		},
 		"Malanje": {
 			"lat": -9.53333333,
-			"lon": 16.35
-		},
-		"Moçâmedes": {
-			"lat": -15.19527778,
-			"lon": 12.15083333
+			"lon": 16.35,
+			"climate": [
+				{
+					"high": 27,
+					"low": 16,
+					"precipitation": 80
+				},
+				{
+					"high": 27,
+					"low": 16,
+					"precipitation": 130
+				},
+				{
+					"high": 28,
+					"low": 16,
+					"precipitation": 190
+				},
+				{
+					"high": 27,
+					"low": 16,
+					"precipitation": 160
+				},
+				{
+					"high": 29,
+					"low": 13,
+					"precipitation": 10
+				},
+				{
+					"high": 28,
+					"low": 9,
+					"precipitation": 0
+				},
+				{
+					"high": 29,
+					"low": 9,
+					"precipitation": 0
+				},
+				{
+					"high": 30,
+					"low": 12,
+					"precipitation": 0
+				},
+				{
+					"high": 29,
+					"low": 15,
+					"precipitation": 50
+				},
+				{
+					"high": 28,
+					"low": 16,
+					"precipitation": 120
+				},
+				{
+					"high": 27,
+					"low": 16,
+					"precipitation": 200
+				},
+				{
+					"high": 27,
+					"low": 16,
+					"precipitation": 140
+				}
+			]
 		}
 	}
 }

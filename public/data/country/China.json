@@ -20,64 +20,64 @@
 			"seen": 0,
 			"climate": [
 				{
-					"precipitation": 10,
+					"precipitation": 75,
 					"low": -3,
-					"high": 6
+					"high": 9
 				},
 				{
-					"precipitation": 13,
-					"low": 0,
-					"high": 10
+					"precipitation": 85,
+					"low": 4,
+					"high": 12
 				},
 				{
-					"precipitation": 19,
+					"precipitation": 149,
 					"low": 5,
 					"high": 16
 				},
 				{
-					"precipitation": 37,
+					"precipitation": 173,
 					"low": 11,
 					"high": 23
 				},
 				{
-					"precipitation": 58,
+					"precipitation": 202,
 					"low": 17,
 					"high": 28
 				},
 				{
-					"precipitation": 65,
+					"precipitation": 224,
 					"low": 21,
 					"high": 32
 				},
 				{
-					"precipitation": 139,
+					"precipitation": 256,
 					"low": 24,
-					"high": 32
+					"high": 34
 				},
 				{
 					"precipitation": 137,
 					"low": 23,
-					"high": 31
+					"high": 33
+				},
+				{
+					"precipitation": 87,
+					"low": 17,
+					"high": 29
+				},
+				{
+					"precipitation": 66,
+					"low": 11,
+					"high": 23
 				},
 				{
 					"precipitation": 78,
-					"low": 17,
-					"high": 27
-				},
-				{
-					"precipitation": 39,
-					"low": 11,
-					"high": 22
-				},
-				{
-					"precipitation": 27,
 					"low": 4,
-					"high": 15
+					"high": 18
 				},
 				{
-					"precipitation": 8.1,
+					"precipitation": 54,
 					"low": -1,
-					"high": 8
+					"high": 11
 				}
 			],
 			"snippets": 0
@@ -89,75 +89,75 @@
 			"climate": [
 				{
 					"heading": "Jan",
-					"precipitation": 51,
-					"high": 8,
-					"low": 1
+					"precipitation": 93,
+					"high": 9,
+					"low": 0
 				},
 				{
 					"heading": "Feb",
-					"precipitation": 57,
-					"high": 9,
+					"precipitation": 90,
+					"high": 11,
 					"low": 2
 				},
 				{
 					"heading": "Mar",
-					"precipitation": 99,
-					"high": 13,
+					"precipitation": 136,
+					"high": 16,
 					"low": 6
 				},
 				{
 					"heading": "Apr",
-					"precipitation": 89,
-					"high": 19,
+					"precipitation": 117,
+					"high": 22,
 					"low": 11
 				},
 				{
 					"heading": "May",
-					"precipitation": 102,
-					"high": 24,
+					"precipitation": 127,
+					"high": 27,
 					"low": 16
 				},
 				{
 					"heading": "Jun",
-					"precipitation": 170,
-					"high": 28,
+					"precipitation": 258,
+					"high": 29,
 					"low": 21
 				},
 				{
 					"heading": "Jul",
-					"precipitation": 156,
-					"high": 32,
+					"precipitation": 227,
+					"high": 34,
 					"low": 25
 				},
 				{
 					"heading": "Aug",
-					"precipitation": 158,
-					"high": 31,
+					"precipitation": 177,
+					"high": 33,
 					"low": 25
 				},
 				{
 					"heading": "Sep",
 					"precipitation": 137,
-					"high": 27,
-					"low": 21
+					"high": 29,
+					"low": 20
 				},
 				{
 					"heading": "Oct",
-					"precipitation": 63,
-					"high": 23,
-					"low": 15
+					"precipitation": 74,
+					"high": 24,
+					"low": 14
 				},
 				{
 					"heading": "Nov",
-					"precipitation": 46,
-					"high": 17,
-					"low": 9
+					"precipitation": 75,
+					"high": 18,
+					"low": 8
 				},
 				{
 					"heading": "Dec",
-					"precipitation": 37,
+					"precipitation": 64,
 					"high": 11,
-					"low": 3
+					"low": 2
 				}
 			],
 			"snippets": 15
@@ -250,74 +250,74 @@
 				{
 					"heading": "Jan",
 					"precipitation": 3,
-					"high": 2,
-					"low": null
+					"high": 2.8,
+					"low": -17
 				},
 				{
 					"heading": "Feb",
-					"precipitation": 5,
-					"high": 5,
-					"low": null
+					"precipitation": 6,
+					"high": 7.3,
+					"low": -13
 				},
 				{
 					"heading": "Mar",
-					"precipitation": 8,
-					"high": 12,
-					"low": 0
+					"precipitation": 9.8,
+					"high": 14,
+					"low": -6
 				},
 				{
 					"heading": "Apr",
-					"precipitation": 21,
-					"high": 20,
-					"low": 8
+					"precipitation": 26.1,
+					"high": 21.4,
+					"low": 2
 				},
 				{
 					"heading": "May",
-					"precipitation": 34,
-					"high": 26,
-					"low": 14
+					"precipitation": 49.5,
+					"high": 27,
+					"low": 9
 				},
 				{
 					"heading": "Jun",
-					"precipitation": 78,
-					"high": 30,
-					"low": 19
+					"precipitation": 95.7,
+					"high": 30.4,
+					"low": 14
 				},
 				{
 					"heading": "Jul",
 					"precipitation": 185,
-					"high": 31,
-					"low": 22
+					"high": 32,
+					"low": 17
 				},
 				{
 					"heading": "Aug",
-					"precipitation": 160,
-					"high": 30,
-					"low": 21
-				},
-				{
-					"heading": "Sep",
-					"precipitation": 46,
-					"high": 26,
+					"precipitation": 164,
+					"high": 31,
 					"low": 15
 				},
 				{
+					"heading": "Sep",
+					"precipitation": 61,
+					"high": 27,
+					"low": 9
+				},
+				{
 					"heading": "Oct",
-					"precipitation": 22,
-					"high": 19,
-					"low": 8
+					"precipitation": 33,
+					"high": 20,
+					"low": 1
 				},
 				{
 					"heading": "Nov",
-					"precipitation": 7,
-					"high": 10,
-					"low": 0
+					"precipitation": 15,
+					"high": 11,
+					"low": -7
 				},
 				{
 					"heading": "Dec",
-					"precipitation": 3,
+					"precipitation": 3.6,
 					"high": 4,
-					"low": null
+					"low": -14
 				}
 			],
 			"snippets": 11
@@ -328,64 +328,64 @@
 			"seen": 0,
 			"climate": [
 				{
-					"precipitation": 3.8,
+					"precipitation": 6.8,
 					"low": -22,
-					"high": -12
+					"high": -1
 				},
 				{
-					"precipitation": 4.5,
+					"precipitation": 9.8,
 					"low": -18,
-					"high": -6
-				},
-				{
-					"precipitation": 12,
-					"low": -8,
 					"high": 3
 				},
 				{
-					"precipitation": 19,
+					"precipitation": 16.4,
+					"low": -8,
+					"high": 11
+				},
+				{
+					"precipitation": 35,
 					"low": 2,
-					"high": 14
+					"high": 19
 				},
 				{
-					"precipitation": 51,
-					"low": 10,
-					"high": 22
+					"precipitation": 66.8,
+					"low": 9.2,
+					"high": 26
 				},
 				{
-					"precipitation": 100,
-					"low": 16,
-					"high": 27
+					"precipitation": 111.4,
+					"low": 15.3,
+					"high": 29
 				},
 				{
-					"precipitation": 137,
-					"low": 19,
-					"high": 28
+					"precipitation": 156.7,
+					"low": 18.9,
+					"high": 31
 				},
 				{
-					"precipitation": 113,
+					"precipitation": 178,
 					"low": 17,
-					"high": 27
+					"high": 30
 				},
 				{
-					"precipitation": 52,
-					"low": 10,
-					"high": 22
+					"precipitation": 66.5,
+					"low": 9.9,
+					"high": 26
 				},
 				{
-					"precipitation": 25,
+					"precipitation": 46,
 					"low": 2,
-					"high": 13
+					"high": 18
 				},
 				{
-					"precipitation": 14,
+					"precipitation": 26,
 					"low": -9,
-					"high": 0
+					"high": 8
 				},
 				{
-					"precipitation": 7.6,
+					"precipitation": 12,
 					"low": -19,
-					"high": -10
+					"high": 0
 				}
 			],
 			"snippets": 1
@@ -396,63 +396,63 @@
 			"seen": 0,
 			"climate": [
 				{
-					"precipitation": 8.8,
-					"low": -4,
+					"precipitation": 19,
+					"low": -16,
 					"high": 5
 				},
 				{
-					"precipitation": 13,
-					"low": -1,
+					"precipitation": 14,
+					"low": -12,
 					"high": 9
 				},
 				{
 					"precipitation": 28,
-					"low": 4,
-					"high": 16
+					"low": -4,
+					"high": 17.9
 				},
 				{
 					"precipitation": 50,
-					"low": 9,
-					"high": 22
+					"low": 1,
+					"high": 27.8
 				},
 				{
 					"precipitation": 68,
-					"low": 14,
-					"high": 27
+					"low": 6,
+					"high": 33.9
 				},
 				{
 					"precipitation": 86,
-					"low": 19,
-					"high": 32
+					"low": 9,
+					"high": 38.8
 				},
 				{
 					"precipitation": 104,
-					"low": 22,
-					"high": 33
+					"low": 12,
+					"high": 40.5
 				},
 				{
 					"precipitation": 97,
-					"low": 21,
-					"high": 31
+					"low": 11,
+					"high": 39
 				},
 				{
 					"precipitation": 117,
-					"low": 16,
-					"high": 25
+					"low": 7,
+					"high": 32.6
 				},
 				{
 					"precipitation": 67,
-					"low": 10,
-					"high": 19
+					"low": 1,
+					"high": 22.5
 				},
 				{
 					"precipitation": 28,
-					"low": 3,
+					"low": -7,
 					"high": 13
 				},
 				{
-					"precipitation": 6.5,
-					"low": -3,
+					"precipitation": 25,
+					"low": -13,
 					"high": 7
 				}
 			],
@@ -464,76 +464,64 @@
 			"seen": 1,
 			"climate": [
 				{
-					"heading": "Jan",
-					"precipitation": 65.7,
-					"high": 18,
-					"low": 5.7
+					"precipitation": 75,
+					"low": 7,
+					"high": 13
 				},
 				{
-					"heading": "Feb",
-					"precipitation": 99.2,
-					"high": 19,
-					"low": 7.6
+					"precipitation": 72,
+					"low": 9,
+					"high": 16
 				},
 				{
-					"heading": "Mar",
-					"precipitation": 136.9,
-					"high": 22,
-					"low": 10.8
+					"precipitation": 131,
+					"low": 12,
+					"high": 19
 				},
 				{
-					"heading": "Apr",
-					"precipitation": 217.8,
-					"high": 26,
-					"low": 16.1
+					"precipitation": 192,
+					"low": 17,
+					"high": 25
 				},
 				{
-					"heading": "May",
-					"precipitation": 324.5,
-					"high": 29,
-					"low": 20.2
+					"precipitation": 265,
+					"low": 21,
+					"high": 29
 				},
 				{
-					"heading": "Jun",
-					"precipitation": 395.2,
-					"high": 32,
-					"low": 23.5
+					"precipitation": 303,
+					"low": 24,
+					"high": 31
 				},
 				{
-					"heading": "Jul",
-					"precipitation": 233,
-					"high": 33,
-					"low": 24.9
+					"precipitation": 182,
+					"low": 25,
+					"high": 33
 				},
 				{
-					"heading": "Aug",
-					"precipitation": 227,
-					"high": 33,
-					"low": 24.7
+					"precipitation": 151,
+					"low": 25,
+					"high": 34
 				},
 				{
-					"heading": "Sep",
-					"precipitation": 166,
-					"high": 32,
-					"low": 22.2
+					"precipitation": 63,
+					"low": 22,
+					"high": 32
 				},
 				{
-					"heading": "Oct",
-					"precipitation": 87,
-					"high": 29,
-					"low": 17.7
+					"precipitation": 59,
+					"low": 18,
+					"high": 27
 				},
 				{
-					"heading": "Nov",
-					"precipitation": 73.1,
-					"high": 25,
-					"low": 12.5
+					"precipitation": 66,
+					"low": 13,
+					"high": 22
 				},
 				{
-					"heading": "Dec",
-					"precipitation": 46.8,
-					"high": 21,
-					"low": 7.4
+					"precipitation": 54,
+					"low": 8,
+					"high": 16
 				}
 			],
 			"snippets": 1
@@ -544,79 +532,147 @@
 			"seen": 1,
 			"climate": [
 				{
-					"heading": "Jan",
-					"precipitation": 20,
-					"high": 19,
-					"low": -9.8
+					"precipitation": 59,
+					"low": -9.8,
+					"high": 21,
+					"heading": "Jan"
 				},
 				{
-					"heading": "Feb",
-					"precipitation": 28,
-					"high": 24,
-					"low": -6.5
-				},
-				{
-					"heading": "Mar",
-					"precipitation": 42,
-					"high": 28,
-					"low": -2.7
-				},
-				{
-					"heading": "Apr",
 					"precipitation": 44,
-					"high": 31,
-					"low": 0.2
-				},
-				{
-					"heading": "May",
-					"precipitation": 97,
-					"high": 32,
-					"low": 4
-				},
-				{
-					"heading": "Jun",
-					"precipitation": 181,
-					"high": 28,
-					"low": 9
-				},
-				{
-					"heading": "Jul",
-					"precipitation": 242.3,
-					"high": 30,
-					"low": 10.4
-				},
-				{
-					"heading": "Aug",
-					"precipitation": 215.7,
-					"high": 30,
-					"low": 9.8
-				},
-				{
-					"heading": "Sep",
-					"precipitation": 168,
-					"high": 25,
-					"low": 8
-				},
-				{
-					"heading": "Oct",
-					"precipitation": 96,
+					"low": -6.5,
 					"high": 24,
-					"low": 2
+					"heading": "Feb"
 				},
 				{
-					"heading": "Nov",
-					"precipitation": 42,
-					"high": 22,
-					"low": -5.1
+					"precipitation": 56,
+					"low": -2.7,
+					"high": 28,
+					"heading": "Mar"
 				},
 				{
-					"heading": "Dec",
-					"precipitation": 11,
-					"high": 19,
-					"low": -9.6
+					"precipitation": 103,
+					"low": 0.2,
+					"high": 31,
+					"heading": "Apr"
+				},
+				{
+					"precipitation": 170.8,
+					"low": 4,
+					"high": 32,
+					"heading": "May"
+				},
+				{
+					"precipitation": 297.3,
+					"low": 9,
+					"high": 30,
+					"heading": "Jun"
+				},
+				{
+					"precipitation": 270,
+					"low": 10.4,
+					"high": 34,
+					"heading": "Jul"
+				},
+				{
+					"precipitation": 272,
+					"low": 9.8,
+					"high": 34,
+					"heading": "Aug"
+				},
+				{
+					"precipitation": 168,
+					"low": 8,
+					"high": 29,
+					"heading": "Sep"
+				},
+				{
+					"precipitation": 96,
+					"low": 2,
+					"high": 25,
+					"heading": "Oct"
+				},
+				{
+					"precipitation": 66,
+					"low": -5.1,
+					"high": 24,
+					"heading": "Nov"
+				},
+				{
+					"precipitation": 44,
+					"low": -9.6,
+					"high": 21,
+					"heading": "Dec"
 				}
 			],
 			"snippets": 18
+		},
+		{
+			"name": "Tibet",
+			"seenL": 0,
+			"seen": 0,
+			"climate": [
+				{
+					"high": 8.3,
+					"low": -7.1,
+					"precipitation": 0.9
+				},
+				{
+					"high": 10.4,
+					"low": -4.2,
+					"precipitation": 1.9
+				},
+				{
+					"high": 13.4,
+					"low": -0.5,
+					"precipitation": 3.5
+				},
+				{
+					"high": 16.5,
+					"low": 3.1,
+					"precipitation": 8.3
+				},
+				{
+					"high": 20.5,
+					"low": 7.1,
+					"precipitation": 31.1
+				},
+				{
+					"high": 23.9,
+					"low": 11.1,
+					"precipitation": 84
+				},
+				{
+					"high": 23.3,
+					"low": 11.7,
+					"precipitation": 140.5
+				},
+				{
+					"high": 22.3,
+					"low": 11.1,
+					"precipitation": 129.8
+				},
+				{
+					"high": 21.1,
+					"low": 9.3,
+					"precipitation": 64.8
+				},
+				{
+					"high": 17.9,
+					"low": 3.7,
+					"precipitation": 6.5
+				},
+				{
+					"high": 13.3,
+					"low": -2.5,
+					"precipitation": 0.9
+				},
+				{
+					"high": 9.7,
+					"low": -6.3,
+					"precipitation": 0.7
+				}
+			],
+			"snippets": 0
 		}
 	]
 }

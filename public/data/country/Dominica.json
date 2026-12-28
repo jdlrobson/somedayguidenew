@@ -92,24 +92,9 @@
 			"lon": -61.38833333
 		},
 		"Portsmouth (Dominica)": {
+			"climate": false,
 			"lat": 15.57361111,
 			"lon": -61.45972222
-		},
-		"Scott's Head": {
-			"lat": 15.2125,
-			"lon": -61.3667
-		},
-		"Calibishie": {
-			"lat": 15.58333333,
-			"lon": -61.35
-		},
-		"Marigot (Dominica)": {
-			"lat": 15.53679,
-			"lon": -61.27847
-		},
-		"Hampstead (Dominica)": {
-			"lat": 15.5955092,
-			"lon": -61.3684595
 		}
 	}
 }

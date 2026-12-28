@@ -3,6 +3,7 @@
 	"seen": 0,
 	"places": {
 		"Fargo": {
+			"wikipedia": "Fargo, North Dakota",
 			"climate": [
 				{
 					"precipitation": 17.8,
@@ -64,9 +65,14 @@
 					"low": -13.3,
 					"high": -4.4
 				}
-			]
+			],
+			"lat": 46.849,
+			"lon": -96.86
 		}
 	},
 	"snippets": [],
-	"note": "n/a"
+	"note": "n/a",
+	"zoom": 5,
+	"lat": 46.849,
+	"lon": -96.86
 }

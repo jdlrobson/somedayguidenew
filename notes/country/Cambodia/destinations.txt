@@ -5,9 +5,5 @@ Siem Reap
 Sihanoukville
 Kampong Cham
 Kampot
-Koh Kong
 Kampong Thom city
-Kratie
-Kep
-Poipet
-Kampong Thom
+

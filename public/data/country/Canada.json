@@ -176,82 +176,70 @@
 	],
 	"places": {
 		"Ottawa": {
+			"lat": 45.42472222,
+			"lon": -75.695,
 			"climate": [
 				{
-					"heading": "Jan",
-					"precipitation": 64,
-					"high": null,
-					"low": null
-				},
-				{
-					"heading": "Feb",
-					"precipitation": 52,
-					"high": null,
-					"low": null
-				},
-				{
-					"heading": "Mar",
 					"precipitation": 65,
-					"high": 2,
-					"low": null
+					"low": -14,
+					"high": -5
 				},
 				{
-					"heading": "Apr",
-					"precipitation": 68,
-					"high": 11,
-					"low": 1
+					"precipitation": 52,
+					"low": -13,
+					"high": -3
 				},
 				{
-					"heading": "May",
+					"precipitation": 62,
+					"low": -7,
+					"high": 3
+				},
+				{
 					"precipitation": 81,
-					"high": 19,
-					"low": 7
+					"low": 1,
+					"high": 11
 				},
 				{
-					"heading": "Jun",
-					"precipitation": 91,
-					"high": 24,
-					"low": 13
+					"precipitation": 80,
+					"low": 8,
+					"high": 19
 				},
 				{
-					"heading": "Jul",
-					"precipitation": 89,
-					"high": 26,
-					"low": 16
+					"precipitation": 95,
+					"low": 13,
+					"high": 24
 				},
 				{
-					"heading": "Aug",
-					"precipitation": 88,
-					"high": 25,
-					"low": 14
+					"precipitation": 92,
+					"low": 16,
+					"high": 27
 				},
 				{
-					"heading": "Sep",
 					"precipitation": 87,
-					"high": 20,
-					"low": 10
+					"low": 15,
+					"high": 26
 				},
 				{
-					"heading": "Oct",
-					"precipitation": 79,
-					"high": 13,
-					"low": 3
+					"precipitation": 87,
+					"low": 10,
+					"high": 21
 				},
 				{
-					"heading": "Nov",
-					"precipitation": 77,
-					"high": 5,
-					"low": null
+					"precipitation": 90,
+					"low": 4,
+					"high": 13
 				},
 				{
-					"heading": "Dec",
+					"precipitation": 72,
+					"low": -2,
+					"high": 6
+				},
+				{
 					"precipitation": 74,
-					"high": null,
-					"low": null
+					"low": -9,
+					"high": -2
 				}
-			],
-			"lat": 45.42472222,
-			"lon": -75.695
+			]
 		},
 		"Calgary": {
 			"climate": [
@@ -332,82 +320,70 @@
 			"lon": -114.06666667
 		},
 		"Montreal": {
+			"lat": 45.50888889,
+			"lon": -73.55416667,
 			"climate": [
 				{
-					"heading": "Jan",
+					"precipitation": 86,
+					"low": -14,
+					"high": -5
+				},
+				{
+					"precipitation": 66,
+					"low": -12,
+					"high": -3
+				},
+				{
 					"precipitation": 77,
-					"high": null,
-					"low": null
+					"low": -7,
+					"high": 2
 				},
 				{
-					"heading": "Feb",
-					"precipitation": 63,
-					"high": null,
-					"low": null
+					"precipitation": 90,
+					"low": 1,
+					"high": 11
 				},
 				{
-					"heading": "Mar",
-					"precipitation": 69,
-					"high": 3,
-					"low": null
+					"precipitation": 86,
+					"low": 8,
+					"high": 19
 				},
 				{
-					"heading": "Apr",
-					"precipitation": 82,
-					"high": 12,
-					"low": 1
+					"precipitation": 84,
+					"low": 14,
+					"high": 24
 				},
 				{
-					"heading": "May",
-					"precipitation": 81,
-					"high": 19,
-					"low": 8
-				},
-				{
-					"heading": "Jun",
-					"precipitation": 87,
-					"high": 24,
-					"low": 13
-				},
-				{
-					"heading": "Jul",
-					"precipitation": 89,
-					"high": 26,
-					"low": 16
-				},
-				{
-					"heading": "Aug",
-					"precipitation": 94,
-					"high": 25,
-					"low": 15
-				},
-				{
-					"heading": "Sep",
-					"precipitation": 83,
-					"high": 21,
-					"low": 10
-				},
-				{
-					"heading": "Oct",
 					"precipitation": 91,
-					"high": 13,
-					"low": 4
+					"low": 17,
+					"high": 27
 				},
 				{
-					"heading": "Nov",
-					"precipitation": 96,
-					"high": 6,
-					"low": null
+					"precipitation": 94,
+					"low": 16,
+					"high": 26
 				},
 				{
-					"heading": "Dec",
-					"precipitation": 87,
-					"high": null,
-					"low": null
+					"precipitation": 89,
+					"low": 11,
+					"high": 21
+				},
+				{
+					"precipitation": 103,
+					"low": 5,
+					"high": 13
+				},
+				{
+					"precipitation": 84,
+					"low": -2,
+					"high": 6
+				},
+				{
+					"precipitation": 92,
+					"low": -9,
+					"high": -1
 				}
-			],
-			"lat": 45.50888889,
-			"lon": -73.55416667
+			]
 		},
 		"Toronto": {
 			"climate": [
@@ -879,55 +855,135 @@
 		},
 		"Quebec City": {
 			"lat": 46.8138,
-			"lon": -71.208
-		},
-		"Algonquin Provincial Park": {
-			"lat": 45.8,
-			"lon": -78.7
-		},
-		"Halifax": {
-			"lat": 44.6488,
-			"lon": -63.5754
-		},
-		"Nova Scotia": {
-			"lat": 45.2167,
-			"lon": -62.7
-		},
-		"Dartmouth (Nova Scotia)": {
-			"lat": 44.6667,
-			"lon": -63.5667
-		},
-		"Guysborough": {
-			"lat": 45.3917,
-			"lon": -61.5083
-		},
-		"Sydney (Nova Scotia)": {
-			"lat": 46.1378,
-			"lon": -60.1829
-		},
-		"Newfoundland and Labrador": {
-			"lat": 52.624,
-			"lon": -59.685
-		},
-		"Bruce Peninsula": {
-			"lat": 44.94536,
-			"lon": -81.27686
-		},
-		"Ontario": {
-			"lat": 50,
-			"lon": -85
-		},
-		"Clarenville": {
-			"lat": 48.156589,
-			"lon": -53.96505
+			"lon": -71.208,
+			"climate": [
+				{
+					"precipitation": 87,
+					"low": -17,
+					"high": -7
+				},
+				{
+					"precipitation": 66,
+					"low": -16,
+					"high": -5
+				},
+				{
+					"precipitation": 78,
+					"low": -9,
+					"high": 0
+				},
+				{
+					"precipitation": 94,
+					"low": -1,
+					"high": 8
+				},
+				{
+					"precipitation": 92,
+					"low": 6,
+					"high": 18
+				},
+				{
+					"precipitation": 115,
+					"low": 11,
+					"high": 23
+				},
+				{
+					"precipitation": 119,
+					"low": 14,
+					"high": 25
+				},
+				{
+					"precipitation": 109,
+					"low": 13,
+					"high": 24
+				},
+				{
+					"precipitation": 111,
+					"low": 8,
+					"high": 19
+				},
+				{
+					"precipitation": 116,
+					"low": 2,
+					"high": 11
+				},
+				{
+					"precipitation": 91,
+					"low": -4,
+					"high": 4
+				},
+				{
+					"precipitation": 96,
+					"low": -11,
+					"high": -3
+				}
+			]
 		},
 		"Churchill": {
 			"lat": 58.769167,
-			"lon": -94.169167
-		},
-		"Haines Junction": {
-			"lat": 60.752778,
-			"lon": -137.506667
+			"lon": -94.169167,
+			"climate": [
+				{
+					"precipitation": 15,
+					"low": -29,
+					"high": -21
+				},
+				{
+					"precipitation": 14,
+					"low": -29,
+					"high": -20
+				},
+				{
+					"precipitation": 14,
+					"low": -24,
+					"high": -14
+				},
+				{
+					"precipitation": 16,
+					"low": -14,
+					"high": -5
+				},
+				{
+					"precipitation": 25,
+					"low": -5,
+					"high": 3
+				},
+				{
+					"precipitation": 42,
+					"low": 3,
+					"high": 13
+				},
+				{
+					"precipitation": 74,
+					"low": 8,
+					"high": 18
+				},
+				{
+					"precipitation": 81,
+					"low": 8,
+					"high": 17
+				},
+				{
+					"precipitation": 75,
+					"low": 4,
+					"high": 10
+				},
+				{
+					"precipitation": 50,
+					"low": -3,
+					"high": 2
+				},
+				{
+					"precipitation": 29,
+					"low": -16,
+					"high": -8
+				},
+				{
+					"precipitation": 15,
+					"low": -25,
+					"high": -17
+				}
+			]
 		}
 	}
 }

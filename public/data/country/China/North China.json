@@ -80,10 +80,534 @@
 			"lat": 39.90666667,
 			"lon": 116.3975
 		},
-		"Tianjin": {},
-		"Hebei": {},
-		"Shanxi": {},
-		"Inner Mongolia": {}
+		"Tianjin": {
+			"climate": [
+				{
+					"precipitation": 2.6,
+					"low": -7,
+					"high": 2
+				},
+				{
+					"precipitation": 6,
+					"low": -4,
+					"high": 6
+				},
+				{
+					"precipitation": 6.1,
+					"low": 2,
+					"high": 13
+				},
+				{
+					"precipitation": 23,
+					"low": 10,
+					"high": 21
+				},
+				{
+					"precipitation": 38,
+					"low": 16,
+					"high": 27
+				},
+				{
+					"precipitation": 78,
+					"low": 21,
+					"high": 30
+				},
+				{
+					"precipitation": 141,
+					"low": 24,
+					"high": 32
+				},
+				{
+					"precipitation": 122,
+					"low": 23,
+					"high": 31
+				},
+				{
+					"precipitation": 55,
+					"low": 17,
+					"high": 27
+				},
+				{
+					"precipitation": 33,
+					"low": 10,
+					"high": 20
+				},
+				{
+					"precipitation": 14,
+					"low": 2,
+					"high": 11
+				},
+				{
+					"precipitation": 3.1,
+					"low": -4,
+					"high": 4
+				}
+			],
+			"lat": 39.13016,
+			"lon": 117.35427
+		},
+		"Chengde": {
+			"climate": [
+				{
+					"high": -1.4,
+					"low": -14.4,
+					"precipitation": 1.5
+				},
+				{
+					"high": 3.4,
+					"low": -10.6,
+					"precipitation": 3.9
+				},
+				{
+					"high": 11.1,
+					"low": -3.5,
+					"precipitation": 7.9
+				},
+				{
+					"high": 19.6,
+					"low": 4.3,
+					"precipitation": 22.7
+				},
+				{
+					"high": 26,
+					"low": 10.7,
+					"precipitation": 49.5
+				},
+				{
+					"high": 29.4,
+					"low": 15.9,
+					"precipitation": 95.7
+				},
+				{
+					"high": 30.7,
+					"low": 19.3,
+					"precipitation": 141.1
+				},
+				{
+					"high": 29.5,
+					"low": 17.7,
+					"precipitation": 101.5
+				},
+				{
+					"high": 24.9,
+					"low": 11.1,
+					"precipitation": 49.4
+				},
+				{
+					"high": 17.3,
+					"low": 3.1,
+					"precipitation": 30.9
+				},
+				{
+					"high": 7.2,
+					"low": -5.4,
+					"precipitation": 10.4
+				},
+				{
+					"high": -0.5,
+					"low": -12.6,
+					"precipitation": 2
+				}
+			],
+			"lat": 40.9875,
+			"lon": 117.9375
+		},
+		"Zhangjiakou": {
+			"climate": [
+				{
+					"precipitation": 2.5,
+					"low": -12,
+					"high": -2
+				},
+				{
+					"precipitation": 3.1,
+					"low": -9,
+					"high": 3
+				},
+				{
+					"precipitation": 9.1,
+					"low": -3,
+					"high": 10
+				},
+				{
+					"precipitation": 20,
+					"low": 5,
+					"high": 19
+				},
+				{
+					"precipitation": 38,
+					"low": 12,
+					"high": 25
+				},
+				{
+					"precipitation": 66,
+					"low": 17,
+					"high": 29
+				},
+				{
+					"precipitation": 102,
+					"low": 19,
+					"high": 30
+				},
+				{
+					"precipitation": 78,
+					"low": 18,
+					"high": 29
+				},
+				{
+					"precipitation": 58,
+					"low": 12,
+					"high": 24
+				},
+				{
+					"precipitation": 25,
+					"low": 5,
+					"high": 16
+				},
+				{
+					"precipitation": 8.7,
+					"low": -4,
+					"high": 7
+				},
+				{
+					"precipitation": 2.7,
+					"low": -11,
+					"high": -1
+				}
+			],
+			"lat": 40.739167,
+			"lon": 114.930833
+		},
+		"Qinhuangdao": {
+			"climate": [
+				{
+					"precipitation": 2.6,
+					"low": -11,
+					"high": 0
+				},
+				{
+					"precipitation": 4.3,
+					"low": -8,
+					"high": 3
+				},
+				{
+					"precipitation": 7.9,
+					"low": -1,
+					"high": 9
+				},
+				{
+					"precipitation": 24,
+					"low": 6,
+					"high": 16
+				},
+				{
+					"precipitation": 48,
+					"low": 12,
+					"high": 22
+				},
+				{
+					"precipitation": 86,
+					"low": 18,
+					"high": 26
+				},
+				{
+					"precipitation": 171,
+					"low": 22,
+					"high": 28
+				},
+				{
+					"precipitation": 164,
+					"low": 21,
+					"high": 29
+				},
+				{
+					"precipitation": 47,
+					"low": 15,
+					"high": 25
+				},
+				{
+					"precipitation": 28,
+					"low": 7,
+					"high": 19
+				},
+				{
+					"precipitation": 15,
+					"low": -1,
+					"high": 10
+				},
+				{
+					"precipitation": 3.6,
+					"low": -8,
+					"high": 2
+				}
+			],
+			"lat": 39.6664,
+			"lon": 119.059
+		},
+		"Datong": {
+			"climate": [
+				{
+					"precipitation": 2.1,
+					"low": -17,
+					"high": -3
+				},
+				{
+					"precipitation": 3.6,
+					"low": -12,
+					"high": 2
+				},
+				{
+					"precipitation": 8.9,
+					"low": -5,
+					"high": 9
+				},
+				{
+					"precipitation": 21,
+					"low": 2,
+					"high": 17
+				},
+				{
+					"precipitation": 33,
+					"low": 9,
+					"high": 24
+				},
+				{
+					"precipitation": 53,
+					"low": 14,
+					"high": 28
+				},
+				{
+					"precipitation": 97,
+					"low": 17,
+					"high": 29
+				},
+				{
+					"precipitation": 76,
+					"low": 15,
+					"high": 27
+				},
+				{
+					"precipitation": 60,
+					"low": 9,
+					"high": 22
+				},
+				{
+					"precipitation": 23,
+					"low": 1,
+					"high": 15
+				},
+				{
+					"precipitation": 8.3,
+					"low": -7,
+					"high": 6
+				},
+				{
+					"precipitation": 1.8,
+					"low": -14,
+					"high": -1
+				}
+			],
+			"lat": 40.0561,
+			"lon": 113.4819
+		},
+		"Pingyao": {
+			"climate": [
+				{
+					"high": 2.8,
+					"low": -9.9,
+					"precipitation": 2.2
+				},
+				{
+					"high": 7.3,
+					"low": -6.4,
+					"precipitation": 4.3
+				},
+				{
+					"high": 14,
+					"low": -0.3,
+					"precipitation": 9.3
+				},
+				{
+					"high": 21.4,
+					"low": 6,
+					"precipitation": 26.1
+				},
+				{
+					"high": 26.9,
+					"low": 11.5,
+					"precipitation": 30.2
+				},
+				{
+					"high": 30.4,
+					"low": 16.2,
+					"precipitation": 42.4
+				},
+				{
+					"high": 31,
+					"low": 19.2,
+					"precipitation": 97.6
+				},
+				{
+					"high": 29.1,
+					"low": 17.6,
+					"precipitation": 90.9
+				},
+				{
+					"high": 24.5,
+					"low": 12,
+					"precipitation": 58.5
+				},
+				{
+					"high": 18.5,
+					"low": 5.3,
+					"precipitation": 32.4
+				},
+				{
+					"high": 10.7,
+					"low": -1.7,
+					"precipitation": 11.8
+				},
+				{
+					"high": 3.9,
+					"low": -7.6,
+					"precipitation": 2.4
+				}
+			],
+			"lat": 37.154444,
+			"lon": 112.143472
+		},
+		"Chifeng": {
+			"climate": [
+				{
+					"precipitation": 1.2,
+					"low": -16,
+					"high": -3
+				},
+				{
+					"precipitation": 2.5,
+					"low": -13,
+					"high": 1
+				},
+				{
+					"precipitation": 6.7,
+					"low": -6,
+					"high": 8
+				},
+				{
+					"precipitation": 18,
+					"low": 3,
+					"high": 17
+				},
+				{
+					"precipitation": 37,
+					"low": 10,
+					"high": 24
+				},
+				{
+					"precipitation": 70,
+					"low": 16,
+					"high": 28
+				},
+				{
+					"precipitation": 115,
+					"low": 19,
+					"high": 30
+				},
+				{
+					"precipitation": 73,
+					"low": 17,
+					"high": 28
+				},
+				{
+					"precipitation": 32,
+					"low": 10,
+					"high": 24
+				},
+				{
+					"precipitation": 21,
+					"low": 2,
+					"high": 16
+				},
+				{
+					"precipitation": 6.7,
+					"low": -7,
+					"high": 5
+				},
+				{
+					"precipitation": 1.3,
+					"low": -14,
+					"high": -2
+				}
+			],
+			"lat": 42.235,
+			"lon": 118.908333
+		},
+		"Hohhot": {
+			"climate": [
+				{
+					"precipitation": 2.2,
+					"low": -15,
+					"high": -5
+				},
+				{
+					"precipitation": 4.6,
+					"low": -11,
+					"high": 1
+				},
+				{
+					"precipitation": 9.8,
+					"low": -4,
+					"high": 8
+				},
+				{
+					"precipitation": 14,
+					"low": 3,
+					"high": 17
+				},
+				{
+					"precipitation": 33,
+					"low": 9,
+					"high": 23
+				},
+				{
+					"precipitation": 55,
+					"low": 15,
+					"high": 28
+				},
+				{
+					"precipitation": 115,
+					"low": 17,
+					"high": 29
+				},
+				{
+					"precipitation": 85,
+					"low": 16,
+					"high": 27
+				},
+				{
+					"precipitation": 61,
+					"low": 10,
+					"high": 22
+				},
+				{
+					"precipitation": 21,
+					"low": 2,
+					"high": 15
+				},
+				{
+					"precipitation": 8.3,
+					"low": -6,
+					"high": 5
+				},
+				{
+					"precipitation": 3.4,
+					"low": -13,
+					"high": -3
+				}
+			],
+			"lat": 40.851422,
+			"lon": 111.824103
+		}
 	},
 	"snippets": [
 		{
@@ -178,5 +702,8 @@
 			"title": "Chinese Opera in Beijing"
 		}
 	],
-	"note": "n/a"
+	"note": "n/a",
+	"lat": 40.080762185555564,
+	"lon": 115.78187899999999,
+	"zoom": 5
 }

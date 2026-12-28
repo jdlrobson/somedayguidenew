@@ -3,6 +3,7 @@
 	"snippets": [],
 	"places": {
 		"Palikir": {
+			"climate": false,
 			"lat": 6.91722222,
 			"lon": 158.15888889
 		},
@@ -85,10 +86,12 @@
 			"lon": 158.208056
 		},
 		"Weno": {
+			"climate": false,
 			"lat": 7.44166667,
 			"lon": 151.85833333
 		},
 		"Kapingamarangi": {
+			"climate": false,
 			"lat": 1.06666667,
 			"lon": 154.78333333
 		}

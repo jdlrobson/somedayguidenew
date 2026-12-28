@@ -79,6 +79,207 @@
 			],
 			"lat": 21.30694444,
 			"lon": -157.85833333
+		},
+		"Lihue": {
+			"wikipedia": "Līhuʻe, Hawaii",
+			"climate": [
+				{
+					"high": 25.9,
+					"low": 18.9,
+					"precipitation": 71
+				},
+				{
+					"high": 25.6,
+					"low": 19,
+					"precipitation": 92
+				},
+				{
+					"high": 25.8,
+					"low": 19.6,
+					"precipitation": 142
+				},
+				{
+					"high": 26.6,
+					"low": 20.8,
+					"precipitation": 52
+				},
+				{
+					"high": 27.6,
+					"low": 21.6,
+					"precipitation": 55
+				},
+				{
+					"high": 28.5,
+					"low": 23,
+					"precipitation": 45
+				},
+				{
+					"high": 29.2,
+					"low": 23.7,
+					"precipitation": 44
+				},
+				{
+					"high": 29.6,
+					"low": 24,
+					"precipitation": 59
+				},
+				{
+					"high": 29.6,
+					"low": 23.8,
+					"precipitation": 55
+				},
+				{
+					"high": 28.8,
+					"low": 23.1,
+					"precipitation": 83
+				},
+				{
+					"high": 27.3,
+					"low": 21.8,
+					"precipitation": 102
+				},
+				{
+					"high": 26.2,
+					"low": 20.3,
+					"precipitation": 118
+				}
+			],
+			"lat": 21.97472,
+			"lon": -159.36556
+		},
+		"Kailua-Kona": {
+			"wikipedia": "Kailua-Kona, Hawaii",
+			"lat": 19.738889,
+			"lon": -156.045556,
+			"climate": [
+				{
+					"high": 27.4,
+					"low": 20.3,
+					"precipitation": 34
+				},
+				{
+					"high": 27.5,
+					"low": 20.2,
+					"precipitation": 30
+				},
+				{
+					"high": 27.9,
+					"low": 20.9,
+					"precipitation": 25
+				},
+				{
+					"high": 28.4,
+					"low": 21.7,
+					"precipitation": 16
+				},
+				{
+					"high": 28.8,
+					"low": 22.6,
+					"precipitation": 16
+				},
+				{
+					"high": 29.6,
+					"low": 23.3,
+					"precipitation": 19
+				},
+				{
+					"high": 30.1,
+					"low": 23.8,
+					"precipitation": 12
+				},
+				{
+					"high": 30.7,
+					"low": 24.3,
+					"precipitation": 14
+				},
+				{
+					"high": 30.5,
+					"low": 23.9,
+					"precipitation": 14
+				},
+				{
+					"high": 30.1,
+					"low": 23.6,
+					"precipitation": 23
+				},
+				{
+					"high": 29.1,
+					"low": 22.4,
+					"precipitation": 21
+				},
+				{
+					"high": 27.9,
+					"low": 21.1,
+					"precipitation": 27
+				}
+			]
+		},
+		"Kahului": {
+			"wikipedia": "Kahului, Hawaii",
+			"lat": 20.898611,
+			"lon": -156.430556,
+			"climate": [
+				{
+					"high": 27.9,
+					"low": 17.6,
+					"precipitation": 61
+				},
+				{
+					"high": 27.9,
+					"low": 17.7,
+					"precipitation": 51
+				},
+				{
+					"high": 28.3,
+					"low": 18.4,
+					"precipitation": 67
+				},
+				{
+					"high": 29.2,
+					"low": 19.2,
+					"precipitation": 34
+				},
+				{
+					"high": 30.3,
+					"low": 19.8,
+					"precipitation": 18
+				},
+				{
+					"high": 31.3,
+					"low": 21.3,
+					"precipitation": 4.3
+				},
+				{
+					"high": 31.8,
+					"low": 22.1,
+					"precipitation": 13
+				},
+				{
+					"high": 32.2,
+					"low": 22.4,
+					"precipitation": 13
+				},
+				{
+					"high": 32.2,
+					"low": 21.8,
+					"precipitation": 11
+				},
+				{
+					"high": 31.5,
+					"low": 21.2,
+					"precipitation": 21
+				},
+				{
+					"high": 29.9,
+					"low": 20.2,
+					"precipitation": 46
+				},
+				{
+					"high": 28.5,
+					"low": 18.8,
+					"precipitation": 71
+				}
+			]
 		}
 	},
 	"snippets": [
@@ -136,5 +337,8 @@
 		"HNL",
 		"ITO",
 		"KOA"
-	]
+	],
+	"lat": 20.97979111,
+	"lon": -157.42500133250002,
+	"zoom": 5
 }

@@ -1,6 +1,6 @@
 {
 	"Afghanistan": {
-		"zoom": 7,
+		"zoom": 5,
 		"thumbnail": "/images/upload_wikimedia_org_wikipedia_commons_d_d6_Lake_Band-e-Amir.jpg",
 		"lat": 34,
 		"lon": 66,
@@ -22,11 +22,7 @@
 			"Kandahar",
 			"Kunduz",
 			"Mazar-i-Sharif",
-			"Bagram",
-			"Balkh",
-			"Khyber Pass",
-			"Panjshir Valley",
-			"Gardez"
+			"Bagram"
 		],
 		"wb": "Q889",
 		"neighbors": [
@@ -47,7 +43,7 @@
 		},
 		"snippets": 2,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Lake_Band-e-Amir.jpg",
-		"updated": "2026-12-28T00:49:27.761Z",
+		"updated": "2026-12-28T22:04:43.305Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -300,8 +296,7 @@
 			"Constantine, Algeria",
 			"Oran",
 			"Sétif",
-			"Timimoun",
-			"M'zab"
+			"Timimoun"
 		],
 		"wb": "Q262",
 		"neighbors": [
@@ -324,7 +319,7 @@
 		"snippets": 2,
 		"zoom": 4,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:ALGIERS_HARBOUR.jpg",
-		"updated": "2025-03-15T18:37:31.422Z",
+		"updated": "2026-12-28T22:07:55.475Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -545,11 +540,7 @@
 			"Huambo",
 			"Lobito",
 			"M'banza-Kongo",
-			"Menongue",
-			"Great Escarpment (Angola)",
-			"Mussulo Island",
-			"Malanje",
-			"Moçâmedes"
+			"Malanje"
 		],
 		"wb": "Q916",
 		"neighbors": [
@@ -569,7 +560,7 @@
 		"snippets": 4,
 		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Namibia_Ruacana_Falls.jpg",
-		"updated": "2026-12-28T00:49:27.768Z",
+		"updated": "2026-12-28T22:07:55.476Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -1284,9 +1275,7 @@
 			"Zell am See",
 			"Hallstatt",
 			"Vöcklabruck",
-			"Bad Aussee",
-			"Salzkammergut",
-			"Thermenland"
+			"Bad Aussee"
 		],
 		"wb": "Q40",
 		"neighbors": [
@@ -1310,7 +1299,7 @@
 		},
 		"snippets": 8,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:IMG_9037-Innsbruck.JPG",
-		"updated": "2025-03-15T18:42:10.267Z",
+		"updated": "2026-12-28T22:09:32.025Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -1423,15 +1412,7 @@
 			"Quba",
 			"Lahich",
 			"Qax",
-			"Shamakhi",
-			"Sumqayit",
-			"Sheki Region",
-			"Nabran",
-			"Göygöl",
-			"Naftalan",
-			"Baku Region",
-			"Nij, Azerbaijan",
-			"Shamkir (city)"
+			"Shamakhi"
 		],
 		"wb": "Q227",
 		"neighbors": [
@@ -1450,7 +1431,7 @@
 		},
 		"snippets": 3,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Sheki_-_Bergdorf_Kish.JPG",
-		"updated": "2026-12-28T00:49:27.772Z",
+		"updated": "2026-12-28T22:10:18.901Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -1553,18 +1534,7 @@
 			"Abacos",
 			"Andros (Bahamas)",
 			"Exuma",
-			"Mayaguana",
-			"Grand Bahama",
-			"Eleuthera",
-			"Long Island (Bahamas)",
-			"Cat Island",
-			"Berry Islands",
-			"San Salvador Island",
-			"Rum Cay",
-			"Inagua",
-			"Freeport (Bahamas)",
-			"Matthew Town",
-			"Alice Town"
+			"Mayaguana"
 		],
 		"wb": "Q778",
 		"neighbors": [
@@ -1584,7 +1554,7 @@
 		"snippets": 4,
 		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Junkanoo_Valleyboys_NewYrs_parade.jpg",
-		"updated": "2025-08-23T03:54:54.801Z",
+		"updated": "2026-12-28T02:54:58.332Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -1847,12 +1817,7 @@
 			"Rajshahi",
 			"Rangpur (Bangladesh)",
 			"Sylhet",
-			"Cox's Bazar",
-			"Jessore",
-			"Bagerhat",
-			"Somapura Mahavihara",
-			"Saint Martins Island",
-			"Sundarbans"
+			"Cox's Bazar"
 		],
 		"wb": "Q902",
 		"neighbors": [
@@ -1870,7 +1835,7 @@
 		"snippets": 0,
 		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Kamaruzzaman_Chattar_at_Rajshahi_Rail_Gate_07.jpg",
-		"updated": "2025-03-15T18:38:55.927Z",
+		"updated": "2026-12-28T22:10:50.547Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -2119,8 +2084,7 @@
 			"Nesvizh",
 			"Vitebsk",
 			"Minsk",
-			"Polotsk",
-			"Mir"
+			"Polotsk"
 		],
 		"wb": "Q184",
 		"neighbors": [
@@ -2141,7 +2105,7 @@
 		},
 		"snippets": 2,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Miensk_-_Plac_Niezale%C5%BEna%C5%9Bci.jpg",
-		"updated": "2026-12-28T00:49:27.774Z",
+		"updated": "2026-12-28T22:12:10.756Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -2298,14 +2262,7 @@
 			"Kraainem",
 			"Spa (Belgium)",
 			"Ypres",
-			"Poperinge",
-			"Namur",
-			"Tervuren",
-			"Grimbergen",
-			"Dinant",
-			"Pajottenland",
-			"Flemish Brabant",
-			"Luxembourg (Belgium)"
+			"Poperinge"
 		],
 		"wb": "Q31",
 		"neighbors": [
@@ -2327,7 +2284,7 @@
 		"snippets": 3,
 		"zoom": 6,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Notre-Dame_Anvers_7.JPG",
-		"updated": "2025-03-15T18:38:55.929Z",
+		"updated": "2026-12-28T02:55:30.418Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -2404,7 +2361,7 @@
 		]
 	},
 	"Belize": {
-		"zoom": 5,
+		"zoom": 7,
 		"seen": 32,
 		"thumbnail": "/images/upload_wikimedia_org_wikipedia_commons_thumb_9_99_Altunha_jpg_440px-Altunha.jpg",
 		"lat": 17.2,
@@ -2446,7 +2403,6 @@
 			"San Ignacio",
 			"Tobacco Caye",
 			"Stann Creek",
-			"Crooked Tree",
 			"Ambergris Caye",
 			"Caye Caulker",
 			"Placencia",
@@ -2467,7 +2423,7 @@
 		},
 		"snippets": 6,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Altunha.jpg",
-		"updated": "2025-03-15T18:41:02.584Z",
+		"updated": "2026-12-28T21:52:03.164Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -2557,12 +2513,7 @@
 			"Porto-Novo",
 			"Abomey",
 			"Cotonou",
-			"Parakou",
-			"Kétou",
-			"Malanville",
-			"Natitingou",
-			"Tanguiéta",
-			"Grand-Popo"
+			"Parakou"
 		],
 		"wb": "Q962",
 		"neighbors": [
@@ -2582,7 +2533,7 @@
 		"snippets": 0,
 		"zoom": 6,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Royal_Palaces_of_Abomey-133477.jpg",
-		"updated": "2026-12-28T00:49:27.776Z",
+		"updated": "2026-12-28T18:52:30.996Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -2683,7 +2634,6 @@
 			"Mongar",
 			"Paro",
 			"Punakha",
-			"Samdrup Jongkhar",
 			"Trashigang"
 		],
 		"wb": "Q917",
@@ -2700,7 +2650,7 @@
 		},
 		"snippets": 3,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Jakar_tshechu%2C_Ging_Tsholing_Cham_%2815844504202%29.jpg",
-		"updated": "2026-12-28T00:49:27.776Z",
+		"updated": "2026-12-28T22:15:44.655Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -2812,10 +2762,8 @@
 			"Salar de Uyuni",
 			"La Paz",
 			"Oruro",
-			"Quime",
 			"Sorata",
-			"Tarija",
-			"Tiwanaku"
+			"Tarija"
 		],
 		"wb": "Q750",
 		"neighbors": [
@@ -2839,7 +2787,7 @@
 		"snippets": 15,
 		"zoom": 4,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Vista_Posterior_de_la_Puerta_del_Sol.jpg",
-		"updated": "2026-12-28T00:49:27.778Z",
+		"updated": "2026-12-28T22:16:43.104Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -2942,9 +2890,7 @@
 			"Teslic",
 			"Bihać",
 			"Jajce",
-			"Zenica",
-			"Kozara",
-			"Međugorje"
+			"Zenica"
 		],
 		"wb": "Q225",
 		"neighbors": [
@@ -2965,7 +2911,7 @@
 		"snippets": 1,
 		"zoom": 6,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Travnik_Panorama_1.JPG",
-		"updated": "2025-03-15T18:39:14.637Z",
+		"updated": "2026-12-28T22:25:56.616Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -3069,11 +3015,7 @@
 			"Maun",
 			"Okavango Delta",
 			"Francistown",
-			"Ghanzi",
-			"Gweta",
-			"Kanye",
-			"Nata",
-			"Tsabong"
+			"Ghanzi"
 		],
 		"wb": "Q963",
 		"neighbors": [
@@ -3093,7 +3035,7 @@
 		"snippets": 2,
 		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Kalahari_PICT0036.JPG",
-		"updated": "2026-12-28T00:49:27.778Z",
+		"updated": "2026-12-28T23:51:11.234Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -3247,13 +3189,7 @@
 			"Belém",
 			"Natal",
 			"Santarém (Brazil)",
-			"São Luís",
-			"Ilha Grande",
-			"Lençóis Maranhenses",
-			"Cavalcante",
-			"Salinópolis",
-			"Alcântara",
-			"Tabatinga"
+			"São Luís"
 		],
 		"wb": "Q155",
 		"neighbors": [
@@ -3280,7 +3216,7 @@
 		"snippets": 23,
 		"zoom": 3,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Igua%C3%A7u_falls1_11-11-13.JPG",
-		"updated": "2026-12-28T00:49:27.779Z",
+		"updated": "2026-12-28T18:32:06.597Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -3357,7 +3293,7 @@
 		]
 	},
 	"Brunei": {
-		"zoom": 6,
+		"zoom": 8,
 		"seen": 26,
 		"thumbnail": "/images/AME’ASR_HASSANAL_BOLKIAN_MOSQUE_IN_BANDAR_SERI_BEGAWAN,_BRUNEI_jpg_440px-JAME’ASR_HASSANAL_BOLKIAN_MOSQUE_IN_BANDAR_SERI_BEGAWAN,_BRUNEI.jpg",
 		"lat": 4.48059,
@@ -3374,11 +3310,7 @@
 			}
 		],
 		"destinations": [
-			"Bandar Seri Begawan",
-			"Bangar",
-			"Kuala Belait",
-			"Seria",
-			"Tutong"
+			"Bandar Seri Begawan"
 		],
 		"blogs": [
 			422
@@ -3398,7 +3330,7 @@
 		},
 		"snippets": 1,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:JAME%E2%80%99ASR_HASSANAL_BOLKIAN_MOSQUE_IN_BANDAR_SERI_BEGAWAN%2C_BRUNEI.jpg",
-		"updated": "2025-03-16T01:16:52.375Z",
+		"updated": "2026-12-28T22:17:27.597Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -3475,7 +3407,7 @@
 		]
 	},
 	"Bulgaria": {
-		"zoom": 5,
+		"zoom": 6,
 		"seen": 61,
 		"seenL": 33,
 		"thumbnail": "/images/upload_wikimedia_org_wikipedia_commons_thumb_d_d2_Plovdiv_Bulgaria_jpg_440px-Plovdiv_Bulgaria.jpg",
@@ -3526,10 +3458,7 @@
 			"Plovdiv",
 			"Ruse",
 			"Varna",
-			"Veliko Tarnovo",
-			"Pleven",
-			"Sliven",
-			"Dragoman Marsh"
+			"Veliko Tarnovo"
 		],
 		"wb": "Q219",
 		"neighbors": [
@@ -3549,7 +3478,7 @@
 		},
 		"snippets": 8,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Plovdiv_Bulgaria.jpg",
-		"updated": "2026-12-28T00:49:27.780Z",
+		"updated": "2026-12-28T22:26:23.944Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -3639,11 +3568,7 @@
 		"destinations": [
 			"Ouagadougou",
 			"Banfora",
-			"Bobo-Dioulasso",
-			"Dédougou",
-			"Gaoua",
-			"Koudougou",
-			"Ouahigouya"
+			"Bobo-Dioulasso"
 		],
 		"wb": "Q965",
 		"neighbors": [
@@ -3664,7 +3589,7 @@
 		"snippets": 3,
 		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Arli_National_Park_Burkina_Faso.png",
-		"updated": "2026-12-28T00:49:27.781Z",
+		"updated": "2026-12-28T22:19:07.263Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -3752,8 +3677,6 @@
 		"links": [],
 		"destinations": [
 			"Bujumbura",
-			"Bururi",
-			"Cibitoke",
 			"Gitega",
 			"Muyinga"
 		],
@@ -3776,7 +3699,7 @@
 		"snippets": 1,
 		"zoom": 7,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Road_between_Burundi_Gitega_and_Bujumbura_-_Flickr_-_Dave_Proffer_%284%29.jpg",
-		"updated": "2026-12-28T00:49:27.781Z",
+		"updated": "2026-12-28T23:52:29.239Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -3874,12 +3797,7 @@
 			"Sihanoukville",
 			"Kampong Cham",
 			"Kampot",
-			"Koh Kong",
-			"Kampong Thom city",
-			"Kratie",
-			"Kep",
-			"Poipet",
-			"Kampong Thom"
+			"Kampong Thom city"
 		],
 		"wb": "Q424",
 		"neighbors": [
@@ -3897,7 +3815,7 @@
 		},
 		"snippets": 2,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:PreahTineahChanchhaya.JPG",
-		"updated": "2026-12-28T00:49:27.782Z",
+		"updated": "2026-12-28T22:19:55.208Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -3997,9 +3915,7 @@
 			"Bafoussam",
 			"Bamenda",
 			"Buea",
-			"Garoua",
-			"Ngoketunjia",
-			"Bafia"
+			"Garoua"
 		],
 		"wb": "Q1009",
 		"neighbors": [
@@ -4022,7 +3938,7 @@
 		"snippets": 4,
 		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Yaound%C3%A9_Cath%C3%A9drale.jpg",
-		"updated": "2026-12-28T00:49:27.782Z",
+		"updated": "2026-12-28T23:39:53.881Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -4226,18 +4142,8 @@
 			"Pictou",
 			"Edmonton",
 			"Quebec City",
-			"Algonquin Provincial Park",
-			"Halifax",
-			"Nova Scotia",
-			"Dartmouth (Nova Scotia)",
-			"Guysborough",
-			"Sydney (Nova Scotia)",
-			"Newfoundland and Labrador",
-			"Bruce Peninsula",
 			"Ontario",
-			"Clarenville",
-			"Churchill",
-			"Haines Junction"
+			"Churchill"
 		],
 		"wb": "Q16",
 		"neighbors": [
@@ -4255,7 +4161,7 @@
 		},
 		"snippets": 19,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:False_Creek_morning.jpg",
-		"updated": "2026-12-28T00:49:27.783Z",
+		"updated": "2026-12-28T22:24:25.146Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -4460,8 +4366,7 @@
 			"Bambari",
 			"Birao",
 			"Bouar",
-			"Kaga-Bandoro",
-			"Mbaiki"
+			"Kaga-Bandoro"
 		],
 		"wb": "Q929",
 		"neighbors": [
@@ -4484,7 +4389,7 @@
 		"snippets": 1,
 		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:The_Paddlers_%285229094366%29.jpg",
-		"updated": "2026-12-28T00:49:27.784Z",
+		"updated": "2026-12-28T23:40:21.664Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -4573,8 +4478,7 @@
 		"destinations": [
 			"Moundou",
 			"Abéché",
-			"Faya",
-			"N'Djamena"
+			"Faya"
 		],
 		"wb": "Q657",
 		"neighbors": [
@@ -4597,7 +4501,7 @@
 		"snippets": 0,
 		"zoom": 4,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Chadian_delegation.jpg",
-		"updated": "2025-03-15T18:47:53.891Z",
+		"updated": "2026-12-28T22:25:24.833Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -4717,13 +4621,7 @@
 			"Valdivia",
 			"Valparaíso",
 			"Chiloé Island",
-			"Viña del Mar",
-			"La Serena",
-			"Pichilemu",
-			"Robinson Crusoe Island",
-			"Villarrica",
-			"Northern Chile",
-			"Valle de la Luna"
+			"Viña del Mar"
 		],
 		"wb": "Q298",
 		"neighbors": [
@@ -4742,7 +4640,7 @@
 		"snippets": 11,
 		"zoom": 3,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Parinacota_volcano.jpg",
-		"updated": "2026-12-28T00:49:27.785Z",
+		"updated": "2026-12-28T02:54:20.777Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -5147,10 +5045,7 @@
 			"Islas del Rosario",
 			"Providencia",
 			"San Agustin",
-			"Popayán",
-			"Barranquilla",
-			"Ciudad Perdida",
-			"Leticia"
+			"Popayán"
 		],
 		"wb": "Q739",
 		"neighbors": [
@@ -5172,7 +5067,7 @@
 		"snippets": 4,
 		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Nevado_del_Ruiz_Valle_de_los_muertos.JPG",
-		"updated": "2026-12-28T00:49:27.792Z",
+		"updated": "2026-12-28T02:53:57.956Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -5259,15 +5154,9 @@
 		],
 		"links": [],
 		"destinations": [
-			"Grand Comore",
-			"Anjouan",
 			"Moroni (Comoros)",
-			"Moheli",
 			"Mayotte",
-			"France",
-			"Domoni",
 			"Fomboni",
-			"Nioumachoua",
 			"Mutsamudu"
 		],
 		"wb": "Q970",
@@ -5291,7 +5180,7 @@
 		"snippets": 0,
 		"zoom": 7,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Grande_Comore_Harbor_Bay_Photo_by_Sascha_Grabow.JPG",
-		"updated": "2025-03-16T01:23:20.215Z",
+		"updated": "2026-12-28T23:42:10.344Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -5385,11 +5274,7 @@
 			"Goma",
 			"Kisangani",
 			"Lubumbashi",
-			"Mbandaka",
-			"Bukavu",
-			"Kananga",
-			"Kindu",
-			"Matadi"
+			"Mbandaka"
 		],
 		"wb": "Q974",
 		"neighbors": [
@@ -5417,7 +5302,7 @@
 		"snippets": 5,
 		"zoom": 4,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Sunrise_near_Mossaka_%28Congo%29.JPG",
-		"updated": "2026-12-28T00:49:27.793Z",
+		"updated": "2026-12-28T02:49:02.056Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -5526,7 +5411,7 @@
 			"currency": "XAF"
 		},
 		"snippets": 7,
-		"zoom": 6,
+		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Alima_-_Congo.JPG",
 		"updated": "2026-12-28T01:22:31.518Z",
 		"climate": [
@@ -5740,10 +5625,7 @@
 			"Liberia (Costa Rica)",
 			"Quesada",
 			"Tortuguero",
-			"Cartago (Costa Rica)",
-			"Puerto Limón",
-			"La Fortuna",
-			"La Fortuna, San Carlos"
+			"Cartago (Costa Rica)"
 		],
 		"wb": "Q800",
 		"neighbors": [
@@ -5761,7 +5643,7 @@
 		"snippets": 10,
 		"zoom": 6,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Cartago%2C_costa_rica_-_panoramio.jpg",
-		"updated": "2026-12-28T00:49:27.795Z",
+		"updated": "2026-12-28T02:52:05.156Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -5852,10 +5734,7 @@
 			"Korhogo",
 			"Bouaké",
 			"Yamoussoukro",
-			"Grand-Bassam",
-			"Aboisso",
-			"Dabou",
-			"San-Pédro, Ivory Coast"
+			"Grand-Bassam"
 		],
 		"wb": "Q1008",
 		"neighbors": [
@@ -5875,7 +5754,7 @@
 		"snippets": 1,
 		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Rond-point_Libert%C3%A9_Adjam%C3%A9.jpg",
-		"updated": "2026-12-28T00:49:27.795Z",
+		"updated": "2026-12-28T02:49:49.023Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -6115,11 +5994,7 @@
 			"Cres",
 			"Hvar",
 			"Brač",
-			"Poreč",
-			"Krk",
-			"Solta",
-			"Makarska",
-			"Žumberak"
+			"Poreč"
 		],
 		"wb": "Q224",
 		"neighbors": [
@@ -6140,7 +6015,7 @@
 		"snippets": 9,
 		"zoom": 6,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Zut_srednji_kanal.jpg",
-		"updated": "2026-12-28T00:49:27.796Z",
+		"updated": "2026-12-28T02:51:36.034Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -6246,15 +6121,7 @@
 			"Santa Clara (Cuba)",
 			"Santiago de Cuba",
 			"Trinidad (Cuba)",
-			"Viñales",
-			"Baracoa",
-			"Matanzas",
-			"Pinar del Rio",
-			"Cayo Largo",
-			"Isla de la Juventud",
-			"Jardines del Rey",
-			"Maria la Gorda",
-			"Varadero"
+			"Viñales"
 		],
 		"wb": "Q241",
 		"neighbors": [
@@ -6273,7 +6140,7 @@
 		"snippets": 10,
 		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Statue_du_Che_%C3%A0_Santa_Clara%2C_Cuba.JPG",
-		"updated": "2025-06-01T18:07:44.747Z",
+		"updated": "2026-12-28T02:51:05.860Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -6419,10 +6286,7 @@
 			"Nicosia",
 			"Larnaca",
 			"Limassol",
-			"Paphos",
-			"Ayia Napa",
-			"Lefkara",
-			"Kyrenia"
+			"Paphos"
 		],
 		"wb": "Q229",
 		"neighbors": [
@@ -6441,7 +6305,7 @@
 		"snippets": 2,
 		"zoom": 6,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Cyprus_Ledra_Street_checkpoint_IMG_6675.JPG",
-		"updated": "2025-06-08T17:23:46.749Z",
+		"updated": "2026-12-28T02:47:37.658Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -6569,13 +6433,7 @@
 			"Ostrava",
 			"Pilsen",
 			"Karlštejn",
-			"Mariánské Lázně",
-			"Kutná Hora",
-			"Olomouc",
-			"Bohemian Paradise",
-			"Giant Mountains National Park",
-			"Nové Město na Moravě",
-			"Litomyšl"
+			"Mariánské Lázně"
 		],
 		"blogs": [
 			688,
@@ -6600,7 +6458,7 @@
 		},
 		"snippets": 16,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Karlovy_Vary_downtown_2..jpg",
-		"updated": "2025-07-04T05:29:24.236Z",
+		"updated": "2026-12-28T02:49:49.028Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -6884,9 +6742,7 @@
 		"destinations": [
 			"Djibouti City",
 			"Galafi",
-			"Obock",
-			"Tadjoura",
-			"Moucha Island"
+			"Obock"
 		],
 		"wb": "Q977",
 		"neighbors": [
@@ -6906,7 +6762,7 @@
 		"snippets": 0,
 		"zoom": 7,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Lake_Assal_3-Djibouti.jpg",
-		"updated": "2026-12-28T00:49:27.802Z",
+		"updated": "2026-12-28T02:48:26.613Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -6999,11 +6855,7 @@
 		],
 		"destinations": [
 			"Roseau",
-			"Portsmouth (Dominica)",
-			"Scott's Head",
-			"Calibishie",
-			"Marigot (Dominica)",
-			"Hampstead (Dominica)"
+			"Portsmouth (Dominica)"
 		],
 		"wb": "Q784",
 		"neighbors": [
@@ -7020,7 +6872,7 @@
 		"snippets": 1,
 		"zoom": 8,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Scotts_Head_Dominica.JPG",
-		"updated": "2025-03-16T01:38:56.627Z",
+		"updated": "2026-12-28T02:47:09.306Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -7126,21 +6978,7 @@
 			"Puerto Plata",
 			"Punta Cana",
 			"Santiago de los Caballeros",
-			"La Romana",
-			"Higüey",
-			"Juan Dolio",
-			"San Pedro de Macoris",
-			"Rio San Juan",
-			"Bayahibe",
-			"Bonao",
-			"Cabarete",
-			"Jarabacoa",
-			"Las Terrenas",
-			"Las Galeras",
-			"Miches",
-			"Playa Bonita",
-			"Sosúa",
-			"Samaná (town)"
+			"La Romana"
 		],
 		"wb": "Q786",
 		"neighbors": [
@@ -7158,7 +6996,7 @@
 		"snippets": 0,
 		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:SD-006.jpg",
-		"updated": "2025-03-16T01:41:36.638Z",
+		"updated": "2026-12-28T02:46:19.259Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -7355,25 +7193,7 @@
 			"Cuenca (Ecuador)",
 			"Guayaquil",
 			"Esmeraldas",
-			"Salinas (Ecuador)",
-			"Ambato",
-			"Ibarra",
-			"Loja",
-			"Otavalo",
-			"Riobamba",
-			"Baeza (Ecuador)",
-			"Canoa",
-			"Guamote",
-			"Guaranda",
-			"Mindo",
-			"Puerto López",
-			"Puyo",
-			"Tena",
-			"Vilcabamba",
-			"Cotopaxi",
-			"Nuevo Rocafuerte",
-			"Montañita",
-			"Puerto Francisco de Orellana"
+			"Salinas (Ecuador)"
 		],
 		"wb": "Q736",
 		"neighbors": [
@@ -7393,7 +7213,7 @@
 		"snippets": 4,
 		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:EC_Cotopaxi_NRouteISlope_2012.jpg",
-		"updated": "2026-12-28T00:49:27.803Z",
+		"updated": "2026-12-28T02:45:54.127Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -7532,13 +7352,7 @@
 			"Abu Simbel",
 			"Dahab",
 			"Siwa",
-			"Marsa Matruh",
-			"Karnak",
-			"El Qoseir",
-			"Memphis, Egypt",
-			"Saint Catherine, Egypt",
-			"Taba, Egypt",
-			"Sharm El Sheikh"
+			"Marsa Matruh"
 		],
 		"wb": "Q79",
 		"neighbors": [
@@ -7557,7 +7371,7 @@
 		"snippets": 7,
 		"zoom": 4,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Katharinenkloster_Sinai_BW_2.jpg",
-		"updated": "2025-06-08T17:33:03.852Z",
+		"updated": "2026-12-28T02:45:54.128Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -7674,13 +7488,7 @@
 		],
 		"destinations": [
 			"San Salvador",
-			"Santa Ana (El Salvador)",
-			"La Libertad",
-			"San Francisco Gotera",
-			"San Miguel (El Salvador)",
-			"Santa Tecla",
-			"Suchitoto",
-			"El Pital"
+			"Santa Ana (El Salvador)"
 		],
 		"wb": "Q792",
 		"neighbors": [
@@ -7698,7 +7506,7 @@
 		"snippets": 2,
 		"zoom": 7,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Sanandrezpyramid.jpg",
-		"updated": "2025-08-23T03:54:58.209Z",
+		"updated": "2026-12-28T02:44:57.731Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -7786,12 +7594,7 @@
 		"links": [],
 		"destinations": [
 			"Malabo",
-			"Bata",
-			"Acalayong",
-			"Evinayong",
-			"Mbini",
-			"Mongomo",
-			"Ebibeyin"
+			"Bata"
 		],
 		"wb": "Q983",
 		"neighbors": [
@@ -7811,7 +7614,7 @@
 		"snippets": 0,
 		"zoom": 6,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Santa_Isabel_Malabo_20131224_140204.jpg",
-		"updated": "2026-12-28T00:49:27.805Z",
+		"updated": "2026-12-28T02:44:57.731Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -7901,11 +7704,7 @@
 			"Asmara",
 			"Keren",
 			"Massawa",
-			"Nakfa",
-			"Teseney",
-			"Assab",
-			"Dahlak Archipelago",
-			"Debre Bizen"
+			"Nakfa"
 		],
 		"wb": "Q986",
 		"neighbors": [
@@ -7925,7 +7724,7 @@
 		"snippets": 1,
 		"zoom": 6,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Asmara_street.jpg",
-		"updated": "2025-07-04T05:22:10.040Z",
+		"updated": "2026-12-28T02:44:57.732Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -8208,11 +8007,7 @@
 		],
 		"destinations": [
 			"Mbabane",
-			"Manzini",
-			"Lobamba",
-			"Nhlangano",
-			"Siteki",
-			"Big Bend, Eswatini"
+			"Manzini"
 		],
 		"wb": "Q1050",
 		"neighbors": [
@@ -8231,7 +8026,7 @@
 		"snippets": 0,
 		"zoom": 7,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:De_kok_aan_het_werk%2C_maispuree_%28pap%29_op_het_menu_vanavond_%286336544806%29.jpg",
-		"updated": "2026-12-28T00:49:27.805Z",
+		"updated": "2026-12-28T02:44:57.732Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -8331,11 +8126,7 @@
 			"Gondar",
 			"Harar",
 			"Mekele",
-			"Danakil Depression",
-			"Adama",
-			"Lalibela",
-			"Sodere",
-			"Konso"
+			"Danakil Depression"
 		],
 		"wb": "Q115",
 		"neighbors": [
@@ -8356,7 +8147,7 @@
 		"snippets": 6,
 		"zoom": 4,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_national_d%27Ethiopie-Tr%C3%B4ne_de_Hail%C3%A9_S%C3%A9lassi%C3%A9.jpg",
-		"updated": "2026-12-28T00:49:27.806Z",
+		"updated": "2026-12-28T02:43:48.879Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -8447,10 +8238,7 @@
 			"Lautoka",
 			"Nadi",
 			"Taveuni",
-			"Nananu-i-Ra",
-			"Levuka",
-			"Nausori",
-			"Ovalau"
+			"Nananu-i-Ra"
 		],
 		"wb": "Q712",
 		"neighbors": [
@@ -8471,7 +8259,7 @@
 		"snippets": 4,
 		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Denarau_Island_in_Fiji%2C_2013.jpg",
-		"updated": "2025-07-04T05:22:07.328Z",
+		"updated": "2026-12-28T02:43:19.879Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -8655,9 +8443,7 @@
 			"Vaasa",
 			"Kilpisjärvi",
 			"Vyborg",
-			"Petrozavodsk",
-			"Rauma",
-			"Savonlinna"
+			"Petrozavodsk"
 		],
 		"wb": "Q33",
 		"neighbors": [
@@ -8678,7 +8464,7 @@
 		"snippets": 6,
 		"zoom": 4,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Koli_hill_view.jpg",
-		"updated": "2026-12-28T00:49:27.807Z",
+		"updated": "2026-12-28T22:30:13.347Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -8906,7 +8692,6 @@
 			"Strasbourg",
 			"Toulouse",
 			"French Riviera",
-			"Loire Valley",
 			"Saint-Tropez",
 			"Annecy",
 			"Rouen",
@@ -8917,20 +8702,7 @@
 			"Aix-en-Provence",
 			"Nîmes",
 			"Avignon",
-			"Alpes-Maritimes",
-			"Camargue",
-			"Disneyland Paris",
-			"Luberon",
-			"Èze",
-			"Bayeux",
-			"Cherbourg",
-			"Honfleur",
-			"Giverny",
-			"Centre-Val de Loire",
-			"Hauts-de-France",
-			"Pays de la Loire",
-			"Normandy",
-			"Réunion"
+			"Alpes-Maritimes"
 		],
 		"wb": "Q142",
 		"neighbors": [
@@ -8955,7 +8727,7 @@
 		},
 		"snippets": 18,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:SNCF_TGV_Duplex_Viaduc_de_Cize_-_Bolozon.jpg",
-		"updated": "2025-07-04T05:22:10.041Z",
+		"updated": "2026-12-28T22:30:36.054Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -9044,11 +8816,7 @@
 		],
 		"links": [],
 		"destinations": [
-			"Libreville",
-			"Franceville",
-			"Gamba",
-			"Mayumba",
-			"Port-Gentil"
+			"Libreville"
 		],
 		"wb": "Q1000",
 		"neighbors": [
@@ -9067,7 +8835,7 @@
 		"snippets": 0,
 		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Rainforest_Gabon.jpg",
-		"updated": "2026-12-28T00:49:27.809Z",
+		"updated": "2026-12-28T02:42:55.395Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -9159,20 +8927,7 @@
 			}
 		],
 		"destinations": [
-			"Banjul",
-			"Basse Santa Su",
-			"Bintang",
-			"Brikama",
-			"Brufut",
-			"Gunjur",
-			"Janjanbureh",
-			"Juffureh",
-			"Serekunda",
-			"Tanji",
-			"Yundum",
-			"Abuko Nature Reserve",
-			"Kunta Kinteh Island",
-			"Senegal"
+			"Banjul"
 		],
 		"wb": "Q1005",
 		"neighbors": [
@@ -9189,7 +8944,7 @@
 		"snippets": 0,
 		"zoom": 6,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Gambia_111_from_KG.jpg",
-		"updated": "2025-08-23T04:25:50.574Z",
+		"updated": "2026-12-28T02:42:12.125Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -9318,17 +9073,7 @@
 			"Gori",
 			"Kutaisi",
 			"Ochamchire",
-			"Stepantsminda",
-			"Mtskheta",
-			"Sighnaghi",
-			"Telavi",
-			"Northwestern Georgia",
-			"Bakuriani",
-			"Kakheti",
-			"Kazbegi",
-			"Pasanauri",
-			"Mazeri",
-			"Vardzia"
+			"Stepantsminda"
 		],
 		"wb": "Q230",
 		"neighbors": [
@@ -9349,7 +9094,7 @@
 		"snippets": 13,
 		"zoom": 6,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Rustaveli_National_Theater_in_Georgia_%28Europe%29%2C_built_19th_century_in_Rococo_style.jpg",
-		"updated": "2026-12-27T23:43:16.452Z",
+		"updated": "2026-12-28T02:40:54.578Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -9494,13 +9239,7 @@
 			"Stuttgart",
 			"Bayreuth",
 			"Leipzig",
-			"Memmingen",
-			"Baltic Sea Coast (Germany)",
-			"Bavarian Alps",
-			"East Frisian Islands",
-			"Bensheim",
-			"Schwetzingen",
-			"Lübeck"
+			"Memmingen"
 		],
 		"wb": "Q183",
 		"neighbors": [
@@ -9524,7 +9263,7 @@
 		},
 		"snippets": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:N%C3%BCrnberger_Burg_im_Herbst_2013.jpg",
-		"updated": "2025-07-04T05:23:55.726Z",
+		"updated": "2026-12-28T02:40:54.578Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -9628,11 +9367,7 @@
 			"Kumasi",
 			"Sunyani",
 			"Tamale",
-			"Tema",
-			"Obuasi",
-			"Sekondi-Takoradi",
-			"Boti Falls",
-			"Paga"
+			"Tema"
 		],
 		"wb": "Q117",
 		"neighbors": [
@@ -9650,7 +9385,7 @@
 		"snippets": 3,
 		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Ghana_footbridge1.jpg",
-		"updated": "2026-12-28T00:49:27.811Z",
+		"updated": "2026-12-28T02:41:14.665Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -9803,13 +9538,7 @@
 			"Santorini",
 			"Attica",
 			"Spetses",
-			"Alonissos",
-			"Chersonissos",
-			"Ithaca (Greece)",
-			"Meteora",
-			"Mount Athos",
-			"Hydra",
-			"Peloponnese"
+			"Alonissos"
 		],
 		"blogs": [
 			1019
@@ -9833,7 +9562,7 @@
 		"snippets": 17,
 		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Oia%2C_Santorini_island_%28Thira%29%2C_Greece.jpg",
-		"updated": "2025-07-04T05:24:33.808Z",
+		"updated": "2026-12-28T02:40:19.453Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -10091,15 +9820,7 @@
 			"Antigua Guatemala",
 			"Panajachel",
 			"Quetzaltenango",
-			"Tikal",
-			"Flores (Guatemala)",
-			"Melchor de Mencos",
-			"Puerto Barrios",
-			"Puerto San José",
-			"Sayaxché",
-			"Semuc Champey",
-			"Monterrico",
-			"Iximche"
+			"Tikal"
 		],
 		"wb": "Q774",
 		"neighbors": [
@@ -10118,7 +9839,7 @@
 		},
 		"snippets": 7,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Maja_Ruins_in_the_jungle_of_Tikal_-_panoramio_-_Frans-Banja_Mulder.jpg",
-		"updated": "2025-08-23T03:59:24.586Z",
+		"updated": "2026-12-28T02:39:36.590Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -10206,14 +9927,7 @@
 		"links": [],
 		"destinations": [
 			"Conakry",
-			"Kankan",
-			"Dalaba",
-			"Faranah",
-			"Forécariah",
-			"Kindia",
-			"Labé",
-			"Mamou",
-			"Loos Islands"
+			"Kankan"
 		],
 		"wb": "Q1006",
 		"neighbors": [
@@ -10233,7 +9947,7 @@
 		"snippets": 0,
 		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Fouta_Djallon_%2814582291826%29.jpg",
-		"updated": "2026-12-28T00:49:27.814Z",
+		"updated": "2026-12-28T02:39:08.863Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -10320,17 +10034,7 @@
 		],
 		"links": [],
 		"destinations": [
-			"Bissau",
-			"Bafatá",
-			"Bolama",
-			"Buba",
-			"Bubaque",
-			"Cacheu",
-			"Catió",
-			"Farim",
-			"Gabú",
-			"Bijagos Islands",
-			"Varela"
+			"Bissau"
 		],
 		"wb": "Q1007",
 		"neighbors": [
@@ -10348,7 +10052,7 @@
 		"snippets": 0,
 		"zoom": 6,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Paesaggio_savana_con_termitai_in_Guinea-Bissau.JPG",
-		"updated": "2025-07-04T05:29:35.768Z",
+		"updated": "2026-12-28T02:39:08.864Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -10437,12 +10141,7 @@
 		"destinations": [
 			"Georgetown (Guyana)",
 			"Mabaruma",
-			"Lethem",
-			"Bartica",
-			"New Amsterdam (Guyana)",
-			"Linden (Guyana)",
-			"Parika",
-			"Port Kaituma"
+			"Lethem"
 		],
 		"wb": "Q734",
 		"neighbors": [
@@ -10461,7 +10160,7 @@
 		"snippets": 5,
 		"zoom": 6,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Georgetown_street%2C_Guyana.jpg",
-		"updated": "2026-12-28T00:49:27.815Z",
+		"updated": "2026-12-28T02:38:34.306Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -10671,14 +10370,7 @@
 			"La Ceiba",
 			"Gracias",
 			"San Pedro Sula",
-			"Lake Yojoa",
-			"El Progreso",
-			"Comayagua",
-			"Puerto Cortes",
-			"Santa Rosa de Copán",
-			"Tela",
-			"Bay Islands",
-			"Copán Ruinas"
+			"Lake Yojoa"
 		],
 		"wb": "Q783",
 		"neighbors": [
@@ -10697,7 +10389,7 @@
 		"snippets": 4,
 		"zoom": 6,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Central_America_Tegucigalpa_urban_surroundings.JPG",
-		"updated": "2025-08-23T04:07:27.174Z",
+		"updated": "2026-12-28T02:38:06.408Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -10870,11 +10562,7 @@
 			"Miskolc",
 			"Nyíregyháza",
 			"Pécs",
-			"Szeged",
-			"Kecskemét",
-			"Székesfehérvár",
-			"Hortobágy",
-			"Aggtelek"
+			"Szeged"
 		],
 		"wb": "Q28",
 		"neighbors": [
@@ -10897,7 +10585,7 @@
 		"snippets": 5,
 		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Kurult%C3%A1j_-_V%C3%A1gta%2C_2014.08.09_%283%29.JPG",
-		"updated": "2025-08-23T04:07:27.174Z",
+		"updated": "2026-12-28T02:37:29.121Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -11233,19 +10921,7 @@
 			"Sikkim",
 			"Siliguri",
 			"Tirupati",
-			"Tiruchirappalli",
-			"Kolkata",
-			"Bodh Gaya",
-			"Hampi",
-			"Khajuraho",
-			"Konark",
-			"Khuldabad",
-			"Mapusa",
-			"Old Goa",
-			"Vasco da Gama",
-			"Shiroda",
-			"Mirik",
-			"Tirumala"
+			"Tiruchirappalli"
 		],
 		"wb": "Q668",
 		"neighbors": [
@@ -11266,7 +10942,7 @@
 		},
 		"snippets": 13,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Varanasikedarghat.JPG",
-		"updated": "2026-12-27T23:40:35.979Z",
+		"updated": "2026-12-28T02:36:57.447Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -11395,15 +11071,7 @@
 			"Medan",
 			"Surabaya",
 			"Yogyakarta",
-			"Bunaken",
-			"Jayapura",
-			"Kuta",
-			"Borobudur",
-			"Lombok",
-			"Tana Toraja",
-			"Bintan",
-			"Batam",
-			"Bali"
+			"Bunaken"
 		],
 		"wb": "Q252",
 		"neighbors": [
@@ -11428,7 +11096,7 @@
 		},
 		"snippets": 30,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:WayangKulit_Scene_Zoom.JPG",
-		"updated": "2026-12-27T23:43:16.455Z",
+		"updated": "2026-12-28T02:36:09.512Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -11557,14 +11225,7 @@
 			"Yazd",
 			"Mashhad",
 			"Hamadan",
-			"Zahedan",
-			"Alamut",
-			"Kish Island",
-			"Qeshm Island",
-			"Pasargad",
-			"Persepolis",
-			"Shush (Iran)",
-			"Qeshm"
+			"Zahedan"
 		],
 		"wb": "Q794",
 		"neighbors": [
@@ -11586,7 +11247,7 @@
 		},
 		"snippets": 2,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Yazd_panorama.jpg",
-		"updated": "2025-08-23T04:17:13.774Z",
+		"updated": "2026-12-28T02:34:48.331Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -11697,13 +11358,7 @@
 			"Mosul",
 			"Hatra",
 			"Dahuk",
-			"Sulemania",
-			"Fallujah",
-			"Assur",
-			"Babylon",
-			"Ctesiphon",
-			"Ur",
-			"Salman Pak"
+			"Sulemania"
 		],
 		"wb": "Q796",
 		"neighbors": [
@@ -11726,7 +11381,7 @@
 		"snippets": 0,
 		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Ruins_of_Ur_2.JPG",
-		"updated": "2025-08-23T04:17:13.774Z",
+		"updated": "2026-12-28T02:34:24.222Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -11927,21 +11582,7 @@
 			"Kilkenny",
 			"Letterkenny",
 			"Limerick",
-			"Sligo",
-			"Waterford",
-			"Killarney",
-			"Aran Islands",
-			"Cliffs of Moher",
-			"Connemara",
-			"County Donegal",
-			"Dingle Peninsula",
-			"Glendalough",
-			"Kinsale",
-			"Ring of Kerry",
-			"Skellig Michael",
-			"West Cork",
-			"County Cork",
-			"Burren"
+			"Waterford"
 		],
 		"wb": "Q27",
 		"neighbors": [
@@ -11959,7 +11600,7 @@
 		},
 		"snippets": 4,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Castle_Leap%2C_Birr%2C_Ireland.jpg",
-		"updated": "2025-08-23T04:17:13.775Z",
+		"updated": "2026-12-28T22:33:25.934Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -12288,17 +11929,10 @@
 			"Aegadian Islands",
 			"Segesta",
 			"Sciacca",
-			"Caltagirone",
-			"Militello in Val di Catania",
-			"Modica",
-			"Noto",
-			"Palazzolo Acreide",
-			"Scicli",
 			"Verona",
 			"Rimini",
 			"Pennabilli",
-			"Lake Garda",
-			"Sicily"
+			"Bari"
 		],
 		"wb": "Q38",
 		"neighbors": [
@@ -12321,7 +11955,7 @@
 		"snippets": 20,
 		"zoom": 4,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Vue_des_toits_depuis_la_Sainte-Trinit%C3%A9-des-Monts%2C_Rome%2C_Italy.jpg",
-		"updated": "2026-11-23T12:12:14.147Z",
+		"updated": "2026-12-28T18:46:04.268Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -12412,14 +12046,7 @@
 			"Kingston (Jamaica)",
 			"Montego Bay",
 			"Negril",
-			"Blue Mountains (Jamaica)",
-			"Portmore",
-			"Ocho Rios",
-			"Port Antonio",
-			"Morant Bay",
-			"Falmouth (Jamaica)",
-			"Port Maria",
-			"Great Goat Island"
+			"Blue Mountains (Jamaica)"
 		],
 		"wb": "Q766",
 		"neighbors": [
@@ -12438,7 +12065,7 @@
 		"snippets": 2,
 		"zoom": 6,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Sunny_lodge_walderston_jamaica.jpg",
-		"updated": "2025-08-23T04:25:50.585Z",
+		"updated": "2026-12-28T02:33:06.809Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -12586,9 +12213,7 @@
 			"Matsuyama",
 			"Ōkunoshima",
 			"Tottori",
-			"Miyajima",
-			"Shiretoko National Park",
-			"Yaeyama Islands"
+			"Naha"
 		],
 		"wb": "Q17",
 		"neighbors": [
@@ -12613,7 +12238,7 @@
 		"snippets": 23,
 		"zoom": 4,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Benzaitendo_Temple2.JPG",
-		"updated": "2025-08-23T04:07:27.185Z",
+		"updated": "2026-12-28T22:35:33.569Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -12712,14 +12337,7 @@
 			"Kerak",
 			"Madaba",
 			"Ajlun",
-			"Petra",
-			"Irbid",
-			"Zarqa",
-			"Azraq",
-			"Dana Nature Reserve",
-			"Umm Qais",
-			"Wadi Rum",
-			"Salt"
+			"Petra"
 		],
 		"wb": "Q810",
 		"neighbors": [
@@ -12739,7 +12357,7 @@
 		"snippets": 3,
 		"zoom": 6,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:As_Salt_Castle.JPG",
-		"updated": "2025-08-23T04:17:13.779Z",
+		"updated": "2026-12-28T02:32:09.000Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -12816,7 +12434,7 @@
 		]
 	},
 	"Kazakhstan": {
-		"zoom": 5,
+		"zoom": 3,
 		"thumbnail": "/images/upload_wikimedia_org_wikipedia_commons_thumb_c_c8_Kazakhstan_Altay_2_jpg_440px-Kazakhstan_Altay_2.jpg",
 		"lat": 48,
 		"lon": 68,
@@ -12850,10 +12468,7 @@
 			"Shymkent",
 			"Turkestan",
 			"Ust-Kamenogorsk",
-			"Baikonur",
-			"Aktobe",
-			"Aksu-Zhabagly",
-			"Talgar"
+			"Baikonur"
 		],
 		"wb": "Q232",
 		"neighbors": [
@@ -12873,7 +12488,7 @@
 		},
 		"snippets": 0,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Kazakhstan_Altay_2.jpg",
-		"updated": "2026-12-28T00:49:27.826Z",
+		"updated": "2026-12-28T02:31:43.258Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -13008,7 +12623,7 @@
 			]
 		},
 		"snippets": 5,
-		"zoom": 6,
+		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Mt_Kenya_landscape.jpg",
 		"updated": "2026-12-28T00:49:27.827Z",
 		"climate": [
@@ -13206,15 +12821,7 @@
 		],
 		"links": [],
 		"destinations": [
-			"Kuwait City",
-			"Jahra",
-			"Hawalli",
-			"Shuwaikh",
-			"Salmiya",
-			"Qatar",
-			"Bahrain",
-			"Iran",
-			"Oman"
+			"Kuwait City"
 		],
 		"wb": "Q817",
 		"neighbors": [
@@ -13231,9 +12838,9 @@
 			]
 		},
 		"snippets": 0,
-		"zoom": 8,
+		"zoom": 10,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Q8desert.jpg",
-		"updated": "2025-08-23T04:25:50.588Z",
+		"updated": "2026-12-28T02:31:20.429Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -13345,13 +12952,7 @@
 			"Karakol",
 			"Naryn",
 			"Osh",
-			"Talas",
-			"Balykchy",
-			"Jalal-Abad",
-			"Kochkor",
-			"Tokmok",
-			"Issyk Kul and the Tian Shan",
-			"Bishkek and the Northwest"
+			"Talas"
 		],
 		"wb": "Q813",
 		"neighbors": [
@@ -13370,7 +12971,7 @@
 		},
 		"snippets": 2,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Osh_-_Ak-Buura_river_%282%29_%2830507316675%29.jpg",
-		"updated": "2025-08-23T04:17:13.780Z",
+		"updated": "2026-12-28T02:30:50.043Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -13447,7 +13048,7 @@
 		]
 	},
 	"Laos": {
-		"zoom": 4,
+		"zoom": 5,
 		"seen": 15,
 		"thumbnail": "/images/upload_wikimedia_org_wikipedia_commons_d_de_WatSen.jpg",
 		"lat": 18.2,
@@ -13663,15 +13264,7 @@
 		"destinations": [
 			"Riga",
 			"Daugavpils",
-			"Liepāja",
-			"Sigulda",
-			"Cēsis",
-			"Jūrmala",
-			"Ventspils",
-			"Kuldīga",
-			"Madona",
-			"Riga region",
-			"Kurzeme"
+			"Liepāja"
 		],
 		"wb": "Q211",
 		"neighbors": [
@@ -13692,7 +13285,7 @@
 		},
 		"snippets": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Me%C5%BEs_2010.gada_28.august%C4%81%2C_Tomes_pagasts%2C_%C4%B6eguma_novads%2C_Latvia_-_panoramio.jpg",
-		"updated": "2025-08-23T04:07:27.188Z",
+		"updated": "2026-12-28T02:30:50.043Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -13785,13 +13378,7 @@
 			"Tripoli (Lebanon)",
 			"Zahle",
 			"Deir el Qamar",
-			"North Lebanon",
-			"Byblos",
-			"Jezzine",
-			"Jounieh",
-			"Tyre",
-			"Jeita",
-			"Kadisha Valley"
+			"North Lebanon"
 		],
 		"wb": "Q822",
 		"neighbors": [
@@ -13808,9 +13395,9 @@
 			]
 		},
 		"snippets": 2,
-		"zoom": 6,
+		"zoom": 7,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Baalbek-Bacchus.jpg",
-		"updated": "2025-08-23T04:07:27.189Z",
+		"updated": "2026-12-28T02:30:50.044Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -13902,20 +13489,7 @@
 			}
 		],
 		"destinations": [
-			"Maseru",
-			"Hlotse",
-			"Mafeteng",
-			"Mohale's Hoek",
-			"Mokhotlong",
-			"Qacha's Nek",
-			"Quthing",
-			"Teyateyaneng",
-			"Thaba-Tseka",
-			"Oxbow (Lesotho)",
-			"Morija",
-			"Semonkong",
-			"Thaba Bosiu",
-			"Ukhahlamba Drakensberg"
+			"Maseru"
 		],
 		"wb": "Q1013",
 		"neighbors": [
@@ -13933,7 +13507,7 @@
 		"snippets": 2,
 		"zoom": 7,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Lesotho_snow_-_panoramio.jpg",
-		"updated": "2026-12-27T23:43:16.459Z",
+		"updated": "2026-12-28T02:30:03.132Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -14026,9 +13600,7 @@
 		],
 		"destinations": [
 			"Monrovia",
-			"Robertsport",
-			"Harper",
-			"Lake Piso"
+			"Robertsport"
 		],
 		"wb": "Q1014",
 		"neighbors": [
@@ -14044,9 +13616,9 @@
 			]
 		},
 		"snippets": 0,
-		"zoom": 8,
+		"zoom": 6,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Downtown_Monrovia_3348917715_67a2002529.jpg",
-		"updated": "2026-12-28T00:49:27.829Z",
+		"updated": "2026-12-28T02:29:35.757Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -14140,13 +13712,7 @@
 			"Benghazi",
 			"Ghadamis",
 			"Misrata",
-			"Ghat (Libya)",
-			"Sabha",
-			"Shahhat",
-			"Surt",
-			"Tobruk",
-			"Zuwara",
-			"Gaberoun"
+			"Ghat (Libya)"
 		],
 		"wb": "Q1016",
 		"neighbors": [
@@ -14169,7 +13735,7 @@
 		"snippets": 4,
 		"zoom": 4,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Sabratha_-_Forumsgel%C3%A4nde_02.jpg",
-		"updated": "2025-08-23T04:07:27.196Z",
+		"updated": "2026-12-28T02:29:35.757Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -14256,16 +13822,7 @@
 		],
 		"links": [],
 		"destinations": [
-			"Vaduz",
-			"Schaan",
-			"Balzers",
-			"Malbun",
-			"Triesen",
-			"Triesenberg",
-			"Ruggell",
-			"Bendern",
-			"Nendeln",
-			"Schellenberg"
+			"Vaduz"
 		],
 		"wb": "Q347",
 		"neighbors": [
@@ -14282,9 +13839,9 @@
 			"currency": "CHF"
 		},
 		"snippets": 1,
-		"zoom": 8,
+		"zoom": 11,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Grenze_Liechtenstein%2C_Balzers.jpg",
-		"updated": "2025-08-23T04:07:27.196Z",
+		"updated": "2026-12-28T22:38:57.536Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -14423,14 +13980,7 @@
 			"Vilnius",
 			"Kaunas",
 			"Klaipėda",
-			"Šiauliai",
-			"Jonava",
-			"Panevėžys",
-			"Trakai",
-			"Curonian Spit",
-			"Kernavė",
-			"Žemaičių Kalvarija",
-			"Dzūkija"
+			"Šiauliai"
 		],
 		"wb": "Q37",
 		"neighbors": [
@@ -14449,7 +13999,7 @@
 		},
 		"snippets": 4,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Merkin%C4%97001.JPG",
-		"updated": "2026-12-28T00:49:27.830Z",
+		"updated": "2026-12-28T02:29:35.758Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -14577,17 +14127,7 @@
 			}
 		],
 		"destinations": [
-			"Luxembourg (city)",
-			"Clervaux",
-			"Diekirch",
-			"Echternach",
-			"Ettelbruck",
-			"Esch-sur-Alzette",
-			"Mondorf-les-Bains",
-			"Vianden",
-			"Esch-sur-Sûre",
-			"Schengen",
-			"Land of the Red Rocks"
+			"Luxembourg (city)"
 		],
 		"wb": "Q32",
 		"neighbors": [
@@ -14608,7 +14148,7 @@
 		"snippets": 2,
 		"zoom": 8,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Musee_Nationale_d%27Histoire_Militaire%2C_Diekirch_%285271045504%29.jpg",
-		"updated": "2025-08-23T04:07:27.197Z",
+		"updated": "2026-12-28T02:29:35.758Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -14832,15 +14372,7 @@
 		"destinations": [
 			"Antananarivo",
 			"Antsirabe",
-			"Nosy Be",
-			"Ambalavao",
-			"Ambositra",
-			"Fianarantsoa",
-			"Ihosy",
-			"Morondava",
-			"Taolagnaro",
-			"Toliara",
-			"Anakao"
+			"Nosy Be"
 		],
 		"wb": "Q1019",
 		"neighbors": [
@@ -14860,7 +14392,7 @@
 		"snippets": 5,
 		"zoom": 4,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Katta_csal%C3%A1d.jpg",
-		"updated": "2026-12-28T00:49:27.831Z",
+		"updated": "2026-12-28T02:27:57.044Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -14961,13 +14493,7 @@
 			"Blantyre",
 			"Karonga",
 			"Nkhata Bay",
-			"Zomba",
-			"Mangochi",
-			"Monkey Bay",
-			"Nkhotakota",
-			"Cape Maclear",
-			"Mua",
-			"Zomba Plateau"
+			"Zomba"
 		],
 		"wb": "Q1020",
 		"neighbors": [
@@ -14987,7 +14513,7 @@
 		"snippets": 2,
 		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Liwonde_NP_crocodiles.jpg",
-		"updated": "2026-12-28T00:49:27.831Z",
+		"updated": "2026-12-28T02:27:21.469Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -15264,12 +14790,7 @@
 			}
 		],
 		"destinations": [
-			"Malé",
-			"Kuredu",
-			"Mathiveri",
-			"Rasdhoo",
-			"Thoddoo",
-			"Ukulhas"
+			"Malé"
 		],
 		"wb": "Q826",
 		"neighbors": [
@@ -15287,7 +14808,7 @@
 		"snippets": 0,
 		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Male-total.jpg",
-		"updated": "2025-08-23T04:25:50.593Z",
+		"updated": "2026-12-28T02:26:54.549Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -15384,12 +14905,7 @@
 			"Kidal",
 			"Mopti",
 			"Timbuktu",
-			"Sikasso (city)",
-			"Kayes",
-			"Ségou",
-			"Sikasso",
-			"Adrar des Ifoghas",
-			"Djenné"
+			"Sikasso (city)"
 		],
 		"wb": "Q912",
 		"neighbors": [
@@ -15411,7 +14927,7 @@
 		"snippets": 0,
 		"zoom": 4,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Timbuktu_street_scene.jpg",
-		"updated": "2025-08-23T04:08:52.502Z",
+		"updated": "2026-12-28T02:26:54.549Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -15514,17 +15030,7 @@
 		"destinations": [
 			"Valletta",
 			"Victoria (Malta)",
-			"Malta Island",
-			"Cottonera",
-			"Marsaxlokk",
-			"Mdina",
-			"Mosta",
-			"Rabat (Malta)",
-			"St. Julian's",
-			"Sliema",
-			"Żejtun",
-			"Mellieħa",
-			"Golden Bay (Malta)"
+			"Malta Island"
 		],
 		"wb": "Q233",
 		"neighbors": [
@@ -15542,7 +15048,7 @@
 		"snippets": 3,
 		"zoom": 8,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Sudika_Golden_Bay.jpg",
-		"updated": "2025-08-23T04:25:50.594Z",
+		"updated": "2026-12-28T02:25:57.004Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -15743,8 +15249,7 @@
 			"Nouakchott",
 			"Atar",
 			"Chinguetti",
-			"Nouadhibou",
-			"Tichit"
+			"Nouadhibou"
 		],
 		"wb": "Q1025",
 		"neighbors": [
@@ -15766,7 +15271,7 @@
 		"snippets": 0,
 		"zoom": 4,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Mauritania_desert.jpg",
-		"updated": "2026-12-28T00:49:27.834Z",
+		"updated": "2026-12-28T22:40:08.980Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -15869,22 +15374,7 @@
 			"Port Louis",
 			"Vacoas-Phoenix",
 			"Rodrigues",
-			"Mahebourg",
-			"Beau Bassin-Rose Hill",
-			"Curepipe",
-			"Quatre Bornes",
-			"Blue Bay",
-			"Centre de Flacq",
-			"Chamarel",
-			"Grand Bay",
-			"Flic en Flac",
-			"Mahébourg",
-			"Pamplemousses",
-			"Souillac",
-			"Tamarin (Mauritius)",
-			"Triolet",
-			"Trou d'Eau Douce",
-			"Agaléga"
+			"Mahebourg"
 		],
 		"wb": "Q1027",
 		"neighbors": [
@@ -15904,7 +15394,7 @@
 		"snippets": 1,
 		"zoom": 8,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Chamarel_Falls_Mauritius_2.JPG",
-		"updated": "2025-08-23T04:25:50.594Z",
+		"updated": "2026-12-28T02:25:18.419Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -16247,14 +15737,7 @@
 			"Valladolid (Mexico)",
 			"Playa del Carmen",
 			"Cozumel",
-			"Mérida, Yucatán",
-			"Copper Canyon",
-			"Chiapas",
-			"Ek Balam",
-			"El Tajín",
-			"Palenque",
-			"Guatemala",
-			"United States"
+			"Mérida, Yucatán"
 		],
 		"wb": "Q96",
 		"neighbors": [
@@ -16272,7 +15755,7 @@
 		},
 		"snippets": 17,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Plaza_de_la_Constitucion_Ciudad_de_Mexico_City.jpg",
-		"updated": "2025-08-23T04:08:52.503Z",
+		"updated": "2026-12-28T02:25:37.323Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -16621,9 +16104,7 @@
 			}
 		],
 		"destinations": [
-			"Alpes-Maritimes",
-			"Monaco",
-			"Italy"
+			"Monaco"
 		],
 		"wb": "Q235",
 		"neighbors": [
@@ -16640,7 +16121,7 @@
 		"snippets": 0,
 		"zoom": 13,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Monaco_at_dusk.jpg",
-		"updated": "2025-08-23T04:25:50.597Z",
+		"updated": "2026-12-28T22:41:16.346Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -16848,12 +16329,7 @@
 			"Žabljak",
 			"Ulcinj",
 			"Bečići",
-			"Kotor",
-			"Nikšić",
-			"Tivat",
-			"Mount Ostrog",
-			"Perast",
-			"Sveti Stefan"
+			"Kotor"
 		],
 		"blogs": [
 			431,
@@ -16883,7 +16359,7 @@
 		"snippets": 15,
 		"zoom": 7,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Budva6.jpg",
-		"updated": "2026-12-28T00:49:27.840Z",
+		"updated": "2026-12-28T02:24:25.135Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -17018,11 +16494,7 @@
 			"Essaouira",
 			"Tinerhir",
 			"Tétouan",
-			"Moulay Idriss",
-			"Chefchaouen",
-			"Merzouga",
-			"M'Hamid",
-			"Volubilis"
+			"Moulay Idriss"
 		],
 		"wb": "Q1028",
 		"neighbors": [
@@ -17042,7 +16514,7 @@
 		"snippets": 9,
 		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Souk%2C_Marrakech_%282242326899%29.jpg",
-		"updated": "2025-08-23T04:25:50.600Z",
+		"updated": "2026-12-28T02:24:54.398Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -17140,12 +16612,7 @@
 			"Ilha de Mozambique",
 			"Inhambane",
 			"Nampula",
-			"Pemba",
-			"Cahora Bassa",
-			"Ponta d'Ouro",
-			"Quirimbas Islands",
-			"Tofo Beach",
-			"Vilanculos"
+			"Pemba"
 		],
 		"wb": "Q1029",
 		"neighbors": [
@@ -17168,7 +16635,7 @@
 		"snippets": 0,
 		"zoom": 6,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Fortaleza_de_S%C3%A3o_Sebasti%C3%A3o-01.jpg",
-		"updated": "2026-12-28T00:49:27.840Z",
+		"updated": "2026-12-28T02:23:52.092Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -17273,12 +16740,7 @@
 			"Mrauk U",
 			"Ngapali",
 			"Pyay",
-			"Pathein",
-			"Kawthaung",
-			"Twante",
-			"Kengtung",
-			"Kyaiktiyo",
-			"Ngwe Saung"
+			"Pathein"
 		],
 		"wb": "Q836",
 		"neighbors": [
@@ -17297,7 +16759,7 @@
 		},
 		"snippets": 12,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Bago%2C_Myanmar_%28Burma%29_-_panoramio_%2844%29.jpg",
-		"updated": "2025-08-23T04:08:52.513Z",
+		"updated": "2026-12-28T02:23:52.093Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -17614,20 +17076,11 @@
 			"Biratnagar",
 			"Janakpur",
 			"Namche Bazaar",
-			"Pokhara",
-			"Bhaktapur",
-			"Birgunj",
-			"Bharatpur (Nepal)",
-			"Nepalgunj",
-			"Patan",
-			"Daman (Nepal)",
-			"Khumbu",
-			"Nagarkot",
-			"Tangting",
-			"Pharping"
+			"Pokhara"
 		],
 		"wb": "Q837",
 		"neighbors": [
+			"China",
 			"India"
 		],
 		"commons": "Nepal",
@@ -17641,7 +17094,7 @@
 		"snippets": 10,
 		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Kathmandu_Valley.jpg",
-		"updated": "2026-12-28T00:49:27.917Z",
+		"updated": "2026-12-28T02:23:27.001Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -17796,16 +17249,7 @@
 			"Utrecht",
 			"Texel",
 			"Haarlem",
-			"Eindhoven",
-			"Delft",
-			"Leiden",
-			"Efteling",
-			"Lisse",
-			"Kinderdijk",
-			"South Limburg",
-			"Zaanse Schans",
-			"Zaanstreek-Waterland",
-			"Noordoostpolder"
+			"Eindhoven"
 		],
 		"wb": "Q55",
 		"neighbors": [
@@ -17826,7 +17270,7 @@
 		"snippets": 6,
 		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Kinderdijk11.JPG",
-		"updated": "2025-08-23T04:25:50.602Z",
+		"updated": "2026-12-28T02:23:07.044Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -18006,9 +17450,7 @@
 			"Queenstown (New Zealand)",
 			"Rotorua",
 			"Milford Sound",
-			"Taupō",
-			"Coromandel Peninsula",
-			"Marlborough (New Zealand)"
+			"Taupō"
 		],
 		"wb": "Q664",
 		"neighbors": [
@@ -18027,7 +17469,7 @@
 		},
 		"snippets": 9,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:WellingtonPanorama.jpg",
-		"updated": "2026-12-28T00:49:27.844Z",
+		"updated": "2026-12-28T02:23:07.044Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -18132,10 +17574,7 @@
 		"destinations": [
 			"Managua",
 			"Bluefields",
-			"San Juan del Sur",
-			"León (Nicaragua)",
-			"Solentiname Islands",
-			"Esteli"
+			"San Juan del Sur"
 		],
 		"wb": "Q811",
 		"neighbors": [
@@ -18154,7 +17593,7 @@
 		"snippets": 4,
 		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Col_Universitaria%2C_Le%C3%B3n%2C_Nicaragua_-_panoramio_-_Juan_Jos%C3%A9_Mendoza_%285%29.jpg",
-		"updated": "2026-12-28T01:36:07.245Z",
+		"updated": "2026-12-28T02:33:59.875Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -18368,11 +17807,7 @@
 			"Benin City",
 			"Kano",
 			"Lagos",
-			"Osogbo",
-			"Calabar",
-			"Enugu",
-			"Ibadan",
-			"Port Harcourt"
+			"Osogbo"
 		],
 		"wb": "Q1033",
 		"neighbors": [
@@ -18393,7 +17828,7 @@
 		"snippets": 0,
 		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Pitakwa.jpg",
-		"updated": "2026-12-28T00:49:27.845Z",
+		"updated": "2026-12-28T02:23:07.045Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -18493,7 +17928,6 @@
 			"Chongjin",
 			"Hamhung",
 			"Kaesong",
-			"Nampho",
 			"Rason",
 			"Sinuiju",
 			"Wonsan",
@@ -18515,7 +17949,7 @@
 		"snippets": 1,
 		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Party_Foundation_Monument_%2810875731074%29.jpg",
-		"updated": "2025-08-23T04:17:13.796Z",
+		"updated": "2026-12-28T22:45:07.450Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -18803,11 +18237,7 @@
 			"Sohar",
 			"Sur",
 			"Masirah Island",
-			"Buraimi",
-			"Ibra",
-			"Hajar Mountains",
-			"Madha",
-			"Musandam Peninsula"
+			"Ibra"
 		],
 		"wb": "Q842",
 		"neighbors": [
@@ -18826,7 +18256,7 @@
 		"snippets": 8,
 		"zoom": 5,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Land_of_Frankincense-118844.jpg",
-		"updated": "2025-08-23T04:25:50.605Z",
+		"updated": "2026-12-28T02:23:07.046Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -19900,24 +19330,7 @@
 			"Dumaguete",
 			"Angeles",
 			"Quezon City",
-			"Manila",
-			"Calabarzon",
-			"Carmen (Bohol)",
-			"Anda",
-			"Oslob",
-			"Loboc",
-			"Taal",
-			"Leyte",
-			"Navotas",
-			"Camarines Sur",
-			"Masbate",
-			"Camiguin",
-			"Antipolo",
-			"Bataan",
-			"Palawan",
-			"Siquijor",
-			"Caloocan",
-			"Bohol"
+			"Manila"
 		],
 		"wb": "Q928",
 		"neighbors": [
@@ -19937,7 +19350,7 @@
 		},
 		"snippets": 21,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Island_lagoon_in_Bacuit_Bay%2C_El_Nido%2C_Palawan%2C_Philippines.jpg",
-		"updated": "2026-12-28T01:25:40.410Z",
+		"updated": "2026-12-28T02:23:07.059Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -21025,8 +20438,7 @@
 		],
 		"destinations": [
 			"Basseterre",
-			"Cayon",
-			"Gingerland"
+			"Cayon"
 		],
 		"wb": "Q763",
 		"neighbors": [
@@ -21045,7 +20457,7 @@
 		"snippets": 0,
 		"zoom": 8,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Saint_Kitts_02.jpg",
-		"updated": "2026-12-28T01:23:37.359Z",
+		"updated": "2026-12-28T22:48:36.847Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -21463,7 +20875,6 @@
 		],
 		"links": [],
 		"destinations": [
-			"Rimini",
 			"San Marino"
 		],
 		"citylike": "1",
@@ -21482,7 +20893,7 @@
 		"snippets": 0,
 		"zoom": 11,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:City_Gate_San_Marino.jpg",
-		"updated": "2025-08-23T04:17:13.804Z",
+		"updated": "2026-12-28T22:49:04.122Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -22096,12 +21507,12 @@
 			}
 		],
 		"destinations": [
-			"Victoria (Seychelles)",
-			"Beau Vallon",
-			"Comoros"
+			"Victoria (Seychelles)"
 		],
 		"wb": "Q1042",
 		"neighbors": [
+			"Comoros",
+			"Mozambique",
 			"Madagascar"
 		],
 		"commons": "Seychelles",
@@ -22117,7 +21528,7 @@
 		"snippets": 0,
 		"zoom": 6,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:LA_DIGUE%2C_SEYCHELLES%2C_2015_-_panoramio_%2824%29.jpg",
-		"updated": "2025-08-23T04:25:50.615Z",
+		"updated": "2026-12-28T22:49:39.785Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -23563,7 +22974,6 @@
 			"Seville",
 			"Valencia",
 			"Zaragoza",
-			"Galicia",
 			"Gran Canaria",
 			"Ibiza",
 			"Mallorca",
@@ -23594,9 +23004,9 @@
 			]
 		},
 		"snippets": 10,
-		"zoom": 4,
+		"zoom": 3,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Alc%C3%A1zar_de_Segovia%2C_situado_en_la_Ciudad_vieja_de_Segovia._Patrimonio_Mundial_por_la_UNESCO.jpg",
-		"updated": "2025-08-23T04:25:50.619Z",
+		"updated": "2026-12-28T22:52:20.703Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -25665,8 +25075,7 @@
 		],
 		"links": [],
 		"destinations": [
-			"Funafuti",
-			"Fongafale"
+			"Funafuti"
 		],
 		"citylike": "1",
 		"wb": "Q672",
@@ -25690,7 +25099,7 @@
 		"snippets": 0,
 		"zoom": 8,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Funafuti_Plage_w.jpg",
-		"updated": "2025-08-23T04:17:13.816Z",
+		"updated": "2026-12-28T22:55:37.462Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -26212,16 +25621,9 @@
 		],
 		"destinations": [
 			"Skye",
-			"Poole",
-			"Royal Tunbridge Wells",
-			"Harrogate",
-			"Hampshire",
-			"Tristan da Cunha",
-			"Rochester (England)",
+			"York",
 			"Inverness",
 			"Lewes",
-			"Maidstone",
-			"Kingston upon Hull",
 			"Dover (England)",
 			"Canterbury (England)",
 			"Bath",
@@ -26256,7 +25658,7 @@
 		},
 		"snippets": 15,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Edinburgh._View_from_Calton_Hill.jpg",
-		"updated": "2025-08-23T04:25:50.638Z",
+		"updated": "2026-12-28T22:57:14.060Z",
 		"climate": [
 			{
 				"heading": "Jan",

@@ -2,7 +2,6 @@
 	"seenL": 0,
 	"seen": 0,
 	"places": {
-		"Wilmington": {},
 		"Wilmington (Delaware)": {
 			"climate": [
 				{
@@ -65,10 +64,81 @@
 					"low": -1.1,
 					"high": 7.8
 				}
-			]
+			],
+			"lat": 39.745871,
+			"lon": -75.549114
 		},
-		"Magnolia (Delaware)": {}
+		"Magnolia (Delaware)": {
+			"wikipedia": "Magnolia, Delaware",
+			"climate": [
+				{
+					"precipitation": 86.4,
+					"low": -2.8,
+					"high": 6.1
+				},
+				{
+					"precipitation": 81.3,
+					"low": -1.7,
+					"high": 8.3
+				},
+				{
+					"precipitation": 109.2,
+					"low": 2.2,
+					"high": 12.8
+				},
+				{
+					"precipitation": 99.1,
+					"low": 6.7,
+					"high": 18.9
+				},
+				{
+					"precipitation": 109.2,
+					"low": 12.2,
+					"high": 23.9
+				},
+				{
+					"precipitation": 101.6,
+					"low": 17.2,
+					"high": 28.3
+				},
+				{
+					"precipitation": 104.1,
+					"low": 20.6,
+					"high": 30.6
+				},
+				{
+					"precipitation": 111.8,
+					"low": 19.4,
+					"high": 29.4
+				},
+				{
+					"precipitation": 104.1,
+					"low": 15.6,
+					"high": 26.1
+				},
+				{
+					"precipitation": 86.4,
+					"low": 9.4,
+					"high": 20.6
+				},
+				{
+					"precipitation": 88.9,
+					"low": 4.4,
+					"high": 15
+				},
+				{
+					"precipitation": 94,
+					"low": -0.6,
+					"high": 8.3
+				}
+			],
+			"lat": 39.07,
+			"lon": -75.4864
+		}
 	},
 	"snippets": [],
-	"note": "n/a"
+	"note": "n/a",
+	"zoom": 7,
+	"lat": 39.4079355,
+	"lon": -75.517757
 }

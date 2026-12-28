@@ -1,5 +1,9 @@
 Beijing
 Tianjin
-Hebei
-Shanxi
-Inner Mongolia
+Chengde
+Zhangjiakou
+Qinhuangdao
+Datong
+Pingyao
+Chifeng
+Hohhot

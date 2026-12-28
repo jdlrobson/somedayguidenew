@@ -2,7 +2,73 @@
 	"seenL": 0,
 	"seen": 0,
 	"places": {
-		"Sioux Falls": {},
+		"Sioux Falls": {
+			"wikipedia": "Sioux Falls, South Dakota",
+			"climate": [
+				{
+					"high": -2.7,
+					"low": -13.1,
+					"precipitation": 15
+				},
+				{
+					"high": 0,
+					"low": -10.8,
+					"precipitation": 21
+				},
+				{
+					"high": 7.2,
+					"low": -4.3,
+					"precipitation": 41
+				},
+				{
+					"high": 15,
+					"low": 1.9,
+					"precipitation": 76
+				},
+				{
+					"high": 21.6,
+					"low": 8.6,
+					"precipitation": 98
+				},
+				{
+					"high": 27.2,
+					"low": 14.9,
+					"precipitation": 107
+				},
+				{
+					"high": 29.6,
+					"low": 17.4,
+					"precipitation": 83
+				},
+				{
+					"high": 28.2,
+					"low": 16.2,
+					"precipitation": 85
+				},
+				{
+					"high": 24.2,
+					"low": 11.1,
+					"precipitation": 69
+				},
+				{
+					"high": 16.2,
+					"low": 3.4,
+					"precipitation": 60
+				},
+				{
+					"high": 7.2,
+					"low": -4.2,
+					"precipitation": 31
+				},
+				{
+					"high": -0.2,
+					"low": -10.3,
+					"precipitation": 21
+				}
+			],
+			"lat": 43.581944,
+			"lon": -96.741944
+		},
 		"Deadwood": {
 			"climate": [
 				{
@@ -65,9 +131,14 @@
 					"low": 3.3,
 					"high": -9.4
 				}
-			]
+			],
+			"lat": 44.3758,
+			"lon": -103.729
 		}
 	},
 	"snippets": [],
-	"note": "n/a"
+	"note": "n/a",
+	"zoom": 5,
+	"lat": 43.978871999999996,
+	"lon": -100.235472
 }

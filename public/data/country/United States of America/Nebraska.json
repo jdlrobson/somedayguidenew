@@ -2,7 +2,73 @@
 	"seenL": 0,
 	"seen": 0,
 	"places": {
-		"Norfolk": {},
+		"Norfolk": {
+			"wikipedia": "Norfolk, Nebraska",
+			"climate": [
+				{
+					"high": 0.4,
+					"low": -11.2,
+					"precipitation": 15
+				},
+				{
+					"high": 2.8,
+					"low": -9.1,
+					"precipitation": 20
+				},
+				{
+					"high": 9.8,
+					"low": -3.3,
+					"precipitation": 37
+				},
+				{
+					"high": 16.3,
+					"low": 2.5,
+					"precipitation": 69
+				},
+				{
+					"high": 22.3,
+					"low": 8.9,
+					"precipitation": 102
+				},
+				{
+					"high": 27.9,
+					"low": 14.8,
+					"precipitation": 111
+				},
+				{
+					"high": 30.2,
+					"low": 17.3,
+					"precipitation": 76
+				},
+				{
+					"high": 28.9,
+					"low": 16,
+					"precipitation": 89
+				},
+				{
+					"high": 25.2,
+					"low": 10.7,
+					"precipitation": 60
+				},
+				{
+					"high": 17.6,
+					"low": 3.4,
+					"precipitation": 55
+				},
+				{
+					"high": 9.1,
+					"low": -3.8,
+					"precipitation": 31
+				},
+				{
+					"high": 2.1,
+					"low": -9.1,
+					"precipitation": 21
+				}
+			],
+			"lat": 42.02806,
+			"lon": -97.42917
+		},
 		"Omaha": {
 			"climate": [
 				{
@@ -65,12 +131,17 @@
 					"low": -6.7,
 					"high": 3.3
 				}
-			]
+			],
+			"lat": 41.25741,
+			"lon": -95.92945
 		}
 	},
 	"snippets": [],
 	"note": "n/a",
 	"airports": [
 		"OMA"
-	]
+	],
+	"zoom": 5,
+	"lat": 41.642735,
+	"lon": -96.67931
 }

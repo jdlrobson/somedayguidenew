@@ -3,7 +3,3 @@ Goma
 Kisangani
 Lubumbashi
 Mbandaka
-Bukavu
-Kananga
-Kindu
-Matadi

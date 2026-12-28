@@ -2,7 +2,6 @@
 	"seenL": 0,
 	"seen": 0,
 	"places": {
-		"Arlington (Virginia)": {},
 		"Richmond": {
 			"climate": [
 				{
@@ -65,7 +64,9 @@
 					"low": 0,
 					"high": 11.1
 				}
-			]
+			],
+			"lat": 37.54522,
+			"lon": -77.43669
 		}
 	},
 	"snippets": [],
@@ -75,5 +76,8 @@
 		"ORF",
 		"PHF",
 		"RIC"
-	]
+	],
+	"zoom": 7,
+	"lat": 37.54522,
+	"lon": -77.43669
 }

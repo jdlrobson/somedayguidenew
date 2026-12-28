@@ -24,58 +24,70 @@
 	],
 	"places": {
 		"Soroca": {
+			"lat": 48.16666667,
+			"lon": 28.3,
 			"climate": [
 				{
-					"heading": "Jan",
-					"precipitation": 35
+					"precipitation": 0,
+					"low": -5,
+					"high": 1
 				},
 				{
-					"heading": "Feb",
-					"precipitation": 36
+					"precipitation": 0,
+					"low": -4,
+					"high": 3
 				},
 				{
-					"heading": "Mar",
-					"precipitation": 31
+					"precipitation": 0,
+					"low": 0,
+					"high": 9
 				},
 				{
-					"heading": "Apr",
-					"precipitation": 49
+					"precipitation": 0,
+					"low": 6,
+					"high": 17
 				},
 				{
-					"heading": "May",
-					"precipitation": 65
+					"precipitation": 0,
+					"low": 11,
+					"high": 23
 				},
 				{
-					"heading": "Jun",
-					"precipitation": 93
+					"precipitation": 0,
+					"low": 15,
+					"high": 26
 				},
 				{
-					"heading": "Jul",
-					"precipitation": 90
+					"precipitation": 0,
+					"low": 16,
+					"high": 28
 				},
 				{
-					"heading": "Aug",
-					"precipitation": 58
+					"precipitation": 0,
+					"low": 16,
+					"high": 28
 				},
 				{
-					"heading": "Sep",
-					"precipitation": 48
+					"precipitation": 0,
+					"low": 11,
+					"high": 22
 				},
 				{
-					"heading": "Oct",
-					"precipitation": 31
+					"precipitation": 0,
+					"low": 6,
+					"high": 15
 				},
 				{
-					"heading": "Nov",
-					"precipitation": 38
+					"precipitation": 0,
+					"low": 2,
+					"high": 8
 				},
 				{
-					"heading": "Dec",
-					"precipitation": 39
+					"precipitation": 0,
+					"low": -3,
+					"high": 2
 				}
-			],
-			"lat": 48.16666667,
-			"lon": 28.3
+			]
 		},
 		"Ungheni": {
 			"climate": [

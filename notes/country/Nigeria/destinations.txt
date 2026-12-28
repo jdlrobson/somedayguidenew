@@ -3,7 +3,3 @@ Benin City
 Kano
 Lagos
 Osogbo
-Calabar
-Enugu
-Ibadan
-Port Harcourt

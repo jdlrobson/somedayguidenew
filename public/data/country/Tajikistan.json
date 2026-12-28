@@ -159,58 +159,70 @@
 			"lon": 69.63333333
 		},
 		"Panjakent": {
+			"lat": 39.5,
+			"lon": 67.61666667,
 			"climate": [
 				{
-					"heading": "Jan",
-					"precipitation": 53
+					"high": 5.6,
+					"low": -4.8,
+					"precipitation": 38.1
 				},
 				{
-					"heading": "Feb",
-					"precipitation": 53.2
+					"high": 7.3,
+					"low": -3.3,
+					"precipitation": 36.9
 				},
 				{
-					"heading": "Mar",
-					"precipitation": 85
+					"high": 12.5,
+					"low": 2,
+					"precipitation": 61.6
 				},
 				{
-					"heading": "Apr",
-					"precipitation": 94
+					"high": 19.4,
+					"low": 7.5,
+					"precipitation": 73.1
 				},
 				{
-					"heading": "May",
-					"precipitation": 62.6
+					"high": 24.5,
+					"low": 11.6,
+					"precipitation": 44.4
 				},
 				{
-					"heading": "Jun",
-					"precipitation": 11.1
+					"high": 30.6,
+					"low": 15.6,
+					"precipitation": 5.5
 				},
 				{
-					"heading": "Jul",
-					"precipitation": 6
+					"high": 32.8,
+					"low": 17.3,
+					"precipitation": 7.4
 				},
 				{
-					"heading": "Aug",
-					"precipitation": 2.6
+					"high": 31.3,
+					"low": 15.3,
+					"precipitation": 2.7
 				},
 				{
-					"heading": "Sep",
-					"precipitation": 4.6
+					"high": 26.7,
+					"low": 10.9,
+					"precipitation": 6.6
 				},
 				{
-					"heading": "Oct",
-					"precipitation": 31.8
+					"high": 19.9,
+					"low": 6.1,
+					"precipitation": 26.8
 				},
 				{
-					"heading": "Nov",
-					"precipitation": 33.9
+					"high": 14,
+					"low": 1.9,
+					"precipitation": 25
 				},
 				{
-					"heading": "Dec",
-					"precipitation": 48.7
+					"high": 8.7,
+					"low": -1.8,
+					"precipitation": 36.8
 				}
-			],
-			"lat": 39.5,
-			"lon": 67.61666667
+			]
 		}
 	}
 }

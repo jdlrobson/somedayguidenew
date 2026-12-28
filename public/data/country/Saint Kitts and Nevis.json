@@ -81,9 +81,9 @@
 			"lon": -62.7333
 		},
 		"Cayon": {
+			"climate": false,
 			"lat": 17.35,
 			"lon": -62.73333333
-		},
-		"Gingerland": {}
+		}
 	}
 }

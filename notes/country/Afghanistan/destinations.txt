@@ -7,7 +7,3 @@ Kandahar
 Kunduz
 Mazar-i-Sharif
 Bagram
-Balkh
-Khyber Pass
-Panjshir Valley
-Gardez

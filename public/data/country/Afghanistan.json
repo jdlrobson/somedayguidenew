@@ -648,23 +648,69 @@
 		},
 		"Bagram": {
 			"lat": 34.9667,
-			"lon": 69.2928
-		},
-		"Balkh": {
-			"lat": 36.75805556,
-			"lon": 66.89888889
-		},
-		"Khyber Pass": {
-			"lat": 34.11,
-			"lon": 71.11166667
-		},
-		"Panjshir Valley": {
-			"lat": 35.267,
-			"lon": 69.467
-		},
-		"Gardez": {
-			"lat": 33.6,
-			"lon": 69.21694444
+			"lon": 69.2928,
+			"climate": [
+				{
+					"high": 3.5,
+					"low": -8.5,
+					"precipitation": 50
+				},
+				{
+					"high": 4.1,
+					"low": -6.7,
+					"precipitation": 72
+				},
+				{
+					"high": 11.1,
+					"low": -1.5,
+					"precipitation": 73
+				},
+				{
+					"high": 18.2,
+					"low": 4.4,
+					"precipitation": 51
+				},
+				{
+					"high": 24.6,
+					"low": 10.1,
+					"precipitation": 23
+				},
+				{
+					"high": 29.6,
+					"low": 15,
+					"precipitation": 6
+				},
+				{
+					"high": 32.6,
+					"low": 18.3,
+					"precipitation": 2
+				},
+				{
+					"high": 31.8,
+					"low": 17.6,
+					"precipitation": 1
+				},
+				{
+					"high": 27.6,
+					"low": 13.7,
+					"precipitation": 3
+				},
+				{
+					"high": 21,
+					"low": 7.7,
+					"precipitation": 9
+				},
+				{
+					"high": 12.9,
+					"low": -0.4,
+					"precipitation": 20
+				},
+				{
+					"high": 7.2,
+					"low": -5.6,
+					"precipitation": 29
+				}
+			]
 		}
 	}
 }

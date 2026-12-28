@@ -76,7 +76,9 @@
 					"low": 23,
 					"precipitation": 74
 				}
-			]
+			],
+			"lat": 17.633333,
+			"lon": -61.833333
 		},
 		"Saint John's": {
 			"climate": [
@@ -152,7 +154,9 @@
 					"low": 23,
 					"precipitation": 81.3
 				}
-			]
+			],
+			"lat": 17.136667,
+			"lon": -61.793056
 		}
 	}
 }

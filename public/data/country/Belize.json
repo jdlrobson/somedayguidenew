@@ -755,23 +755,23 @@
 			"lat": 16.8667,
 			"lon": -88.2167
 		},
-		"Crooked Tree": {
-			"lat": 17.7667,
-			"lon": -88.5333
-		},
 		"Ambergris Caye": {
+			"climate": false,
 			"lat": 18.013947,
 			"lon": -87.931039
 		},
 		"Caye Caulker": {
+			"climate": false,
 			"lat": 17.7425,
 			"lon": -88.025
 		},
 		"Placencia": {
+			"climate": false,
 			"lat": 16.51,
 			"lon": -88.37
 		},
 		"Hopkins": {
+			"climate": false,
 			"lat": 16.86666667,
 			"lon": -88.28333333
 		}

@@ -91,21 +91,137 @@
 			"lat": -3.38333333,
 			"lon": 29.36666667
 		},
-		"Bururi": {
-			"lat": -3.9537,
-			"lon": 29.6204
-		},
-		"Cibitoke": {
-			"lat": -2.89,
-			"lon": 29.12
-		},
 		"Gitega": {
 			"lat": -3.4281,
-			"lon": 29.925
+			"lon": 29.925,
+			"climate": [
+				{
+					"high": 27.6,
+					"low": 16.1,
+					"precipitation": 99.8
+				},
+				{
+					"high": 27.5,
+					"low": 16,
+					"precipitation": 96.7
+				},
+				{
+					"high": 27.1,
+					"low": 16.1,
+					"precipitation": 142.9
+				},
+				{
+					"high": 26.4,
+					"low": 16.5,
+					"precipitation": 142.4
+				},
+				{
+					"high": 25.9,
+					"low": 16.4,
+					"precipitation": 107.7
+				},
+				{
+					"high": 26.7,
+					"low": 15.7,
+					"precipitation": 44.7
+				},
+				{
+					"high": 27.3,
+					"low": 15.3,
+					"precipitation": 10.4
+				},
+				{
+					"high": 28.1,
+					"low": 16.4,
+					"precipitation": 39.2
+				},
+				{
+					"high": 28.4,
+					"low": 16.4,
+					"precipitation": 88
+				},
+				{
+					"high": 27.5,
+					"low": 16.2,
+					"precipitation": 109.4
+				},
+				{
+					"high": 26.6,
+					"low": 15.9,
+					"precipitation": 192.1
+				},
+				{
+					"high": 27,
+					"low": 16.1,
+					"precipitation": 185.3
+				}
+			]
 		},
 		"Muyinga": {
 			"lat": -2.85,
-			"lon": 30.33333333
+			"lon": 30.33333333,
+			"climate": [
+				{
+					"high": 24.9,
+					"low": 14.7,
+					"precipitation": 121.8
+				},
+				{
+					"high": 25.1,
+					"low": 14.8,
+					"precipitation": 108.4
+				},
+				{
+					"high": 24.8,
+					"low": 14.9,
+					"precipitation": 156.2
+				},
+				{
+					"high": 24.2,
+					"low": 14.7,
+					"precipitation": 185.4
+				},
+				{
+					"high": 24.4,
+					"low": 14.7,
+					"precipitation": 81
+				},
+				{
+					"high": 25.6,
+					"low": 14,
+					"precipitation": 9.9
+				},
+				{
+					"high": 25.5,
+					"low": 14,
+					"precipitation": 3.3
+				},
+				{
+					"high": 26.7,
+					"low": 14.3,
+					"precipitation": 25
+				},
+				{
+					"high": 27.1,
+					"low": 14.8,
+					"precipitation": 58.6
+				},
+				{
+					"high": 26.2,
+					"low": 14.8,
+					"precipitation": 104.5
+				},
+				{
+					"high": 24.6,
+					"low": 14.5,
+					"precipitation": 135.7
+				},
+				{
+					"high": 24.6,
+					"low": 14.5,
+					"precipitation": 155.4
+				}
+			]
 		}
 	}
 }

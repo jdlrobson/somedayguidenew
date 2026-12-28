@@ -2022,474 +2022,6 @@
 			"lat": 37.509167,
 			"lon": 13.088889
 		},
-		"Caltagirone": {
-			"climate": [
-				{
-					"heading": "Jan",
-					"precipitation": 85,
-					"high": 12,
-					"low": 4
-				},
-				{
-					"heading": "Feb",
-					"precipitation": 110,
-					"high": 14,
-					"low": 3
-				},
-				{
-					"heading": "Mar",
-					"precipitation": 85,
-					"high": 18,
-					"low": 5
-				},
-				{
-					"heading": "Apr",
-					"precipitation": 47,
-					"high": 23,
-					"low": 9
-				},
-				{
-					"heading": "May",
-					"precipitation": 13,
-					"high": 31,
-					"low": 12
-				},
-				{
-					"heading": "Jun",
-					"precipitation": 5,
-					"high": 36,
-					"low": 16
-				},
-				{
-					"heading": "Jul",
-					"precipitation": 15,
-					"high": 41,
-					"low": 19
-				},
-				{
-					"heading": "Aug",
-					"precipitation": 26,
-					"high": 40,
-					"low": 20
-				},
-				{
-					"heading": "Sep",
-					"precipitation": 57,
-					"high": 31,
-					"low": 16
-				},
-				{
-					"heading": "Oct",
-					"precipitation": 69,
-					"high": 26,
-					"low": 14
-				},
-				{
-					"heading": "Nov",
-					"precipitation": 85,
-					"high": 17,
-					"low": 8
-				},
-				{
-					"heading": "Dec",
-					"precipitation": 67,
-					"high": 13,
-					"low": 4
-				}
-			],
-			"lat": 37.2375,
-			"lon": 14.5125
-		},
-		"Militello in Val di Catania": {
-			"climate": [
-				{
-					"heading": "Jan",
-					"precipitation": 85,
-					"high": 12,
-					"low": 6
-				},
-				{
-					"heading": "Feb",
-					"precipitation": 110,
-					"high": 14,
-					"low": 5
-				},
-				{
-					"heading": "Mar",
-					"precipitation": 85,
-					"high": 18,
-					"low": 7
-				},
-				{
-					"heading": "Apr",
-					"precipitation": 47,
-					"high": 22,
-					"low": 9
-				},
-				{
-					"heading": "May",
-					"precipitation": 13,
-					"high": 30,
-					"low": 12
-				},
-				{
-					"heading": "Jun",
-					"precipitation": 5,
-					"high": 38,
-					"low": 18
-				},
-				{
-					"heading": "Jul",
-					"precipitation": 15,
-					"high": 41,
-					"low": 21
-				},
-				{
-					"heading": "Aug",
-					"precipitation": 26,
-					"high": 40,
-					"low": 21
-				},
-				{
-					"heading": "Sep",
-					"precipitation": 57,
-					"high": 32,
-					"low": 17
-				},
-				{
-					"heading": "Oct",
-					"precipitation": 69,
-					"high": 27,
-					"low": 15
-				},
-				{
-					"heading": "Nov",
-					"precipitation": 85,
-					"high": 17,
-					"low": 9
-				},
-				{
-					"heading": "Dec",
-					"precipitation": 67,
-					"high": 13,
-					"low": 5
-				}
-			],
-			"lat": 37.275,
-			"lon": 14.794
-		},
-		"Modica": {
-			"climate": [
-				{
-					"heading": "Jan",
-					"precipitation": 78,
-					"high": 14,
-					"low": 6
-				},
-				{
-					"heading": "Feb",
-					"precipitation": 111,
-					"high": 14,
-					"low": 5
-				},
-				{
-					"heading": "Mar",
-					"precipitation": 72,
-					"high": 16,
-					"low": 8
-				},
-				{
-					"heading": "Apr",
-					"precipitation": 34,
-					"high": 23,
-					"low": 10
-				},
-				{
-					"heading": "May",
-					"precipitation": 8,
-					"high": 32,
-					"low": 13
-				},
-				{
-					"heading": "Jun",
-					"precipitation": 3,
-					"high": 39,
-					"low": 18
-				},
-				{
-					"heading": "Jul",
-					"precipitation": 6,
-					"high": 42,
-					"low": 24
-				},
-				{
-					"heading": "Aug",
-					"precipitation": 20,
-					"high": 39,
-					"low": 21
-				},
-				{
-					"heading": "Sep",
-					"precipitation": 60,
-					"high": 35,
-					"low": 19
-				},
-				{
-					"heading": "Oct",
-					"precipitation": 79,
-					"high": 25,
-					"low": 17
-				},
-				{
-					"heading": "Nov",
-					"precipitation": 110,
-					"high": 20,
-					"low": 12
-				},
-				{
-					"heading": "Dec",
-					"precipitation": 74,
-					"high": 16,
-					"low": 9
-				}
-			],
-			"lat": 36.85,
-			"lon": 14.76666667
-		},
-		"Noto": {
-			"climate": [
-				{
-					"heading": "Jan",
-					"precipitation": 84,
-					"high": 14,
-					"low": 9
-				},
-				{
-					"heading": "Feb",
-					"precipitation": 118,
-					"high": 11,
-					"low": 5
-				},
-				{
-					"heading": "Mar",
-					"precipitation": 68,
-					"high": 15,
-					"low": 9
-				},
-				{
-					"heading": "Apr",
-					"precipitation": 24,
-					"high": 20,
-					"low": 12
-				},
-				{
-					"heading": "May",
-					"precipitation": 6,
-					"high": 26,
-					"low": 16
-				},
-				{
-					"heading": "Jun",
-					"precipitation": 2,
-					"high": 32,
-					"low": 20
-				},
-				{
-					"heading": "Jul",
-					"precipitation": 5,
-					"high": 34,
-					"low": 24
-				},
-				{
-					"heading": "Aug",
-					"precipitation": 29,
-					"high": 33,
-					"low": 24
-				},
-				{
-					"heading": "Sep",
-					"precipitation": 70,
-					"high": 30,
-					"low": 23
-				},
-				{
-					"heading": "Oct",
-					"precipitation": 69,
-					"high": 22,
-					"low": 19
-				},
-				{
-					"heading": "Nov",
-					"precipitation": 118,
-					"high": 20,
-					"low": 16
-				},
-				{
-					"heading": "Dec",
-					"precipitation": 86,
-					"high": 16,
-					"low": 11
-				}
-			],
-			"lat": 36.8833,
-			"lon": 15.0833
-		},
-		"Palazzolo Acreide": {
-			"lat": 37.066667,
-			"lon": 14.9,
-			"climate": [
-				{
-					"heading": "Jan",
-					"precipitation": 85,
-					"high": 11,
-					"low": 3
-				},
-				{
-					"heading": "Feb",
-					"precipitation": 110,
-					"high": 12,
-					"low": 3
-				},
-				{
-					"heading": "Mar",
-					"precipitation": 85,
-					"high": 15,
-					"low": 5
-				},
-				{
-					"heading": "Apr",
-					"precipitation": 47,
-					"high": 19,
-					"low": 7
-				},
-				{
-					"heading": "May",
-					"precipitation": 13,
-					"high": 26,
-					"low": 10
-				},
-				{
-					"heading": "Jun",
-					"precipitation": 5,
-					"high": 35,
-					"low": 16
-				},
-				{
-					"heading": "Jul",
-					"precipitation": 15,
-					"high": 39,
-					"low": 19
-				},
-				{
-					"heading": "Aug",
-					"precipitation": 26,
-					"high": 38,
-					"low": 19
-				},
-				{
-					"heading": "Sep",
-					"precipitation": 57,
-					"high": 29,
-					"low": 15
-				},
-				{
-					"heading": "Oct",
-					"precipitation": 69,
-					"high": 24,
-					"low": 13
-				},
-				{
-					"heading": "Nov",
-					"precipitation": 85,
-					"high": 16,
-					"low": 7
-				},
-				{
-					"heading": "Dec",
-					"precipitation": 67,
-					"high": 11,
-					"low": 4
-				}
-			]
-		},
-		"Scicli": {
-			"climate": [
-				{
-					"heading": "Jan",
-					"precipitation": 78,
-					"high": 13,
-					"low": 6
-				},
-				{
-					"heading": "Feb",
-					"precipitation": 111,
-					"high": 11,
-					"low": 5
-				},
-				{
-					"heading": "Mar",
-					"precipitation": 72,
-					"high": 16,
-					"low": 8
-				},
-				{
-					"heading": "Apr",
-					"precipitation": 34,
-					"high": 23,
-					"low": 9
-				},
-				{
-					"heading": "May",
-					"precipitation": 8,
-					"high": 32,
-					"low": 12
-				},
-				{
-					"heading": "Jun",
-					"precipitation": 3,
-					"high": 38,
-					"low": 18
-				},
-				{
-					"heading": "Jul",
-					"precipitation": 6,
-					"high": 41,
-					"low": 24
-				},
-				{
-					"heading": "Aug",
-					"precipitation": 20,
-					"high": 38,
-					"low": 22
-				},
-				{
-					"heading": "Sep",
-					"precipitation": 60,
-					"high": 33,
-					"low": 19
-				},
-				{
-					"heading": "Oct",
-					"precipitation": 79,
-					"high": 23,
-					"low": 15
-				},
-				{
-					"heading": "Nov",
-					"precipitation": 110,
-					"high": 20,
-					"low": 12
-				},
-				{
-					"heading": "Dec",
-					"precipitation": 74,
-					"high": 15,
-					"low": 8
-				}
-			],
-			"lat": 36.78805556,
-			"lon": 14.69777778
-		},
 		"Verona": {
 			"climate": [
 				{
@@ -2724,13 +2256,71 @@
 			"lat": 43.817041,
 			"lon": 12.265092
 		},
-		"Lake Garda": {
-			"lat": 45.633333,
-			"lon": 10.666667
-		},
-		"Sicily": {
-			"lat": 37.5,
-			"lon": 14
+		"Bari": {
+			"lat": 41.125278,
+			"lon": 16.866667,
+			"climate": [
+				{
+					"precipitation": 51,
+					"low": 4,
+					"high": 13
+				},
+				{
+					"precipitation": 37,
+					"low": 4,
+					"high": 13
+				},
+				{
+					"precipitation": 41,
+					"low": 6,
+					"high": 16
+				},
+				{
+					"precipitation": 42,
+					"low": 9,
+					"high": 19
+				},
+				{
+					"precipitation": 30,
+					"low": 13,
+					"high": 24
+				},
+				{
+					"precipitation": 29,
+					"low": 17,
+					"high": 28
+				},
+				{
+					"precipitation": 18,
+					"low": 20,
+					"high": 31
+				},
+				{
+					"precipitation": 13,
+					"low": 20,
+					"high": 31
+				},
+				{
+					"precipitation": 42,
+					"low": 17,
+					"high": 26
+				},
+				{
+					"precipitation": 54,
+					"low": 13,
+					"high": 22
+				},
+				{
+					"precipitation": 62,
+					"low": 9,
+					"high": 18
+				},
+				{
+					"precipitation": 47,
+					"low": 6,
+					"high": 14
+				}
+			]
 		}
 	}
 }

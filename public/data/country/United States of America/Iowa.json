@@ -64,7 +64,9 @@
 					"low": -6.7,
 					"high": 2.2
 				}
-			]
+			],
+			"lat": 41.532796,
+			"lon": -93.648461
 		},
 		"Cedar Rapids": {
 			"climate": [
@@ -128,9 +130,16 @@
 					"low": -7.2,
 					"high": 1.7
 				}
-			]
+			],
+			"lat": 41.889078,
+			"lon": -91.700331
 		},
-		"Cedar Falls": {},
+		"Cedar Falls": {
+			"climate": false,
+			"wikipedia": "Cedar Falls, Iowa",
+			"lat": 42.5156,
+			"lon": -92.4673
+		},
 		"Sioux City": {
 			"climate": [
 				{
@@ -193,12 +202,17 @@
 					"low": -9.4,
 					"high": 0.6
 				}
-			]
+			],
+			"lat": 42.4025,
+			"lon": -96.384444
 		}
 	},
 	"snippets": [],
 	"note": "n/a",
 	"airports": [
 		"DSM"
-	]
+	],
+	"zoom": 5,
+	"lat": 42.0849935,
+	"lon": -93.55013400000001
 }

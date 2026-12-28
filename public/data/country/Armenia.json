@@ -102,58 +102,71 @@
 			"lon": 44.5126
 		},
 		"Alaverdi": {
+			"wikipedia": "Alaverdi, Armenia",
+			"lat": 41.095,
+			"lon": 44.661,
 			"climate": [
 				{
-					"heading": "Jan",
+					"high": 0.6,
+					"low": -11,
 					"precipitation": 23
 				},
 				{
-					"heading": "Feb",
+					"high": 2,
+					"low": -8.9,
 					"precipitation": 27
 				},
 				{
-					"heading": "Mar",
+					"high": 5.8,
+					"low": -4.9,
 					"precipitation": 35
 				},
 				{
-					"heading": "Apr",
+					"high": 10.5,
+					"low": 0.1,
 					"precipitation": 67
 				},
 				{
-					"heading": "May",
+					"high": 15,
+					"low": 5.3,
 					"precipitation": 111
 				},
 				{
-					"heading": "Jun",
+					"high": 19.2,
+					"low": 9.8,
 					"precipitation": 104
 				},
 				{
-					"heading": "Jul",
+					"high": 22.1,
+					"low": 13.2,
 					"precipitation": 64
 				},
 				{
-					"heading": "Aug",
+					"high": 22.8,
+					"low": 13.6,
 					"precipitation": 49
 				},
 				{
-					"heading": "Sep",
+					"high": 18.2,
+					"low": 9.5,
 					"precipitation": 45
 				},
 				{
-					"heading": "Oct",
+					"high": 13.1,
+					"low": 4.1,
 					"precipitation": 41
 				},
 				{
-					"heading": "Nov",
+					"high": 7.1,
+					"low": -3.1,
 					"precipitation": 31
 				},
 				{
-					"heading": "Dec",
+					"high": 2.6,
+					"low": -8.5,
 					"precipitation": 22
 				}
-			],
-			"lat": 41.095,
-			"lon": 44.661
+			]
 		},
 		"Dilijan": {
 			"climate": [

@@ -61,5 +61,8 @@
 	"snippets": [],
 	"airports": [
 		"PDX"
-	]
+	],
+	"lat": 45.52,
+	"lon": -122.68194444,
+	"zoom": 5
 }

@@ -8,7 +8,6 @@ Nantes
 Strasbourg
 Toulouse
 French Riviera
-Loire Valley
 Saint-Tropez
 Annecy
 Rouen
@@ -20,16 +19,3 @@ Aix-en-Provence
 Nîmes
 Avignon
 Alpes-Maritimes
-Camargue
-Disneyland Paris
-Luberon
-Èze
-Bayeux
-Cherbourg
-Honfleur
-Giverny
-Centre-Val de Loire
-Hauts-de-France
-Pays de la Loire
-Normandy
-Réunion

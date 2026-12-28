@@ -55,6 +55,72 @@
 			],
 			"lat": 35.6916,
 			"lon": -105.93738
+		},
+		"Albuquerque": {
+			"climate": [
+				{
+					"precipitation": 10.2,
+					"low": -3.3,
+					"high": 8.9
+				},
+				{
+					"precipitation": 10.2,
+					"low": -1.1,
+					"high": 12.2
+				},
+				{
+					"precipitation": 12.7,
+					"low": 2.2,
+					"high": 17.2
+				},
+				{
+					"precipitation": 12.7,
+					"low": 6.1,
+					"high": 21.1
+				},
+				{
+					"precipitation": 10.2,
+					"low": 11.1,
+					"high": 26.7
+				},
+				{
+					"precipitation": 15.2,
+					"low": 16.7,
+					"high": 32.2
+				},
+				{
+					"precipitation": 40.6,
+					"low": 19.4,
+					"high": 32.8
+				},
+				{
+					"precipitation": 33,
+					"low": 18.3,
+					"high": 31.7
+				},
+				{
+					"precipitation": 30.5,
+					"low": 14.4,
+					"high": 28.3
+				},
+				{
+					"precipitation": 22.9,
+					"low": 7.8,
+					"high": 21.7
+				},
+				{
+					"precipitation": 15.2,
+					"low": 1.1,
+					"high": 13.9
+				},
+				{
+					"precipitation": 12.7,
+					"low": -2.8,
+					"high": 8.3
+				}
+			],
+			"lat": 35.09665,
+			"lon": -106.67089
 		}
 	},
 	"snippets": [
@@ -78,5 +144,8 @@
 	"note": "n/a",
 	"airports": [
 		"ABQ"
-	]
+	],
+	"lat": 35.394125,
+	"lon": -106.304135,
+	"zoom": 5
 }

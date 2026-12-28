@@ -2,11 +2,6 @@
 	"seenL": 0,
 	"seen": 0,
 	"places": {
-		"Xinjiang": {},
-		"Qinghai": {},
-		"Gansu": {},
-		"Ningxia": {},
-		"Shaanxi": {},
 		"Xi'an": {
 			"climate": [
 				{
@@ -69,10 +64,410 @@
 					"low": -3,
 					"high": 7
 				}
-			]
+			],
+			"lat": 34.4437,
+			"lon": 108.7642
 		},
-		"Turpan": {}
+		"Turpan": {
+			"climate": [
+				{
+					"high": -2.3,
+					"low": -10.3,
+					"precipitation": 0.9
+				},
+				{
+					"high": 7,
+					"low": -3.5,
+					"precipitation": 0.5
+				},
+				{
+					"high": 17.9,
+					"low": 5.9,
+					"precipitation": 0.7
+				},
+				{
+					"high": 27.8,
+					"low": 14.2,
+					"precipitation": 0.9
+				},
+				{
+					"high": 33.9,
+					"low": 19.8,
+					"precipitation": 1
+				},
+				{
+					"high": 38.8,
+					"low": 24.7,
+					"precipitation": 2.6
+				},
+				{
+					"high": 40.5,
+					"low": 26.5,
+					"precipitation": 2
+				},
+				{
+					"high": 39,
+					"low": 24.6,
+					"precipitation": 2
+				},
+				{
+					"high": 32.6,
+					"low": 18.4,
+					"precipitation": 1.4
+				},
+				{
+					"high": 22.5,
+					"low": 9.1,
+					"precipitation": 1.2
+				},
+				{
+					"high": 10.3,
+					"low": 0.3,
+					"precipitation": 0.6
+				},
+				{
+					"high": -0.4,
+					"low": -7.6,
+					"precipitation": 0.9
+				}
+			],
+			"lat": 43.0214,
+			"lon": 89.1079
+		},
+		"Urumqi": {
+			"climate": [
+				{
+					"precipitation": 19,
+					"low": -16,
+					"high": -7
+				},
+				{
+					"precipitation": 14,
+					"low": -12,
+					"high": -4
+				},
+				{
+					"precipitation": 19,
+					"low": -3,
+					"high": 5
+				},
+				{
+					"precipitation": 38,
+					"low": 7,
+					"high": 17
+				},
+				{
+					"precipitation": 41,
+					"low": 12,
+					"high": 23
+				},
+				{
+					"precipitation": 49,
+					"low": 17,
+					"high": 28
+				},
+				{
+					"precipitation": 35,
+					"low": 19,
+					"high": 30
+				},
+				{
+					"precipitation": 30,
+					"low": 18,
+					"high": 29
+				},
+				{
+					"precipitation": 30,
+					"low": 12,
+					"high": 23
+				},
+				{
+					"precipitation": 24,
+					"low": 5,
+					"high": 14
+				},
+				{
+					"precipitation": 24,
+					"low": -4,
+					"high": 3
+				},
+				{
+					"precipitation": 25,
+					"low": -13,
+					"high": -5
+				}
+			],
+			"lat": 43.907222,
+			"lon": 87.474167
+		},
+		"Kashgar": {
+			"climate": [
+				{
+					"precipitation": 3.3,
+					"low": -10,
+					"high": 0
+				},
+				{
+					"precipitation": 6.2,
+					"low": -5,
+					"high": 6
+				},
+				{
+					"precipitation": 5.7,
+					"low": 3,
+					"high": 15
+				},
+				{
+					"precipitation": 6.4,
+					"low": 10,
+					"high": 23
+				},
+				{
+					"precipitation": 14,
+					"low": 14,
+					"high": 27
+				},
+				{
+					"precipitation": 9.4,
+					"low": 18,
+					"high": 31
+				},
+				{
+					"precipitation": 11,
+					"low": 20,
+					"high": 32
+				},
+				{
+					"precipitation": 11,
+					"low": 18,
+					"high": 31
+				},
+				{
+					"precipitation": 7.8,
+					"low": 14,
+					"high": 27
+				},
+				{
+					"precipitation": 4.7,
+					"low": 7,
+					"high": 20
+				},
+				{
+					"precipitation": 2.8,
+					"low": -1,
+					"high": 11
+				},
+				{
+					"precipitation": 2.7,
+					"low": -7,
+					"high": 2
+				}
+			],
+			"lat": 39.543056,
+			"lon": 76.02
+		},
+		"Xining": {
+			"climate": [
+				{
+					"precipitation": 1.8,
+					"low": -15,
+					"high": 2
+				},
+				{
+					"precipitation": 1.9,
+					"low": -10,
+					"high": 6
+				},
+				{
+					"precipitation": 8.8,
+					"low": -4,
+					"high": 11
+				},
+				{
+					"precipitation": 21,
+					"low": 1,
+					"high": 17
+				},
+				{
+					"precipitation": 54,
+					"low": 6,
+					"high": 20
+				},
+				{
+					"precipitation": 65,
+					"low": 9,
+					"high": 23
+				},
+				{
+					"precipitation": 82,
+					"low": 12,
+					"high": 25
+				},
+				{
+					"precipitation": 87,
+					"low": 11,
+					"high": 24
+				},
+				{
+					"precipitation": 68,
+					"low": 7,
+					"high": 20
+				},
+				{
+					"precipitation": 23,
+					"low": 1,
+					"high": 15
+				},
+				{
+					"precipitation": 5.2,
+					"low": -7,
+					"high": 9
+				},
+				{
+					"precipitation": 1.2,
+					"low": -13,
+					"high": 3
+				}
+			],
+			"lat": 36.5275,
+			"lon": 102.042778
+		},
+		"Lanzhou": {
+			"climate": [
+				{
+					"precipitation": 1.7,
+					"low": -8,
+					"high": 2
+				},
+				{
+					"precipitation": 3,
+					"low": -4,
+					"high": 8
+				},
+				{
+					"precipitation": 6.7,
+					"low": 2,
+					"high": 14
+				},
+				{
+					"precipitation": 16,
+					"low": 7,
+					"high": 21
+				},
+				{
+					"precipitation": 39,
+					"low": 12,
+					"high": 25
+				},
+				{
+					"precipitation": 44,
+					"low": 16,
+					"high": 29
+				},
+				{
+					"precipitation": 64,
+					"low": 18,
+					"high": 30
+				},
+				{
+					"precipitation": 66,
+					"low": 17,
+					"high": 29
+				},
+				{
+					"precipitation": 44,
+					"low": 13,
+					"high": 24
+				},
+				{
+					"precipitation": 22,
+					"low": 6,
+					"high": 18
+				},
+				{
+					"precipitation": 2.7,
+					"low": -1,
+					"high": 10
+				},
+				{
+					"precipitation": 0.7,
+					"low": -7,
+					"high": 4
+				}
+			],
+			"lat": 36.5075,
+			"lon": 103.619444
+		},
+		"Yinchuan": {
+			"climate": [
+				{
+					"precipitation": 1.3,
+					"low": -12,
+					"high": 0
+				},
+				{
+					"precipitation": 2,
+					"low": -8,
+					"high": 5
+				},
+				{
+					"precipitation": 5.3,
+					"low": -1,
+					"high": 12
+				},
+				{
+					"precipitation": 9.2,
+					"low": 6,
+					"high": 20
+				},
+				{
+					"precipitation": 21,
+					"low": 11,
+					"high": 25
+				},
+				{
+					"precipitation": 28,
+					"low": 16,
+					"high": 29
+				},
+				{
+					"precipitation": 42,
+					"low": 19,
+					"high": 31
+				},
+				{
+					"precipitation": 41,
+					"low": 17,
+					"high": 29
+				},
+				{
+					"precipitation": 28,
+					"low": 12,
+					"high": 24
+				},
+				{
+					"precipitation": 11,
+					"low": 4,
+					"high": 17
+				},
+				{
+					"precipitation": 4.3,
+					"low": -3,
+					"high": 9
+				},
+				{
+					"precipitation": 1,
+					"low": -10,
+					"high": 1
+				}
+			],
+			"lat": 38.3228,
+			"lon": 106.3854
+		}
 	},
 	"snippets": [],
-	"note": "n/a"
+	"note": "n/a",
+	"zoom": 3,
+	"lat": 38.89616828571429,
+	"lon": 96.20198414285714
 }

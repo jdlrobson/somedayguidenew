@@ -814,30 +814,6 @@
 			],
 			"lat": -33.02444444,
 			"lon": -71.55166667
-		},
-		"La Serena": {
-			"lat": -29.9,
-			"lon": -71.25
-		},
-		"Pichilemu": {
-			"lat": -34.3833,
-			"lon": -72
-		},
-		"Robinson Crusoe Island": {
-			"lat": -33.64138889,
-			"lon": -78.84111111
-		},
-		"Villarrica": {
-			"lat": -39.2666,
-			"lon": -72.2166
-		},
-		"Northern Chile": {
-			"lat": -26,
-			"lon": -69.4
-		},
-		"Valle de la Luna": {
-			"lat": -22.9112,
-			"lon": -68.32303
 		}
 	}
 }

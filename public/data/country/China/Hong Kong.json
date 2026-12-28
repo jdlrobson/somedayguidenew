@@ -1,6 +1,7 @@
 {
 	"seenL": 1,
 	"seen": 1,
+	"zoom": 9,
 	"places": {
 		"Hong Kong Island": {
 			"climate": [
@@ -80,11 +81,24 @@
 			"lat": 22.3,
 			"lon": 114.2
 		},
-		"Kowloon": {},
-		"New Territories": {},
-		"Lantau Island": {},
-		"Outlying Islands": {}
+		"Kowloon": {
+			"lat": 22.306248,
+			"lon": 114.176595,
+			"climate": false
+		},
+		"New Territories": {
+			"lat": 22.41,
+			"lon": 114.125,
+			"climate": false
+		},
+		"Lantau Island": {
+			"lat": 22.263539,
+			"lon": 113.939422,
+			"climate": false
+		}
 	},
 	"snippets": [],
-	"note": "n/a"
+	"note": "n/a",
+	"lat": 22.31994675,
+	"lon": 114.11025425
 }

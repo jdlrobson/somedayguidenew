@@ -63,9 +63,77 @@
 					"low": 16,
 					"high": 21
 				}
-			]
+			],
+			"lat": 25.0798,
+			"lon": 121.2338
 		},
-		"Hualien": {},
+		"Hualien": {
+			"wikipedia": "Hualien City",
+			"climate": [
+				{
+					"high": 21.4,
+					"low": 15.8,
+					"precipitation": 54.6
+				},
+				{
+					"high": 21.9,
+					"low": 16.2,
+					"precipitation": 74.7
+				},
+				{
+					"high": 23.6,
+					"low": 17.6,
+					"precipitation": 76.7
+				},
+				{
+					"high": 26.2,
+					"low": 20.1,
+					"precipitation": 76.6
+				},
+				{
+					"high": 28.7,
+					"low": 22.5,
+					"precipitation": 186.9
+				},
+				{
+					"high": 30.9,
+					"low": 24.7,
+					"precipitation": 165.5
+				},
+				{
+					"high": 32.4,
+					"low": 25.6,
+					"precipitation": 198.5
+				},
+				{
+					"high": 32.2,
+					"low": 25.4,
+					"precipitation": 258.8
+				},
+				{
+					"high": 30.7,
+					"low": 24.2,
+					"precipitation": 329.9
+				},
+				{
+					"high": 28.3,
+					"low": 22.2,
+					"precipitation": 350.6
+				},
+				{
+					"high": 25.8,
+					"low": 19.9,
+					"precipitation": 175.1
+				},
+				{
+					"high": 22.8,
+					"low": 17.2,
+					"precipitation": 83.6
+				}
+			],
+			"lat": 23.99185,
+			"lon": 121.60187
+		},
 		"Kaohsiung": {
 			"climate": [
 				{
@@ -128,7 +196,9 @@
 					"low": 18,
 					"high": 25
 				}
-			]
+			],
+			"lat": 22.576944,
+			"lon": 120.35
 		}
 	},
 	"snippets": []

@@ -1,10 +1,2 @@
 Vaduz
-Schaan
-Balzers
-Malbun
-Triesen
-Triesenberg
-Ruggell
-Bendern
-Nendeln
-Schellenberg
+

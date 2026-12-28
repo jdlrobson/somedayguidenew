@@ -585,28 +585,9 @@
 			"lon": 18.8692
 		},
 		"Kotor": {
+			"climate": false,
 			"lat": 42.43,
 			"lon": 18.77
-		},
-		"Nikšić": {
-			"lat": 42.78,
-			"lon": 18.94
-		},
-		"Tivat": {
-			"lat": 42.43,
-			"lon": 18.7
-		},
-		"Mount Ostrog": {
-			"lat": 42.675,
-			"lon": 19.0292
-		},
-		"Perast": {
-			"lat": 42.486944,
-			"lon": 18.699167
-		},
-		"Sveti Stefan": {
-			"lat": 42.255,
-			"lon": 18.89611111
 		}
 	}
 }

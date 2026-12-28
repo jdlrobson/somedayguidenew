@@ -1,0 +1,77 @@
+{
+	"seenL": 0,
+	"seen": 0,
+	"places": {
+		"Lhasa": {
+			"climate": [
+				{
+					"high": 8.3,
+					"low": -7.1,
+					"precipitation": 0.9
+				},
+				{
+					"high": 10.4,
+					"low": -4.2,
+					"precipitation": 1.9
+				},
+				{
+					"high": 13.4,
+					"low": -0.5,
+					"precipitation": 3.5
+				},
+				{
+					"high": 16.5,
+					"low": 3.1,
+					"precipitation": 8.3
+				},
+				{
+					"high": 20.5,
+					"low": 7.1,
+					"precipitation": 31.1
+				},
+				{
+					"high": 23.9,
+					"low": 11.1,
+					"precipitation": 84
+				},
+				{
+					"high": 23.3,
+					"low": 11.7,
+					"precipitation": 140.5
+				},
+				{
+					"high": 22.3,
+					"low": 11.1,
+					"precipitation": 129.8
+				},
+				{
+					"high": 21.1,
+					"low": 9.3,
+					"precipitation": 64.8
+				},
+				{
+					"high": 17.9,
+					"low": 3.7,
+					"precipitation": 6.5
+				},
+				{
+					"high": 13.3,
+					"low": -2.5,
+					"precipitation": 0.9
+				},
+				{
+					"high": 9.7,
+					"low": -6.3,
+					"precipitation": 0.7
+				}
+			],
+			"lat": 29.297778,
+			"lon": 90.911944
+		}
+	},
+	"snippets": [],
+	"note": "n/a",
+	"zoom": 4,
+	"lat": 29.297778,
+	"lon": 90.911944
+}

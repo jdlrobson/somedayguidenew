@@ -174,5 +174,8 @@
 			"title": "Heavy rain in Arizona"
 		}
 	],
-	"note": "n/a"
+	"note": "n/a",
+	"lat": 32.8555,
+	"lon": -111.49000000000001,
+	"zoom": 5
 }

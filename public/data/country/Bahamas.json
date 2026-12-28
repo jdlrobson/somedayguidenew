@@ -500,50 +500,6 @@
 			],
 			"lat": 22.38333333,
 			"lon": -72.95
-		},
-		"Grand Bahama": {
-			"lat": 26.65,
-			"lon": -78.3167
-		},
-		"Eleuthera": {
-			"lat": 25.14901,
-			"lon": -76.27258
-		},
-		"Long Island (Bahamas)": {
-			"lat": 23.2653,
-			"lon": -75.0944
-		},
-		"Cat Island": {
-			"lat": 24.311389,
-			"lon": -75.423056
-		},
-		"Berry Islands": {
-			"lat": 25.56666667,
-			"lon": -77.75
-		},
-		"San Salvador Island": {
-			"lat": 24.1,
-			"lon": -74.48333333
-		},
-		"Rum Cay": {
-			"lat": 23.68222222,
-			"lon": -74.86888889
-		},
-		"Inagua": {
-			"lat": 21.506519,
-			"lon": -73.005106
-		},
-		"Freeport (Bahamas)": {
-			"lat": 26.6667,
-			"lon": -78.75
-		},
-		"Matthew Town": {
-			"lat": 20.95,
-			"lon": -73.66666667
-		},
-		"Alice Town": {
-			"lat": 25.727694,
-			"lon": -79.2976
 		}
 	}
 }

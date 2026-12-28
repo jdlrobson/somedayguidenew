@@ -80,14 +80,204 @@
 			"lat": 31.22861111,
 			"lon": 121.47472222
 		},
-		"Shandong": {},
-		"Jiangsu": {},
-		"Anhui": {},
-		"Zhejiang": {},
-		"Jiangxi": {},
-		"Fujian": {},
-		"Hangzhou": {},
-		"Nanjing": {}
+		"Jiangsu": {
+			"climate": [
+				{
+					"precipitation": 50,
+					"low": 0,
+					"high": 7
+				},
+				{
+					"precipitation": 54,
+					"low": 2,
+					"high": 10
+				},
+				{
+					"precipitation": 80,
+					"low": 6,
+					"high": 15
+				},
+				{
+					"precipitation": 82,
+					"low": 12,
+					"high": 21
+				},
+				{
+					"precipitation": 84,
+					"low": 17,
+					"high": 27
+				},
+				{
+					"precipitation": 193,
+					"low": 21,
+					"high": 29
+				},
+				{
+					"precipitation": 227,
+					"low": 25,
+					"high": 32
+				},
+				{
+					"precipitation": 159,
+					"low": 25,
+					"high": 32
+				},
+				{
+					"precipitation": 73,
+					"low": 20,
+					"high": 28
+				},
+				{
+					"precipitation": 56,
+					"low": 14,
+					"high": 23
+				},
+				{
+					"precipitation": 52,
+					"low": 8,
+					"high": 17
+				},
+				{
+					"precipitation": 35,
+					"low": 2,
+					"high": 10
+				}
+			],
+			"lat": 32.05,
+			"lon": 118.766667
+		},
+		"Hangzhou": {
+			"climate": [
+				{
+					"precipitation": 93,
+					"low": 2,
+					"high": 9
+				},
+				{
+					"precipitation": 90,
+					"low": 4,
+					"high": 11
+				},
+				{
+					"precipitation": 136,
+					"low": 8,
+					"high": 16
+				},
+				{
+					"precipitation": 117,
+					"low": 13,
+					"high": 22
+				},
+				{
+					"precipitation": 127,
+					"low": 18,
+					"high": 27
+				},
+				{
+					"precipitation": 258,
+					"low": 22,
+					"high": 29
+				},
+				{
+					"precipitation": 168,
+					"low": 26,
+					"high": 34
+				},
+				{
+					"precipitation": 177,
+					"low": 25,
+					"high": 33
+				},
+				{
+					"precipitation": 113,
+					"low": 21,
+					"high": 29
+				},
+				{
+					"precipitation": 74,
+					"low": 16,
+					"high": 24
+				},
+				{
+					"precipitation": 75,
+					"low": 10,
+					"high": 18
+				},
+				{
+					"precipitation": 64,
+					"low": 4,
+					"high": 11
+				}
+			],
+			"lat": 30.229444,
+			"lon": 120.434444
+		},
+		"Nanjing": {
+			"climate": [
+				{
+					"precipitation": 50,
+					"low": 0,
+					"high": 7
+				},
+				{
+					"precipitation": 54,
+					"low": 2,
+					"high": 10
+				},
+				{
+					"precipitation": 80,
+					"low": 6,
+					"high": 15
+				},
+				{
+					"precipitation": 82,
+					"low": 12,
+					"high": 21
+				},
+				{
+					"precipitation": 84,
+					"low": 17,
+					"high": 27
+				},
+				{
+					"precipitation": 193,
+					"low": 21,
+					"high": 29
+				},
+				{
+					"precipitation": 227,
+					"low": 25,
+					"high": 32
+				},
+				{
+					"precipitation": 159,
+					"low": 25,
+					"high": 32
+				},
+				{
+					"precipitation": 73,
+					"low": 20,
+					"high": 28
+				},
+				{
+					"precipitation": 56,
+					"low": 14,
+					"high": 23
+				},
+				{
+					"precipitation": 52,
+					"low": 8,
+					"high": 17
+				},
+				{
+					"precipitation": 35,
+					"low": 2,
+					"high": 10
+				}
+			],
+			"lat": 31.742222,
+			"lon": 118.861944
+		}
 	},
 	"snippets": [
 		{
@@ -221,5 +411,8 @@
 			"title": "Slaughterhouse in Shanghai"
 		}
 	],
-	"note": "n/a"
+	"note": "n/a",
+	"lat": 31.3125692775,
+	"lon": 119.884444305,
+	"zoom": 6
 }

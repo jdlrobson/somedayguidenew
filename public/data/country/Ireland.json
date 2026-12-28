@@ -511,60 +511,6 @@
 			"lat": 52.6653,
 			"lon": -8.6238
 		},
-		"Sligo": {
-			"climate": [
-				{
-					"heading": "Jan",
-					"precipitation": 130.8
-				},
-				{
-					"heading": "Feb",
-					"precipitation": 91.6
-				},
-				{
-					"heading": "Mar",
-					"precipitation": 108.9
-				},
-				{
-					"heading": "Apr",
-					"precipitation": 77.9
-				},
-				{
-					"heading": "May",
-					"precipitation": 81.4
-				},
-				{
-					"heading": "Jun",
-					"precipitation": 82.2
-				},
-				{
-					"heading": "Jul",
-					"precipitation": 93
-				},
-				{
-					"heading": "Aug",
-					"precipitation": 101.5
-				},
-				{
-					"heading": "Sep",
-					"precipitation": 104.4
-				},
-				{
-					"heading": "Oct",
-					"precipitation": 134.3
-				},
-				{
-					"heading": "Nov",
-					"precipitation": 128.4
-				},
-				{
-					"heading": "Dec",
-					"precipitation": 125.7
-				}
-			],
-			"lat": 54.2667,
-			"lon": -8.4833
-		},
 		"Waterford": {
 			"climate": [
 				{
@@ -642,58 +588,6 @@
 			],
 			"lat": 52.25666667,
 			"lon": -7.12916667
-		},
-		"Killarney": {
-			"lat": 52.05,
-			"lon": -9.5167
-		},
-		"Aran Islands": {
-			"lat": 53.117,
-			"lon": -9.7
-		},
-		"Cliffs of Moher": {
-			"lat": 52.97175056,
-			"lon": -9.42633389
-		},
-		"Connemara": {
-			"lat": 53.5,
-			"lon": -9.75
-		},
-		"County Donegal": {
-			"lat": 54.917,
-			"lon": -8
-		},
-		"Dingle Peninsula": {
-			"lat": 52.19333333,
-			"lon": -10.08388889
-		},
-		"Glendalough": {
-			"lat": 53.010278,
-			"lon": -6.3275
-		},
-		"Kinsale": {
-			"lat": 51.707,
-			"lon": -8.53
-		},
-		"Ring of Kerry": {
-			"lat": 51.94888889,
-			"lon": -9.9175
-		},
-		"Skellig Michael": {
-			"lat": 51.77111111,
-			"lon": -10.54055556
-		},
-		"West Cork": {
-			"lat": 51.6884,
-			"lon": -9.1434
-		},
-		"County Cork": {
-			"lat": 51.9667,
-			"lon": -8.5833
-		},
-		"Burren": {
-			"lat": 53.05,
-			"lon": -9.1
 		}
 	}
 }

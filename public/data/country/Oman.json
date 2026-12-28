@@ -628,25 +628,71 @@
 			"lat": 20.47111111,
 			"lon": 58.81527778
 		},
-		"Buraimi": {
-			"lat": 24.25,
-			"lon": 55.75
-		},
 		"Ibra": {
 			"lat": 22.6833,
-			"lon": 58.55
-		},
-		"Hajar Mountains": {
-			"lat": 23.18,
-			"lon": 57.53
-		},
-		"Madha": {
-			"lat": 25.28444444,
-			"lon": 56.33305556
-		},
-		"Musandam Peninsula": {
-			"lat": 25.95365,
-			"lon": 56.27262
+			"lon": 58.55,
+			"climate": [
+				{
+					"precipitation": 1,
+					"low": 13,
+					"high": 26
+				},
+				{
+					"precipitation": 16,
+					"low": 15,
+					"high": 29
+				},
+				{
+					"precipitation": 20,
+					"low": 18,
+					"high": 33
+				},
+				{
+					"precipitation": 14,
+					"low": 23,
+					"high": 38
+				},
+				{
+					"precipitation": 2.9,
+					"low": 26,
+					"high": 41
+				},
+				{
+					"precipitation": 16,
+					"low": 28,
+					"high": 43
+				},
+				{
+					"precipitation": 12,
+					"low": 28,
+					"high": 43
+				},
+				{
+					"precipitation": 11,
+					"low": 27,
+					"high": 42
+				},
+				{
+					"precipitation": 12,
+					"low": 25,
+					"high": 40
+				},
+				{
+					"precipitation": 0.9,
+					"low": 22,
+					"high": 37
+				},
+				{
+					"precipitation": 2.6,
+					"low": 18,
+					"high": 31
+				},
+				{
+					"precipitation": 9.2,
+					"low": 15,
+					"high": 28
+				}
+			]
 		}
 	}
 }

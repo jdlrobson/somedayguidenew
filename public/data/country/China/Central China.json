@@ -64,11 +64,146 @@
 					"low": -1,
 					"high": 8
 				}
-			]
+			],
+			"lat": 34.519722,
+			"lon": 113.840833
 		},
-		"Changsha": {},
-		"Wuhan": {}
+		"Changsha": {
+			"climate": [
+				{
+					"precipitation": 75,
+					"low": 3,
+					"high": 9
+				},
+				{
+					"precipitation": 85,
+					"low": 5,
+					"high": 12
+				},
+				{
+					"precipitation": 149,
+					"low": 9,
+					"high": 16
+				},
+				{
+					"precipitation": 173,
+					"low": 15,
+					"high": 23
+				},
+				{
+					"precipitation": 202,
+					"low": 19,
+					"high": 27
+				},
+				{
+					"precipitation": 224,
+					"low": 23,
+					"high": 30
+				},
+				{
+					"precipitation": 163,
+					"low": 26,
+					"high": 34
+				},
+				{
+					"precipitation": 108,
+					"low": 25,
+					"high": 33
+				},
+				{
+					"precipitation": 87,
+					"low": 21,
+					"high": 29
+				},
+				{
+					"precipitation": 61,
+					"low": 16,
+					"high": 23
+				},
+				{
+					"precipitation": 78,
+					"low": 10,
+					"high": 18
+				},
+				{
+					"precipitation": 54,
+					"low": 5,
+					"high": 11
+				}
+			],
+			"lat": 28.18991,
+			"lon": 113.21307
+		},
+		"Wuhan": {
+			"climate": [
+				{
+					"precipitation": 53,
+					"low": 1,
+					"high": 8
+				},
+				{
+					"precipitation": 66,
+					"low": 4,
+					"high": 11
+				},
+				{
+					"precipitation": 91,
+					"low": 8,
+					"high": 16
+				},
+				{
+					"precipitation": 138,
+					"low": 14,
+					"high": 23
+				},
+				{
+					"precipitation": 161,
+					"low": 19,
+					"high": 27
+				},
+				{
+					"precipitation": 213,
+					"low": 23,
+					"high": 30
+				},
+				{
+					"precipitation": 256,
+					"low": 26,
+					"high": 33
+				},
+				{
+					"precipitation": 106,
+					"low": 25,
+					"high": 33
+				},
+				{
+					"precipitation": 72,
+					"low": 21,
+					"high": 29
+				},
+				{
+					"precipitation": 66,
+					"low": 15,
+					"high": 23
+				},
+				{
+					"precipitation": 58,
+					"low": 8,
+					"high": 17
+				},
+				{
+					"precipitation": 31,
+					"low": 3,
+					"high": 11
+				}
+			],
+			"lat": 30.552201,
+			"lon": 114.282787
+		}
 	},
 	"snippets": [],
-	"note": "n/a"
+	"note": "n/a",
+	"zoom": 5,
+	"lat": 31.087277666666665,
+	"lon": 113.77889666666665
 }

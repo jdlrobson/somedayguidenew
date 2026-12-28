@@ -1,7 +1,7 @@
-Xinjiang
-Qinghai
-Gansu
-Ningxia
-Shaanxi
+Urumqi
+Kashgar
+Xining
+Lanzhou
+Yinchuan
 Xi'an
 Turpan

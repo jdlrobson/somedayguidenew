@@ -1642,17 +1642,71 @@
 			"lat": 35.5,
 			"lon": 134.2333
 		},
-		"Miyajima": {
-			"lat": 34.27555556,
-			"lon": 132.30777778
-		},
-		"Shiretoko National Park": {
-			"lat": 44.1,
-			"lon": 145.1833
-		},
-		"Yaeyama Islands": {
-			"lat": 24.363056,
-			"lon": 123.746389
+		"Naha": {
+			"climate": [
+				{
+					"precipitation": 102,
+					"low": 15,
+					"high": 20
+				},
+				{
+					"precipitation": 115,
+					"low": 15,
+					"high": 20
+				},
+				{
+					"precipitation": 143,
+					"low": 17,
+					"high": 22
+				},
+				{
+					"precipitation": 161,
+					"low": 19,
+					"high": 24
+				},
+				{
+					"precipitation": 245,
+					"low": 22,
+					"high": 27
+				},
+				{
+					"precipitation": 284,
+					"low": 25,
+					"high": 30
+				},
+				{
+					"precipitation": 188,
+					"low": 27,
+					"high": 32
+				},
+				{
+					"precipitation": 240,
+					"low": 27,
+					"high": 32
+				},
+				{
+					"precipitation": 275,
+					"low": 26,
+					"high": 31
+				},
+				{
+					"precipitation": 179,
+					"low": 24,
+					"high": 28
+				},
+				{
+					"precipitation": 119,
+					"low": 20,
+					"high": 25
+				},
+				{
+					"precipitation": 110,
+					"low": 17,
+					"high": 22
+				}
+			],
+			"lat": 26.216277,
+			"lon": 127.689426
 		}
 	}
 }

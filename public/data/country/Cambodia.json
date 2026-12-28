@@ -491,31 +491,135 @@
 		},
 		"Kampot": {
 			"lat": 10.6,
-			"lon": 104.166
-		},
-		"Koh Kong": {
-			"lat": 11.62,
-			"lon": 102.98
+			"lon": 104.166,
+			"climate": [
+				{
+					"high": 31,
+					"low": 21.4,
+					"precipitation": 23.5
+				},
+				{
+					"high": 31.6,
+					"low": 22.1,
+					"precipitation": 20.8
+				},
+				{
+					"high": 31.9,
+					"low": 23.4,
+					"precipitation": 83.4
+				},
+				{
+					"high": 33,
+					"low": 24.2,
+					"precipitation": 123.9
+				},
+				{
+					"high": 33.5,
+					"low": 24.6,
+					"precipitation": 196.4
+				},
+				{
+					"high": 32.7,
+					"low": 24.5,
+					"precipitation": 201.4
+				},
+				{
+					"high": 32.1,
+					"low": 24.2,
+					"precipitation": 247
+				},
+				{
+					"high": 30.7,
+					"low": 24.1,
+					"precipitation": 380.7
+				},
+				{
+					"high": 30.9,
+					"low": 23.9,
+					"precipitation": 219.5
+				},
+				{
+					"high": 30.6,
+					"low": 23.5,
+					"precipitation": 242.8
+				},
+				{
+					"high": 30.6,
+					"low": 22.1,
+					"precipitation": 127.6
+				},
+				{
+					"high": 30,
+					"low": 21.3,
+					"precipitation": 28.5
+				}
+			]
 		},
 		"Kampong Thom city": {
 			"lat": 12.7,
-			"lon": 104.9
-		},
-		"Kratie": {
-			"lat": 12.48,
-			"lon": 106.03
-		},
-		"Kep": {
-			"lat": 10.4833,
-			"lon": 104.3167
-		},
-		"Poipet": {
-			"lat": 13.65,
-			"lon": 102.5667
-		},
-		"Kampong Thom": {
-			"lat": 12.7,
-			"lon": 104.9
+			"lon": 104.9,
+			"climate": [
+				{
+					"high": 31.7,
+					"low": 20.1,
+					"precipitation": 1.8
+				},
+				{
+					"high": 32.6,
+					"low": 20.4,
+					"precipitation": 4.5
+				},
+				{
+					"high": 34.3,
+					"low": 22.6,
+					"precipitation": 44.3
+				},
+				{
+					"high": 33.7,
+					"low": 23.1,
+					"precipitation": 97
+				},
+				{
+					"high": 34.6,
+					"low": 23.6,
+					"precipitation": 169.5
+				},
+				{
+					"high": 33.7,
+					"low": 22.8,
+					"precipitation": 207.2
+				},
+				{
+					"high": 32.9,
+					"low": 22.1,
+					"precipitation": 164.2
+				},
+				{
+					"high": 31.4,
+					"low": 22.6,
+					"precipitation": 203.3
+				},
+				{
+					"high": 32.4,
+					"low": 23.1,
+					"precipitation": 306.2
+				},
+				{
+					"high": 31.7,
+					"low": 22.9,
+					"precipitation": 253.1
+				},
+				{
+					"high": 31.3,
+					"low": 21.7,
+					"precipitation": 99.3
+				},
+				{
+					"high": 30.4,
+					"low": 20.4,
+					"precipitation": 13.5
+				}
+			]
 		}
 	}
 }

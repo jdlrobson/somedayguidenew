@@ -70,7 +70,9 @@
 					"low": -25,
 					"high": -15.6
 				}
-			]
+			],
+			"lat": 64.815,
+			"lon": -147.856389
 		},
 		"Homer": {
 			"climate": [
@@ -134,7 +136,9 @@
 					"low": -6.1,
 					"high": 1.1
 				}
-			]
+			],
+			"lat": 59.6414,
+			"lon": -151.5487
 		},
 		"Utqiagvik": {
 			"climate": [
@@ -198,7 +202,9 @@
 					"low": -24.4,
 					"high": -17.8
 				}
-			]
+			],
+			"lat": 71.2856,
+			"lon": -156.766
 		},
 		"Anchorage": {
 			"climate": [
@@ -341,5 +347,8 @@
 			"title": "Midnight sunset (Anchorage)"
 		}
 	],
-	"note": "n/a"
+	"note": "n/a",
+	"lat": 64.24115950000001,
+	"lon": -151.514043,
+	"zoom": 3
 }

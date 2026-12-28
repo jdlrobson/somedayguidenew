@@ -5,7 +5,3 @@ Miskolc
 Nyíregyháza
 Pécs
 Szeged
-Kecskemét
-Székesfehérvár
-Hortobágy
-Aggtelek

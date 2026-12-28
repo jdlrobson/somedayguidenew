@@ -1225,7 +1225,69 @@
 		},
 		"Mtwapa": {
 			"lat": -3.9497,
-			"lon": 39.7448
+			"lon": 39.7448,
+			"climate": [
+				{
+					"high": 32,
+					"low": 23,
+					"precipitation": 22
+				},
+				{
+					"high": 32,
+					"low": 23,
+					"precipitation": 10
+				},
+				{
+					"high": 33,
+					"low": 24,
+					"precipitation": 63
+				},
+				{
+					"high": 31,
+					"low": 24,
+					"precipitation": 225
+				},
+				{
+					"high": 30,
+					"low": 23,
+					"precipitation": 300
+				},
+				{
+					"high": 29,
+					"low": 21,
+					"precipitation": 115
+				},
+				{
+					"high": 28,
+					"low": 20,
+					"precipitation": 90
+				},
+				{
+					"high": 28,
+					"low": 20,
+					"precipitation": 85
+				},
+				{
+					"high": 29,
+					"low": 21,
+					"precipitation": 70
+				},
+				{
+					"high": 30,
+					"low": 22,
+					"precipitation": 105
+				},
+				{
+					"high": 31,
+					"low": 23,
+					"precipitation": 95
+				},
+				{
+					"high": 32,
+					"low": 23,
+					"precipitation": 60
+				}
+			]
 		}
 	}
 }

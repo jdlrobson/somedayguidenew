@@ -957,34 +957,6 @@
 			],
 			"lat": 50.85,
 			"lon": 2.73333333
-		},
-		"Namur": {
-			"lat": 50.4667,
-			"lon": 4.8667
-		},
-		"Tervuren": {
-			"lat": 50.82419,
-			"lon": 4.514
-		},
-		"Grimbergen": {
-			"lat": 50.9333,
-			"lon": 4.3833
-		},
-		"Dinant": {
-			"lat": 50.2667,
-			"lon": 4.9167
-		},
-		"Pajottenland": {
-			"lat": 50.78333333,
-			"lon": 4.11666667
-		},
-		"Flemish Brabant": {
-			"lat": 50.9167,
-			"lon": 4.5833
-		},
-		"Luxembourg (Belgium)": {
-			"lat": 49.9167,
-			"lon": 5.4167
 		}
 	}
 }
