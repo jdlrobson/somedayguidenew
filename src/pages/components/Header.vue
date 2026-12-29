@@ -5,6 +5,7 @@ import { getCountriesInRegion } from '../../utils';
 import Map from './Map.vue'
 const props = defineProps({
   title: String,
+  hideMap: Boolean,
   hero: String,
   zoom: Number,
   center: Array,
@@ -44,7 +45,7 @@ const center = props.center || calculateAveragePosition( places );
     <p>we will see</p>
     <h1>{{ title }}</h1>
     <span>{{  hero }}</span>
-    <img @click="toggleMap" class="mapBtn" src="./mapicon.png">
+    <img v-if="!hideMap" @click="toggleMap" class="mapBtn" src="./mapicon.png">
     </div>
     <slot />
   </header>
