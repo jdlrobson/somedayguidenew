@@ -4832,12 +4832,7 @@
 				"text": "OK Travel"
 			}
 		],
-		"destinations": [
-			"Chongqing",
-			"Beijing",
-			"Shanghai",
-			"Tianjin"
-		],
+		"destinations": [],
 		"blogs": [
 			192,
 			128,
@@ -4872,10 +4867,10 @@
 			],
 			"currency": "CNY"
 		},
-		"snippets": 48,
+		"snippets": 49,
 		"zoom": 3,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Gateofheavenlypeace.JPG",
-		"updated": "2026-12-29T00:44:38.963Z",
+		"updated": "2026-12-29T16:21:38.203Z",
 		"climate": [
 			{
 				"precipitation": 65.7,
@@ -9682,10 +9677,10 @@
 			1584,
 			1575
 		],
-		"snippets": 10,
+		"snippets": 11,
 		"zoom": 8,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:The_Colors_of_Grenada_-_panoramio.jpg",
-		"updated": "2026-12-28T02:05:35.483Z",
+		"updated": "2026-12-29T16:42:44.486Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -16237,7 +16232,7 @@
 		"snippets": 14,
 		"zoom": 3,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:USMC-100903-M-1294R-001.jpg",
-		"updated": "2026-12-28T01:59:48.625Z",
+		"updated": "2026-12-29T16:18:02.977Z",
 		"climate": [
 			{
 				"precipitation": 5,
@@ -16999,7 +16994,7 @@
 		"snippets": 1,
 		"zoom": 8,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Nauru%2807%29.jpg",
-		"updated": "2025-08-23T04:17:13.793Z",
+		"updated": "2026-12-29T16:18:02.980Z",
 		"climate": [
 			{
 				"precipitation": 280,
@@ -24444,7 +24439,7 @@
 		"snippets": 0,
 		"zoom": 6,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Northern_end_of_Onetahuti_Beach_towards_Tonga_Island.jpg",
-		"updated": "2025-08-23T04:25:50.624Z",
+		"updated": "2026-12-29T16:18:02.995Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -24560,10 +24555,10 @@
 			],
 			"currency": "TTD"
 		},
-		"snippets": 12,
+		"snippets": 13,
 		"zoom": 7,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Paria_Arch.JPG",
-		"updated": "2026-12-28T00:44:39.672Z",
+		"updated": "2026-12-29T16:42:44.533Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -25660,9 +25655,9 @@
 				"Welsh"
 			]
 		},
-		"snippets": 15,
+		"snippets": 16,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Edinburgh._View_from_Calton_Hill.jpg",
-		"updated": "2026-12-28T22:57:14.060Z",
+		"updated": "2026-12-29T16:50:14.493Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -25850,9 +25845,7 @@
 				"text": "Trailways"
 			}
 		],
-		"destinations": [
-			"Washington, D.C."
-		],
+		"destinations": [],
 		"wb": "Q30",
 		"neighbors": [
 			"Mexico",
@@ -25873,9 +25866,9 @@
 				"American English"
 			]
 		},
-		"snippets": 53,
+		"snippets": 60,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:WhiteHouseSouthFacade.JPG",
-		"updated": "2026-11-23T12:33:40.643Z",
+		"updated": "2026-12-29T16:50:40.372Z",
 		"climate": [
 			{
 				"precipitation": 38.1,
