@@ -1,0 +1,209 @@
+{
+	"seenL": 0,
+	"seen": 0,
+	"places": {
+		"Turpan": {
+			"climate": [
+				{
+					"high": -2.3,
+					"low": -10.3,
+					"precipitation": 0.9
+				},
+				{
+					"high": 7,
+					"low": -3.5,
+					"precipitation": 0.5
+				},
+				{
+					"high": 17.9,
+					"low": 5.9,
+					"precipitation": 0.7
+				},
+				{
+					"high": 27.8,
+					"low": 14.2,
+					"precipitation": 0.9
+				},
+				{
+					"high": 33.9,
+					"low": 19.8,
+					"precipitation": 1
+				},
+				{
+					"high": 38.8,
+					"low": 24.7,
+					"precipitation": 2.6
+				},
+				{
+					"high": 40.5,
+					"low": 26.5,
+					"precipitation": 2
+				},
+				{
+					"high": 39,
+					"low": 24.6,
+					"precipitation": 2
+				},
+				{
+					"high": 32.6,
+					"low": 18.4,
+					"precipitation": 1.4
+				},
+				{
+					"high": 22.5,
+					"low": 9.1,
+					"precipitation": 1.2
+				},
+				{
+					"high": 10.3,
+					"low": 0.3,
+					"precipitation": 0.6
+				},
+				{
+					"high": -0.4,
+					"low": -7.6,
+					"precipitation": 0.9
+				}
+			],
+			"lat": 43.0214,
+			"lon": 89.1079
+		},
+		"Urumqi": {
+			"climate": [
+				{
+					"precipitation": 19,
+					"low": -16,
+					"high": -7
+				},
+				{
+					"precipitation": 14,
+					"low": -12,
+					"high": -4
+				},
+				{
+					"precipitation": 19,
+					"low": -3,
+					"high": 5
+				},
+				{
+					"precipitation": 38,
+					"low": 7,
+					"high": 17
+				},
+				{
+					"precipitation": 41,
+					"low": 12,
+					"high": 23
+				},
+				{
+					"precipitation": 49,
+					"low": 17,
+					"high": 28
+				},
+				{
+					"precipitation": 35,
+					"low": 19,
+					"high": 30
+				},
+				{
+					"precipitation": 30,
+					"low": 18,
+					"high": 29
+				},
+				{
+					"precipitation": 30,
+					"low": 12,
+					"high": 23
+				},
+				{
+					"precipitation": 24,
+					"low": 5,
+					"high": 14
+				},
+				{
+					"precipitation": 24,
+					"low": -4,
+					"high": 3
+				},
+				{
+					"precipitation": 25,
+					"low": -13,
+					"high": -5
+				}
+			],
+			"lat": 43.907222,
+			"lon": 87.474167
+		},
+		"Kashgar": {
+			"climate": [
+				{
+					"precipitation": 3.3,
+					"low": -10,
+					"high": 0
+				},
+				{
+					"precipitation": 6.2,
+					"low": -5,
+					"high": 6
+				},
+				{
+					"precipitation": 5.7,
+					"low": 3,
+					"high": 15
+				},
+				{
+					"precipitation": 6.4,
+					"low": 10,
+					"high": 23
+				},
+				{
+					"precipitation": 14,
+					"low": 14,
+					"high": 27
+				},
+				{
+					"precipitation": 9.4,
+					"low": 18,
+					"high": 31
+				},
+				{
+					"precipitation": 11,
+					"low": 20,
+					"high": 32
+				},
+				{
+					"precipitation": 11,
+					"low": 18,
+					"high": 31
+				},
+				{
+					"precipitation": 7.8,
+					"low": 14,
+					"high": 27
+				},
+				{
+					"precipitation": 4.7,
+					"low": 7,
+					"high": 20
+				},
+				{
+					"precipitation": 2.8,
+					"low": -1,
+					"high": 11
+				},
+				{
+					"precipitation": 2.7,
+					"low": -7,
+					"high": 2
+				}
+			],
+			"lat": 39.543056,
+			"lon": 76.02
+		}
+	},
+	"snippets": [],
+	"note": "n/a",
+	"zoom": 3,
+	"lat": 42.157226,
+	"lon": 84.200689
+}

@@ -1,0 +1,154 @@
+{
+	"seenL": 0,
+	"seen": 0,
+	"places": {
+		"Xiamen": {
+			"climate": [
+				{
+					"precipitation": 42,
+					"low": 11,
+					"high": 18
+				},
+				{
+					"precipitation": 70,
+					"low": 11,
+					"high": 18
+				},
+				{
+					"precipitation": 99,
+					"low": 13,
+					"high": 20
+				},
+				{
+					"precipitation": 120,
+					"low": 17,
+					"high": 24
+				},
+				{
+					"precipitation": 171,
+					"low": 21,
+					"high": 28
+				},
+				{
+					"precipitation": 203,
+					"low": 24,
+					"high": 30
+				},
+				{
+					"precipitation": 131,
+					"low": 26,
+					"high": 33
+				},
+				{
+					"precipitation": 216,
+					"low": 25,
+					"high": 32
+				},
+				{
+					"precipitation": 122,
+					"low": 24,
+					"high": 31
+				},
+				{
+					"precipitation": 49,
+					"low": 21,
+					"high": 28
+				},
+				{
+					"precipitation": 37,
+					"low": 17,
+					"high": 24
+				},
+				{
+					"precipitation": 43,
+					"low": 13,
+					"high": 20
+				}
+			],
+			"lat": 24.535,
+			"lon": 118.128
+		},
+		"Fuzhou": {
+			"climate": [
+				{
+					"precipitation": 56,
+					"low": 9,
+					"high": 16
+				},
+				{
+					"precipitation": 79,
+					"low": 9,
+					"high": 17
+				},
+				{
+					"precipitation": 130,
+					"low": 11,
+					"high": 19
+				},
+				{
+					"precipitation": 140,
+					"low": 16,
+					"high": 24
+				},
+				{
+					"precipitation": 189,
+					"low": 20,
+					"high": 28
+				},
+				{
+					"precipitation": 229,
+					"low": 24,
+					"high": 31
+				},
+				{
+					"precipitation": 150,
+					"low": 26,
+					"high": 35
+				},
+				{
+					"precipitation": 193,
+					"low": 26,
+					"high": 34
+				},
+				{
+					"precipitation": 133,
+					"low": 24,
+					"high": 31
+				},
+				{
+					"precipitation": 49,
+					"low": 20,
+					"high": 27
+				},
+				{
+					"precipitation": 51,
+					"low": 16,
+					"high": 23
+				},
+				{
+					"precipitation": 43,
+					"low": 11,
+					"high": 18
+				}
+			],
+			"lat": 25.9313,
+			"lon": 119.6685
+		}
+	},
+	"snippets": [
+		{
+			"id": "31",
+			"text": "<small>[from en.wikipedia.org]:</small> Gulangyu, Gulang or Kulangsu is a pedestrian-only island off the coast of Xiamen, Fujian Province in southeastern China. A UNESCO World Cultural Heritage Site, the island is about 2 km2 (0.77 sq mi) in area, and is reached by an 8-minute ferry ride from downtown Xiamen. Although only about 20,000 people live on the island, Gulangyu is a major domestic tourist destination, attracting more than 10 million visitors per year, and making it one of China's most visited tourist attractions. Gulangyu not only bans cars, but also bicycles. The only vehicles permitted are small electric buggies and electric government service vehicles.",
+			"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/%E9%BC%93%E6%B5%AA%E5%B1%BF_-_panoramio.jpg/320px-%E9%BC%93%E6%B5%AA%E5%B1%BF_-_panoramio.jpg",
+			"source": "",
+			"type": "url",
+			"embed": false,
+			"title": "Gulangyu",
+			"url": "https://en.wikipedia.org/wiki/Gulangyu"
+		}
+	],
+	"note": "n/a",
+	"zoom": 3,
+	"lat": 25.233150000000002,
+	"lon": 118.89824999999999
+}

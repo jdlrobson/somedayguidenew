@@ -1,0 +1,79 @@
+{
+	"seenL": 0,
+	"seen": 1,
+	"places": {
+		"Macau": {
+			"seenL": 0,
+			"seen": 1,
+			"climate": [
+				{
+					"precipitation": 34,
+					"low": 13,
+					"high": 19
+				},
+				{
+					"precipitation": 44,
+					"low": 14,
+					"high": 19
+				},
+				{
+					"precipitation": 80,
+					"low": 17,
+					"high": 21
+				},
+				{
+					"precipitation": 154,
+					"low": 20,
+					"high": 25
+				},
+				{
+					"precipitation": 286,
+					"low": 24,
+					"high": 29
+				},
+				{
+					"precipitation": 374,
+					"low": 26,
+					"high": 31
+				},
+				{
+					"precipitation": 291,
+					"low": 26,
+					"high": 31
+				},
+				{
+					"precipitation": 331,
+					"low": 26,
+					"high": 32
+				},
+				{
+					"precipitation": 228,
+					"low": 25,
+					"high": 31
+				},
+				{
+					"precipitation": 75,
+					"low": 23,
+					"high": 29
+				},
+				{
+					"precipitation": 39,
+					"low": 19,
+					"high": 25
+				},
+				{
+					"precipitation": 31,
+					"low": 14,
+					"high": 20
+				}
+			],
+			"lat": 22.197075,
+			"lon": 113.558911
+		}
+	},
+	"snippets": [],
+	"note": "n/a",
+	"zoom": 3,
+	"lat": 22.197075,
+	"lon": 113.558911
+}

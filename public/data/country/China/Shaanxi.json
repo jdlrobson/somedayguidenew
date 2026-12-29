@@ -1,0 +1,77 @@
+{
+	"seenL": 0,
+	"seen": 0,
+	"places": {
+		"Xi'an": {
+			"climate": [
+				{
+					"precipitation": 8.8,
+					"low": -4,
+					"high": 5
+				},
+				{
+					"precipitation": 13,
+					"low": -1,
+					"high": 9
+				},
+				{
+					"precipitation": 28,
+					"low": 4,
+					"high": 16
+				},
+				{
+					"precipitation": 50,
+					"low": 9,
+					"high": 22
+				},
+				{
+					"precipitation": 68,
+					"low": 14,
+					"high": 27
+				},
+				{
+					"precipitation": 86,
+					"low": 19,
+					"high": 32
+				},
+				{
+					"precipitation": 104,
+					"low": 22,
+					"high": 33
+				},
+				{
+					"precipitation": 97,
+					"low": 21,
+					"high": 31
+				},
+				{
+					"precipitation": 117,
+					"low": 16,
+					"high": 25
+				},
+				{
+					"precipitation": 67,
+					"low": 10,
+					"high": 19
+				},
+				{
+					"precipitation": 28,
+					"low": 3,
+					"high": 13
+				},
+				{
+					"precipitation": 6.5,
+					"low": -3,
+					"high": 7
+				}
+			],
+			"lat": 34.4437,
+			"lon": 108.7642
+		}
+	},
+	"snippets": [],
+	"note": "n/a",
+	"zoom": 3,
+	"lat": 34.4437,
+	"lon": 108.7642
+}

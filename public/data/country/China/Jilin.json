@@ -1,0 +1,143 @@
+{
+	"seenL": 0,
+	"seen": 0,
+	"places": {
+		"Changchun": {
+			"climate": [
+				{
+					"precipitation": 4.4,
+					"low": -19,
+					"high": -9
+				},
+				{
+					"precipitation": 6.1,
+					"low": -14,
+					"high": -4
+				},
+				{
+					"precipitation": 13,
+					"low": -6,
+					"high": 5
+				},
+				{
+					"precipitation": 22,
+					"low": 3,
+					"high": 15
+				},
+				{
+					"precipitation": 63,
+					"low": 11,
+					"high": 22
+				},
+				{
+					"precipitation": 122,
+					"low": 16,
+					"high": 27
+				},
+				{
+					"precipitation": 168,
+					"low": 20,
+					"high": 28
+				},
+				{
+					"precipitation": 132,
+					"low": 18,
+					"high": 27
+				},
+				{
+					"precipitation": 55,
+					"low": 11,
+					"high": 22
+				},
+				{
+					"precipitation": 25,
+					"low": 3,
+					"high": 14
+				},
+				{
+					"precipitation": 17,
+					"low": -7,
+					"high": 2
+				},
+				{
+					"precipitation": 8.2,
+					"low": -16,
+					"high": -7
+				}
+			],
+			"lat": 43.996111,
+			"lon": 125.685278
+		},
+		"Jilin City": {
+			"climate": [
+				{
+					"high": -9,
+					"low": -20.8,
+					"precipitation": 6.8
+				},
+				{
+					"high": -3.8,
+					"low": -16.5,
+					"precipitation": 8.5
+				},
+				{
+					"high": 4.2,
+					"low": -6.7,
+					"precipitation": 16.4
+				},
+				{
+					"high": 14.5,
+					"low": 2.1,
+					"precipitation": 31.6
+				},
+				{
+					"high": 21.6,
+					"low": 9.2,
+					"precipitation": 66.8
+				},
+				{
+					"high": 26.2,
+					"low": 15.3,
+					"precipitation": 111.4
+				},
+				{
+					"high": 28.1,
+					"low": 18.9,
+					"precipitation": 156.7
+				},
+				{
+					"high": 26.9,
+					"low": 17.3,
+					"precipitation": 154.7
+				},
+				{
+					"high": 22.2,
+					"low": 9.9,
+					"precipitation": 66.5
+				},
+				{
+					"high": 13.8,
+					"low": 2,
+					"precipitation": 33.5
+				},
+				{
+					"high": 2.4,
+					"low": -7.6,
+					"precipitation": 23.4
+				},
+				{
+					"high": -6.5,
+					"low": -17.2,
+					"precipitation": 11.3
+				}
+			],
+			"lat": 43.8381,
+			"lon": 126.5497
+		}
+	},
+	"snippets": [],
+	"note": "n/a",
+	"zoom": 3,
+	"lat": 43.9171055,
+	"lon": 126.117489
+}

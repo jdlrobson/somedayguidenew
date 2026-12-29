@@ -1,0 +1,209 @@
+{
+	"seenL": 0,
+	"seen": 0,
+	"places": {
+		"Shenyang": {
+			"climate": [
+				{
+					"precipitation": 6,
+					"low": -17,
+					"high": -5
+				},
+				{
+					"precipitation": 9.7,
+					"low": -12,
+					"high": 0
+				},
+				{
+					"precipitation": 17,
+					"low": -4,
+					"high": 8
+				},
+				{
+					"precipitation": 35,
+					"low": 4,
+					"high": 17
+				},
+				{
+					"precipitation": 64,
+					"low": 12,
+					"high": 24
+				},
+				{
+					"precipitation": 93,
+					"low": 17,
+					"high": 28
+				},
+				{
+					"precipitation": 167,
+					"low": 21,
+					"high": 30
+				},
+				{
+					"precipitation": 167,
+					"low": 19,
+					"high": 29
+				},
+				{
+					"precipitation": 51,
+					"low": 12,
+					"high": 24
+				},
+				{
+					"precipitation": 44,
+					"low": 4,
+					"high": 16
+				},
+				{
+					"precipitation": 23,
+					"low": -5,
+					"high": 6
+				},
+				{
+					"precipitation": 12,
+					"low": -14,
+					"high": -3
+				}
+			],
+			"lat": 41.64,
+			"lon": 123.483611
+		},
+		"Chaoyang": {
+			"climate": [
+				{
+					"precipitation": 1.5,
+					"low": -15,
+					"high": -1
+				},
+				{
+					"precipitation": 2.3,
+					"low": -11,
+					"high": 3
+				},
+				{
+					"precipitation": 6.4,
+					"low": -3,
+					"high": 11
+				},
+				{
+					"precipitation": 23,
+					"low": 5,
+					"high": 19
+				},
+				{
+					"precipitation": 46,
+					"low": 12,
+					"high": 26
+				},
+				{
+					"precipitation": 91,
+					"low": 17,
+					"high": 29
+				},
+				{
+					"precipitation": 129,
+					"low": 21,
+					"high": 31
+				},
+				{
+					"precipitation": 101,
+					"low": 19,
+					"high": 30
+				},
+				{
+					"precipitation": 36,
+					"low": 12,
+					"high": 26
+				},
+				{
+					"precipitation": 23,
+					"low": 4,
+					"high": 18
+				},
+				{
+					"precipitation": 9.6,
+					"low": -5,
+					"high": 8
+				},
+				{
+					"precipitation": 1.5,
+					"low": -12,
+					"high": 0
+				}
+			],
+			"lat": 41.598169,
+			"lon": 120.379384
+		},
+		"Liaoyang": {
+			"climate": [
+				{
+					"precipitation": 6.6,
+					"low": -15,
+					"high": -4
+				},
+				{
+					"precipitation": 9.8,
+					"low": -10,
+					"high": 1
+				},
+				{
+					"precipitation": 16,
+					"low": -3,
+					"high": 8
+				},
+				{
+					"precipitation": 35,
+					"low": 5,
+					"high": 18
+				},
+				{
+					"precipitation": 61,
+					"low": 12,
+					"high": 24
+				},
+				{
+					"precipitation": 94,
+					"low": 18,
+					"high": 28
+				},
+				{
+					"precipitation": 154,
+					"low": 21,
+					"high": 30
+				},
+				{
+					"precipitation": 178,
+					"low": 20,
+					"high": 29
+				},
+				{
+					"precipitation": 61,
+					"low": 13,
+					"high": 25
+				},
+				{
+					"precipitation": 46,
+					"low": 5,
+					"high": 17
+				},
+				{
+					"precipitation": 26,
+					"low": -4,
+					"high": 7
+				},
+				{
+					"precipitation": 12,
+					"low": -12,
+					"high": -1
+				}
+			],
+			"lat": 41.279674,
+			"lon": 123.175795
+		}
+	},
+	"snippets": [],
+	"note": "n/a",
+	"zoom": 3,
+	"lat": 41.505947666666664,
+	"lon": 122.34626333333334
+}

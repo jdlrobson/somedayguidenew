@@ -1,0 +1,88 @@
+{
+	"seenL": 0,
+	"seen": 0,
+	"places": {
+		"Nanjing": {
+			"climate": [
+				{
+					"precipitation": 50,
+					"low": 0,
+					"high": 7
+				},
+				{
+					"precipitation": 54,
+					"low": 2,
+					"high": 10
+				},
+				{
+					"precipitation": 80,
+					"low": 6,
+					"high": 15
+				},
+				{
+					"precipitation": 82,
+					"low": 12,
+					"high": 21
+				},
+				{
+					"precipitation": 84,
+					"low": 17,
+					"high": 27
+				},
+				{
+					"precipitation": 193,
+					"low": 21,
+					"high": 29
+				},
+				{
+					"precipitation": 227,
+					"low": 25,
+					"high": 32
+				},
+				{
+					"precipitation": 159,
+					"low": 25,
+					"high": 32
+				},
+				{
+					"precipitation": 73,
+					"low": 20,
+					"high": 28
+				},
+				{
+					"precipitation": 56,
+					"low": 14,
+					"high": 23
+				},
+				{
+					"precipitation": 52,
+					"low": 8,
+					"high": 17
+				},
+				{
+					"precipitation": 35,
+					"low": 2,
+					"high": 10
+				}
+			],
+			"lat": 31.742222,
+			"lon": 118.861944
+		}
+	},
+	"snippets": [
+		{
+			"id": "35",
+			"text": "<small>[from en.wikipedia.org]:</small> Water Towns, also called Canal Towns, are certain ancient and historic towns in China known for their bridges, rivers, and canals. Such towns exist in many regions in China, although those in Jiangsu and Zhejiang provinces are often the most renowned.",
+			"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Luzhi_Canal_Town_7.jpg/320px-Luzhi_Canal_Town_7.jpg",
+			"source": "",
+			"type": "url",
+			"embed": false,
+			"title": "Water town (China)",
+			"url": "https://en.wikipedia.org/wiki/Water_town_(China)"
+		}
+	],
+	"note": "n/a",
+	"zoom": 3,
+	"lat": 31.742222,
+	"lon": 118.861944
+}

@@ -1,0 +1,77 @@
+{
+	"seenL": 0,
+	"seen": 0,
+	"places": {
+		"Yinchuan": {
+			"climate": [
+				{
+					"precipitation": 1.3,
+					"low": -12,
+					"high": 0
+				},
+				{
+					"precipitation": 2,
+					"low": -8,
+					"high": 5
+				},
+				{
+					"precipitation": 5.3,
+					"low": -1,
+					"high": 12
+				},
+				{
+					"precipitation": 9.2,
+					"low": 6,
+					"high": 20
+				},
+				{
+					"precipitation": 21,
+					"low": 11,
+					"high": 25
+				},
+				{
+					"precipitation": 28,
+					"low": 16,
+					"high": 29
+				},
+				{
+					"precipitation": 42,
+					"low": 19,
+					"high": 31
+				},
+				{
+					"precipitation": 41,
+					"low": 17,
+					"high": 29
+				},
+				{
+					"precipitation": 28,
+					"low": 12,
+					"high": 24
+				},
+				{
+					"precipitation": 11,
+					"low": 4,
+					"high": 17
+				},
+				{
+					"precipitation": 4.3,
+					"low": -3,
+					"high": 9
+				},
+				{
+					"precipitation": 1,
+					"low": -10,
+					"high": 1
+				}
+			],
+			"lat": 38.3228,
+			"lon": 106.3854
+		}
+	},
+	"snippets": [],
+	"note": "n/a",
+	"zoom": 3,
+	"lat": 38.3228,
+	"lon": 106.3854
+}

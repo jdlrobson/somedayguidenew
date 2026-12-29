@@ -4142,7 +4142,6 @@
 			"Pictou",
 			"Edmonton",
 			"Quebec City",
-			"Ontario",
 			"Churchill"
 		],
 		"wb": "Q16",
@@ -4161,7 +4160,7 @@
 		},
 		"snippets": 19,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:False_Creek_morning.jpg",
-		"updated": "2026-12-28T22:24:25.146Z",
+		"updated": "2026-12-29T00:37:15.996Z",
 		"climate": [
 			{
 				"heading": "Jan",
@@ -4833,7 +4832,12 @@
 				"text": "OK Travel"
 			}
 		],
-		"destinations": [],
+		"destinations": [
+			"Chongqing",
+			"Beijing",
+			"Shanghai",
+			"Tianjin"
+		],
 		"blogs": [
 			192,
 			128,
@@ -4871,7 +4875,7 @@
 		"snippets": 48,
 		"zoom": 3,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:Gateofheavenlypeace.JPG",
-		"updated": "2026-12-27T21:37:27.569Z",
+		"updated": "2026-12-29T00:44:38.963Z",
 		"climate": [
 			{
 				"precipitation": 65.7,

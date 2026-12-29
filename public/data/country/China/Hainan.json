@@ -1,0 +1,143 @@
+{
+	"seenL": 0,
+	"seen": 0,
+	"places": {
+		"Haikou": {
+			"climate": [
+				{
+					"precipitation": 24,
+					"low": 16,
+					"high": 21
+				},
+				{
+					"precipitation": 30,
+					"low": 17,
+					"high": 23
+				},
+				{
+					"precipitation": 43,
+					"low": 20,
+					"high": 27
+				},
+				{
+					"precipitation": 80,
+					"low": 23,
+					"high": 30
+				},
+				{
+					"precipitation": 191,
+					"low": 25,
+					"high": 33
+				},
+				{
+					"precipitation": 239,
+					"low": 26,
+					"high": 34
+				},
+				{
+					"precipitation": 248,
+					"low": 26,
+					"high": 33
+				},
+				{
+					"precipitation": 293,
+					"low": 26,
+					"high": 33
+				},
+				{
+					"precipitation": 269,
+					"low": 25,
+					"high": 31
+				},
+				{
+					"precipitation": 274,
+					"low": 24,
+					"high": 29
+				},
+				{
+					"precipitation": 60,
+					"low": 21,
+					"high": 26
+				},
+				{
+					"precipitation": 38,
+					"low": 18,
+					"high": 22
+				}
+			],
+			"lat": 19.934722,
+			"lon": 110.458889
+		},
+		"Hainan": {
+			"climate": [
+				{
+					"precipitation": 24,
+					"low": 16,
+					"high": 21
+				},
+				{
+					"precipitation": 30,
+					"low": 17,
+					"high": 23
+				},
+				{
+					"precipitation": 43,
+					"low": 20,
+					"high": 27
+				},
+				{
+					"precipitation": 80,
+					"low": 23,
+					"high": 30
+				},
+				{
+					"precipitation": 191,
+					"low": 25,
+					"high": 33
+				},
+				{
+					"precipitation": 239,
+					"low": 26,
+					"high": 34
+				},
+				{
+					"precipitation": 248,
+					"low": 26,
+					"high": 33
+				},
+				{
+					"precipitation": 293,
+					"low": 26,
+					"high": 33
+				},
+				{
+					"precipitation": 269,
+					"low": 25,
+					"high": 31
+				},
+				{
+					"precipitation": 274,
+					"low": 24,
+					"high": 29
+				},
+				{
+					"precipitation": 60,
+					"low": 21,
+					"high": 26
+				},
+				{
+					"precipitation": 38,
+					"low": 18,
+					"high": 22
+				}
+			],
+			"lat": 20.020157,
+			"lon": 110.330273
+		}
+	},
+	"snippets": [],
+	"note": "n/a",
+	"zoom": 3,
+	"lat": 19.977439500000003,
+	"lon": 110.394581
+}

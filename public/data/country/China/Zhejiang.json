@@ -1,0 +1,114 @@
+{
+	"seenL": 1,
+	"seen": 1,
+	"places": {
+		"Hangzhou": {
+			"climate": [
+				{
+					"precipitation": 93,
+					"low": 2,
+					"high": 9
+				},
+				{
+					"precipitation": 90,
+					"low": 4,
+					"high": 11
+				},
+				{
+					"precipitation": 136,
+					"low": 8,
+					"high": 16
+				},
+				{
+					"precipitation": 117,
+					"low": 13,
+					"high": 22
+				},
+				{
+					"precipitation": 127,
+					"low": 18,
+					"high": 27
+				},
+				{
+					"precipitation": 258,
+					"low": 22,
+					"high": 29
+				},
+				{
+					"precipitation": 168,
+					"low": 26,
+					"high": 34
+				},
+				{
+					"precipitation": 177,
+					"low": 25,
+					"high": 33
+				},
+				{
+					"precipitation": 113,
+					"low": 21,
+					"high": 29
+				},
+				{
+					"precipitation": 74,
+					"low": 16,
+					"high": 24
+				},
+				{
+					"precipitation": 75,
+					"low": 10,
+					"high": 18
+				},
+				{
+					"precipitation": 64,
+					"low": 4,
+					"high": 11
+				}
+			],
+			"lat": 30.229444,
+			"lon": 120.434444
+		}
+	},
+	"snippets": [
+		{
+			"id": "1789",
+			"text": "What do you do when your city is under shelter-in-place order? Grow emergency bean sprouts?Attempt to draw?Spread positivity in the neighbourhood? Been there, done that? How about, jumping into the past? Click onto a random folder of old travel images and let your memory run, backwards. It was the summer of 2015. Jon came to",
+			"src": "https://somedaywewillseetheworld.wordpress.com/wp-content/uploads/2020/05/img_4242b.jpg",
+			"source": "",
+			"type": "url",
+			"embed": false,
+			"title": "The Mount Mogan Green [I]",
+			"url": "https://somedaywewillseetheworld.wordpress.com/2020/05/25/the-mount-mogan-green-i/"
+		},
+		{
+			"id": "1802",
+			"text": "As we descended from the villa, we followed the true residents of Mount Mogan, who kindly led us to the waterfall. That was years before we knew about iNaturalist – a time where a beetle is a beetle (to us), with no name of its genus or subspecies. I knew Jon is a lover of",
+			"src": "https://somedaywewillseetheworld.wordpress.com/wp-content/uploads/2020/05/img_4433.jpg",
+			"source": "",
+			"type": "url",
+			"embed": false,
+			"title": "The Mount Mogan Green [II]",
+			"url": "https://somedaywewillseetheworld.wordpress.com/2020/05/26/the-mount-mogan-green-ii/"
+		},
+		{
+			"id": "23",
+			"src": "https://www.instagram.com/p/5VA9axs2Mk",
+			"source": "",
+			"type": "instagram",
+			"embed": true,
+			"title": "The world's fastest train"
+		},
+		{
+			"id": "29",
+			"src": "https://www.instagram.com/p/5VN_R_s2LQ",
+			"source": "",
+			"type": "instagram",
+			"embed": true,
+			"title": "bamboo forest"
+		}
+	],
+	"note": "n/a",
+	"zoom": 3,
+	"lat": 30.229444,
+	"lon": 120.434444
+}

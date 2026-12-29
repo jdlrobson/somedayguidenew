@@ -1,0 +1,143 @@
+{
+	"seenL": 0,
+	"seen": 0,
+	"places": {
+		"Qingdao": {
+			"climate": [
+				{
+					"precipitation": 10,
+					"low": -2,
+					"high": 3
+				},
+				{
+					"precipitation": 16,
+					"low": -1,
+					"high": 6
+				},
+				{
+					"precipitation": 18,
+					"low": 3,
+					"high": 10
+				},
+				{
+					"precipitation": 34,
+					"low": 9,
+					"high": 16
+				},
+				{
+					"precipitation": 64,
+					"low": 14,
+					"high": 21
+				},
+				{
+					"precipitation": 71,
+					"low": 19,
+					"high": 24
+				},
+				{
+					"precipitation": 159,
+					"low": 23,
+					"high": 28
+				},
+				{
+					"precipitation": 160,
+					"low": 23,
+					"high": 29
+				},
+				{
+					"precipitation": 69,
+					"low": 20,
+					"high": 26
+				},
+				{
+					"precipitation": 36,
+					"low": 14,
+					"high": 20
+				},
+				{
+					"precipitation": 35,
+					"low": 7,
+					"high": 13
+				},
+				{
+					"precipitation": 15,
+					"low": 0,
+					"high": 6
+				}
+			],
+			"lat": 36.0616,
+			"lon": 120.3179
+		},
+		"Jinan": {
+			"climate": [
+				{
+					"precipitation": 5,
+					"low": -5,
+					"high": 4
+				},
+				{
+					"precipitation": 10,
+					"low": -1,
+					"high": 8
+				},
+				{
+					"precipitation": 9.4,
+					"low": 4,
+					"high": 15
+				},
+				{
+					"precipitation": 34,
+					"low": 10,
+					"high": 22
+				},
+				{
+					"precipitation": 61,
+					"low": 16,
+					"high": 27
+				},
+				{
+					"precipitation": 83,
+					"low": 21,
+					"high": 32
+				},
+				{
+					"precipitation": 189,
+					"low": 23,
+					"high": 32
+				},
+				{
+					"precipitation": 160,
+					"low": 22,
+					"high": 30
+				},
+				{
+					"precipitation": 60,
+					"low": 17,
+					"high": 27
+				},
+				{
+					"precipitation": 27,
+					"low": 11,
+					"high": 21
+				},
+				{
+					"precipitation": 24,
+					"low": 4,
+					"high": 13
+				},
+				{
+					"precipitation": 6.5,
+					"low": -3,
+					"high": 6
+				}
+			],
+			"lat": 36.857222,
+			"lon": 117.216111
+		}
+	},
+	"snippets": [],
+	"note": "n/a",
+	"zoom": 3,
+	"lat": 36.459411,
+	"lon": 118.7670055
+}

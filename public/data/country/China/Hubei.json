@@ -1,0 +1,77 @@
+{
+	"seenL": 0,
+	"seen": 0,
+	"places": {
+		"Wuhan": {
+			"climate": [
+				{
+					"precipitation": 53,
+					"low": 1,
+					"high": 8
+				},
+				{
+					"precipitation": 66,
+					"low": 4,
+					"high": 11
+				},
+				{
+					"precipitation": 91,
+					"low": 8,
+					"high": 16
+				},
+				{
+					"precipitation": 138,
+					"low": 14,
+					"high": 23
+				},
+				{
+					"precipitation": 161,
+					"low": 19,
+					"high": 27
+				},
+				{
+					"precipitation": 213,
+					"low": 23,
+					"high": 30
+				},
+				{
+					"precipitation": 256,
+					"low": 26,
+					"high": 33
+				},
+				{
+					"precipitation": 106,
+					"low": 25,
+					"high": 33
+				},
+				{
+					"precipitation": 72,
+					"low": 21,
+					"high": 29
+				},
+				{
+					"precipitation": 66,
+					"low": 15,
+					"high": 23
+				},
+				{
+					"precipitation": 58,
+					"low": 8,
+					"high": 17
+				},
+				{
+					"precipitation": 31,
+					"low": 3,
+					"high": 11
+				}
+			],
+			"lat": 30.552201,
+			"lon": 114.282787
+		}
+	},
+	"snippets": [],
+	"note": "n/a",
+	"zoom": 3,
+	"lat": 30.552201,
+	"lon": 114.282787
+}

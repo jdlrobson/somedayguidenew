@@ -1,0 +1,77 @@
+{
+	"seenL": 0,
+	"seen": 0,
+	"places": {
+		"Lanzhou": {
+			"climate": [
+				{
+					"precipitation": 1.7,
+					"low": -8,
+					"high": 2
+				},
+				{
+					"precipitation": 3,
+					"low": -4,
+					"high": 8
+				},
+				{
+					"precipitation": 6.7,
+					"low": 2,
+					"high": 14
+				},
+				{
+					"precipitation": 16,
+					"low": 7,
+					"high": 21
+				},
+				{
+					"precipitation": 39,
+					"low": 12,
+					"high": 25
+				},
+				{
+					"precipitation": 44,
+					"low": 16,
+					"high": 29
+				},
+				{
+					"precipitation": 64,
+					"low": 18,
+					"high": 30
+				},
+				{
+					"precipitation": 66,
+					"low": 17,
+					"high": 29
+				},
+				{
+					"precipitation": 44,
+					"low": 13,
+					"high": 24
+				},
+				{
+					"precipitation": 22,
+					"low": 6,
+					"high": 18
+				},
+				{
+					"precipitation": 2.7,
+					"low": -1,
+					"high": 10
+				},
+				{
+					"precipitation": 0.7,
+					"low": -7,
+					"high": 4
+				}
+			],
+			"lat": 36.5075,
+			"lon": 103.619444
+		}
+	},
+	"snippets": [],
+	"note": "n/a",
+	"zoom": 3,
+	"lat": 36.5075,
+	"lon": 103.619444
+}

@@ -1,0 +1,155 @@
+{
+	"seenL": 0,
+	"seen": 0,
+	"places": {
+		"Chengdu": {
+			"climate": [
+				{
+					"heading": "Jan",
+					"precipitation": 8,
+					"high": 10,
+					"low": 3
+				},
+				{
+					"heading": "Feb",
+					"precipitation": 12,
+					"high": 12,
+					"low": 5
+				},
+				{
+					"heading": "Mar",
+					"precipitation": 20,
+					"high": 17,
+					"low": 8
+				},
+				{
+					"heading": "Apr",
+					"precipitation": 44,
+					"high": 22,
+					"low": 13
+				},
+				{
+					"heading": "May",
+					"precipitation": 79,
+					"high": 26,
+					"low": 17
+				},
+				{
+					"heading": "Jun",
+					"precipitation": 107,
+					"high": 28,
+					"low": 20
+				},
+				{
+					"heading": "Jul",
+					"precipitation": 225,
+					"high": 30,
+					"low": 22
+				},
+				{
+					"heading": "Aug",
+					"precipitation": 201,
+					"high": 30,
+					"low": 22
+				},
+				{
+					"heading": "Sep",
+					"precipitation": 119,
+					"high": 25,
+					"low": 19
+				},
+				{
+					"heading": "Oct",
+					"precipitation": 35,
+					"high": 21,
+					"low": 14
+				},
+				{
+					"heading": "Nov",
+					"precipitation": 16,
+					"high": 16,
+					"low": 9
+				},
+				{
+					"heading": "Dec",
+					"precipitation": 5,
+					"high": 11,
+					"low": 4
+				}
+			],
+			"lat": 30.66,
+			"lon": 104.06333333
+		},
+		"Leshan": {
+			"climate": [
+				{
+					"precipitation": 15,
+					"low": 6,
+					"high": 11
+				},
+				{
+					"precipitation": 21,
+					"low": 8,
+					"high": 14
+				},
+				{
+					"precipitation": 36,
+					"low": 12,
+					"high": 18
+				},
+				{
+					"precipitation": 79,
+					"low": 16,
+					"high": 23
+				},
+				{
+					"precipitation": 127,
+					"low": 19,
+					"high": 27
+				},
+				{
+					"precipitation": 166,
+					"low": 21,
+					"high": 29
+				},
+				{
+					"precipitation": 270,
+					"low": 23,
+					"high": 30
+				},
+				{
+					"precipitation": 272,
+					"low": 23,
+					"high": 30
+				},
+				{
+					"precipitation": 149,
+					"low": 20,
+					"high": 27
+				},
+				{
+					"precipitation": 63,
+					"low": 16,
+					"high": 22
+				},
+				{
+					"precipitation": 24,
+					"low": 12,
+					"high": 17
+				},
+				{
+					"precipitation": 11,
+					"low": 7,
+					"high": 12
+				}
+			],
+			"lat": 29.60458,
+			"lon": 103.709888
+		}
+	},
+	"snippets": [],
+	"note": "n/a",
+	"zoom": 3,
+	"lat": 30.132289999999998,
+	"lon": 103.886610665
+}

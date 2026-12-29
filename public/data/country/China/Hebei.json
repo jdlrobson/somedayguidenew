@@ -1,0 +1,275 @@
+{
+	"seenL": 0,
+	"seen": 0,
+	"places": {
+		"Shijiazhuang": {
+			"climate": [
+				{
+					"precipitation": 3.8,
+					"low": -5,
+					"high": 4
+				},
+				{
+					"precipitation": 6,
+					"low": -2,
+					"high": 8
+				},
+				{
+					"precipitation": 10,
+					"low": 4,
+					"high": 15
+				},
+				{
+					"precipitation": 26,
+					"low": 11,
+					"high": 22
+				},
+				{
+					"precipitation": 37,
+					"low": 17,
+					"high": 28
+				},
+				{
+					"precipitation": 58,
+					"low": 21,
+					"high": 32
+				},
+				{
+					"precipitation": 141,
+					"low": 24,
+					"high": 33
+				},
+				{
+					"precipitation": 139,
+					"low": 22,
+					"high": 31
+				},
+				{
+					"precipitation": 59,
+					"low": 17,
+					"high": 27
+				},
+				{
+					"precipitation": 28,
+					"low": 10,
+					"high": 21
+				},
+				{
+					"precipitation": 17,
+					"low": 2,
+					"high": 12
+				},
+				{
+					"precipitation": 4.2,
+					"low": -3,
+					"high": 5
+				}
+			],
+			"lat": 38.280833,
+			"lon": 114.696667
+		},
+		"Chengde": {
+			"climate": [
+				{
+					"high": -1.4,
+					"low": -14.4,
+					"precipitation": 1.5
+				},
+				{
+					"high": 3.4,
+					"low": -10.6,
+					"precipitation": 3.9
+				},
+				{
+					"high": 11.1,
+					"low": -3.5,
+					"precipitation": 7.9
+				},
+				{
+					"high": 19.6,
+					"low": 4.3,
+					"precipitation": 22.7
+				},
+				{
+					"high": 26,
+					"low": 10.7,
+					"precipitation": 49.5
+				},
+				{
+					"high": 29.4,
+					"low": 15.9,
+					"precipitation": 95.7
+				},
+				{
+					"high": 30.7,
+					"low": 19.3,
+					"precipitation": 141.1
+				},
+				{
+					"high": 29.5,
+					"low": 17.7,
+					"precipitation": 101.5
+				},
+				{
+					"high": 24.9,
+					"low": 11.1,
+					"precipitation": 49.4
+				},
+				{
+					"high": 17.3,
+					"low": 3.1,
+					"precipitation": 30.9
+				},
+				{
+					"high": 7.2,
+					"low": -5.4,
+					"precipitation": 10.4
+				},
+				{
+					"high": -0.5,
+					"low": -12.6,
+					"precipitation": 2
+				}
+			],
+			"lat": 40.9875,
+			"lon": 117.9375
+		},
+		"Zhangjiakou": {
+			"climate": [
+				{
+					"precipitation": 2.5,
+					"low": -12,
+					"high": -2
+				},
+				{
+					"precipitation": 3.1,
+					"low": -9,
+					"high": 3
+				},
+				{
+					"precipitation": 9.1,
+					"low": -3,
+					"high": 10
+				},
+				{
+					"precipitation": 20,
+					"low": 5,
+					"high": 19
+				},
+				{
+					"precipitation": 38,
+					"low": 12,
+					"high": 25
+				},
+				{
+					"precipitation": 66,
+					"low": 17,
+					"high": 29
+				},
+				{
+					"precipitation": 102,
+					"low": 19,
+					"high": 30
+				},
+				{
+					"precipitation": 78,
+					"low": 18,
+					"high": 29
+				},
+				{
+					"precipitation": 58,
+					"low": 12,
+					"high": 24
+				},
+				{
+					"precipitation": 25,
+					"low": 5,
+					"high": 16
+				},
+				{
+					"precipitation": 8.7,
+					"low": -4,
+					"high": 7
+				},
+				{
+					"precipitation": 2.7,
+					"low": -11,
+					"high": -1
+				}
+			],
+			"lat": 40.739167,
+			"lon": 114.930833
+		},
+		"Qinhuangdao": {
+			"climate": [
+				{
+					"precipitation": 2.6,
+					"low": -11,
+					"high": 0
+				},
+				{
+					"precipitation": 4.3,
+					"low": -8,
+					"high": 3
+				},
+				{
+					"precipitation": 7.9,
+					"low": -1,
+					"high": 9
+				},
+				{
+					"precipitation": 24,
+					"low": 6,
+					"high": 16
+				},
+				{
+					"precipitation": 48,
+					"low": 12,
+					"high": 22
+				},
+				{
+					"precipitation": 86,
+					"low": 18,
+					"high": 26
+				},
+				{
+					"precipitation": 171,
+					"low": 22,
+					"high": 28
+				},
+				{
+					"precipitation": 164,
+					"low": 21,
+					"high": 29
+				},
+				{
+					"precipitation": 47,
+					"low": 15,
+					"high": 25
+				},
+				{
+					"precipitation": 28,
+					"low": 7,
+					"high": 19
+				},
+				{
+					"precipitation": 15,
+					"low": -1,
+					"high": 10
+				},
+				{
+					"precipitation": 3.6,
+					"low": -8,
+					"high": 2
+				}
+			],
+			"lat": 39.6664,
+			"lon": 119.059
+		}
+	},
+	"snippets": [],
+	"note": "n/a",
+	"zoom": 3,
+	"lat": 39.918475,
+	"lon": 116.656
+}

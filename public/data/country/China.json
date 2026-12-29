@@ -2,169 +2,1156 @@
 	"note": "<p>I met my Linzy here and she probably would have stayed in <strong>Lijiang</strong> forever if it wasn&#39;t for love and to be honest I wouldn&#39;t have blamed her.</p>\n<p>A place you can be very happy.</p>\n<p>If you have the good fortune to be here, escape the city.  Head to <strong>Dali</strong> or <strong>Lijiang</strong> or <strong>Shangri La</strong> and see the world at its most content. </p>\n",
 	"snippets": [
 		{
-			"id": "35",
-			"text": "<small>[from en.wikipedia.org]:</small> Water Towns, also called Canal Towns, are certain ancient and historic towns in China known for their bridges, rivers, and canals. Such towns exist in many regions in China, although those in Jiangsu and Zhejiang provinces are often the most renowned.",
-			"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Luzhi_Canal_Town_7.jpg/320px-Luzhi_Canal_Town_7.jpg",
+			"id": "1",
+			"src": "https://www.instagram.com/p/Bw0uJWCHllh",
+			"source": "",
+			"type": "instagram",
+			"embed": true,
+			"title": "Hutongs in Beijing"
+		},
+		{
+			"id": "10",
+			"src": "https://www.instagram.com/p/5SEf85s2GF",
+			"source": "",
+			"type": "instagram",
+			"embed": true,
+			"title": "Shanghai speakeasy"
+		},
+		{
+			"id": "1013",
+			"text": "Jetlagged, I tell Linzy I need a coffee. She takes me to what used to be an abattoir – an interesting place called 1933 Old Millfun. Now it's a trendy mall. The only cafe appears to have dogs – some kind of puppy cafe. I notice one of the dogs is actually a pig and",
+			"src": "https://somedaywewillseetheworld.files.wordpress.com/2019/10/2015-07-09-19.01.39.jpeg?h=200&crop=1",
 			"source": "",
 			"type": "url",
 			"embed": false,
-			"title": "Water town (China)",
-			"url": "https://en.wikipedia.org/wiki/Water_town_(China)"
+			"title": "Surprising Shanghai – drinks in books and pigs in cafes",
+			"url": "https://somedaywewillseetheworld.wordpress.com/?p=1013"
+		},
+		{
+			"id": "11",
+			"src": "https://www.instagram.com/p/5SEXy6M2F4",
+			"source": "",
+			"type": "instagram",
+			"embed": true,
+			"title": "Shanghai Movie Studio"
+		},
+		{
+			"id": "12",
+			"src": "https://www.instagram.com/p/5QlUoZs2He",
+			"source": "",
+			"type": "instagram",
+			"embed": true,
+			"title": "Early morning stroll"
+		},
+		{
+			"id": "13",
+			"src": "https://www.instagram.com/p/5M1izLM2Es",
+			"source": "",
+			"type": "instagram",
+			"embed": true,
+			"title": "Water calligraphy"
+		},
+		{
+			"id": "2",
+			"src": "https://www.instagram.com/p/Bdbf_Y6gkzZ",
+			"source": "",
+			"type": "instagram",
+			"embed": true,
+			"title": "Winter skies in Beijing"
+		},
+		{
+			"id": "24",
+			"src": "https://www.instagram.com/p/5Hu81IM2Gs/",
+			"source": "",
+			"type": "instagram",
+			"embed": true,
+			"title": "Pig Cafe in Shanghai"
+		},
+		{
+			"id": "25",
+			"src": "https://www.instagram.com/p/Bu8IB04D-iU",
+			"source": "",
+			"type": "instagram",
+			"embed": true,
+			"title": "Shanghai Press Check"
+		},
+		{
+			"id": "27",
+			"src": "https://www.instagram.com/p/BdT3bvFge-3/",
+			"source": "",
+			"type": "instagram",
+			"embed": true,
+			"title": "Jianbing"
+		},
+		{
+			"id": "28",
+			"src": "https://www.instagram.com/p/BdWY-1qA26R/",
+			"source": "",
+			"type": "instagram",
+			"embed": true,
+			"title": "Frozen lakes"
+		},
+		{
+			"id": "3",
+			"src": "https://www.instagram.com/p/BdWaxAhgXnD",
+			"source": "",
+			"type": "instagram",
+			"embed": true,
+			"title": "Peking Duck in Beijing"
+		},
+		{
+			"id": "33",
+			"text": "Why walk on this historical site when you can zoom down instead? <small>[image from Atlas Obscura]</small>",
+			"src": "https://img.atlasobscura.com/nXpuq6Ly0sMafW3vIJE40K-gh_SmKtuyb_p1bimKzHs/rt:fit/w:600/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9iNGJh/NDE3ZWY2NjBiNjRk/NGVfVG9ib2dnYW5f/cmlkZV9hdF9NdXRp/YW55dV9zZWN0aW9u/X29mX0dyZWF0X1dh/bGxfb2ZfQ2hpbmEg/KDEpLmpwZw.jpg",
+			"source": "",
+			"type": "url",
+			"embed": false,
+			"title": "Slide Down the Great Wall of China",
+			"url": "https://www.atlasobscura.com/places/great-wall-slide"
+		},
+		{
+			"id": "4",
+			"src": "https://www.instagram.com/p/BdWY_scA3iu",
+			"source": "",
+			"type": "instagram",
+			"embed": true,
+			"title": "Oranges on ice"
+		},
+		{
+			"id": "5",
+			"src": "https://www.instagram.com/p/BdUFNTGg_kh",
+			"source": "",
+			"type": "instagram",
+			"embed": true,
+			"title": "Window cat in Beijing"
+		},
+		{
+			"id": "6",
+			"src": "https://www.instagram.com/p/BdUUFg2ArVB",
+			"source": "",
+			"type": "instagram",
+			"embed": true,
+			"title": "Friend in Beijing"
+		},
+		{
+			"id": "7",
+			"src": "https://www.instagram.com/p/BdPoiq7Avtu",
+			"source": "",
+			"type": "instagram",
+			"embed": true,
+			"title": "Chinese Opera in Beijing"
+		},
+		{
+			"id": "8",
+			"src": "https://www.instagram.com/p/Bs57jTXDtDW",
+			"source": "",
+			"type": "instagram",
+			"embed": true,
+			"title": "Studying in Shanghai"
+		},
+		{
+			"id": "9",
+			"src": "https://www.instagram.com/p/5Vfd4Is2B8/",
+			"source": "",
+			"type": "instagram",
+			"embed": true,
+			"title": "Slaughterhouse in Shanghai"
 		}
 	],
-	"places": {},
-	"regions": [
-		{
-			"name": "Central China",
-			"seenL": 0,
-			"seen": 0,
+	"places": {
+		"Chongqing": {
 			"climate": [
 				{
-					"precipitation": 75,
-					"low": -3,
-					"high": 9
+					"precipitation": 21,
+					"low": 6,
+					"high": 10
 				},
 				{
-					"precipitation": 85,
-					"low": 4,
-					"high": 12
+					"precipitation": 22,
+					"low": 8,
+					"high": 14
 				},
 				{
-					"precipitation": 149,
-					"low": 5,
-					"high": 16
+					"precipitation": 56,
+					"low": 12,
+					"high": 19
 				},
 				{
-					"precipitation": 173,
-					"low": 11,
-					"high": 23
+					"precipitation": 103,
+					"low": 16,
+					"high": 24
 				},
 				{
-					"precipitation": 202,
-					"low": 17,
-					"high": 28
+					"precipitation": 143,
+					"low": 19,
+					"high": 27
 				},
 				{
-					"precipitation": 224,
-					"low": 21,
-					"high": 32
+					"precipitation": 212,
+					"low": 22,
+					"high": 30
 				},
 				{
-					"precipitation": 256,
-					"low": 24,
+					"precipitation": 174,
+					"low": 25,
 					"high": 34
 				},
 				{
-					"precipitation": 137,
-					"low": 23,
-					"high": 33
+					"precipitation": 126,
+					"low": 25,
+					"high": 34
 				},
 				{
-					"precipitation": 87,
-					"low": 17,
+					"precipitation": 125,
+					"low": 22,
 					"high": 29
 				},
 				{
-					"precipitation": 66,
-					"low": 11,
-					"high": 23
+					"precipitation": 95,
+					"low": 17,
+					"high": 22
 				},
 				{
-					"precipitation": 78,
-					"low": 4,
-					"high": 18
+					"precipitation": 50,
+					"low": 13,
+					"high": 17
 				},
 				{
-					"precipitation": 54,
-					"low": -1,
-					"high": 11
+					"precipitation": 25,
+					"low": 8,
+					"high": 12
 				}
 			],
-			"snippets": 0,
-			"lat": 31.087277666666665,
-			"lon": 113.77889666666665
+			"lat": 29.72107,
+			"lon": 106.63427
 		},
-		{
-			"name": "East China",
+		"Beijing": {
 			"seenL": 1,
 			"seen": 1,
 			"climate": [
 				{
+					"precipitation": 2.2,
+					"low": -7,
+					"high": 2
+				},
+				{
+					"precipitation": 5.8,
+					"low": -4,
+					"high": 6
+				},
+				{
+					"precipitation": 8.6,
+					"low": 2,
+					"high": 13
+				},
+				{
+					"precipitation": 22,
+					"low": 9,
+					"high": 21
+				},
+				{
+					"precipitation": 36,
+					"low": 15,
+					"high": 27
+				},
+				{
+					"precipitation": 72,
+					"low": 20,
+					"high": 31
+				},
+				{
+					"precipitation": 170,
+					"low": 23,
+					"high": 32
+				},
+				{
+					"precipitation": 113,
+					"low": 22,
+					"high": 31
+				},
+				{
+					"precipitation": 54,
+					"low": 16,
+					"high": 27
+				},
+				{
+					"precipitation": 29,
+					"low": 9,
+					"high": 19
+				},
+				{
+					"precipitation": 14,
+					"low": 1,
+					"high": 10
+				},
+				{
+					"precipitation": 2.2,
+					"low": -5,
+					"high": 4
+				}
+			],
+			"lat": 40.08,
+			"lon": 116.584444
+		},
+		"Shanghai": {
+			"seenL": 1,
+			"seen": 1,
+			"climate": [
+				{
+					"precipitation": 72,
+					"low": 3,
+					"high": 9
+				},
+				{
+					"precipitation": 65,
+					"low": 4,
+					"high": 11
+				},
+				{
+					"precipitation": 97,
+					"low": 8,
+					"high": 15
+				},
+				{
+					"precipitation": 84,
+					"low": 13,
+					"high": 21
+				},
+				{
+					"precipitation": 91,
+					"low": 18,
+					"high": 26
+				},
+				{
+					"precipitation": 225,
+					"low": 22,
+					"high": 29
+				},
+				{
+					"precipitation": 163,
+					"low": 26,
+					"high": 33
+				},
+				{
+					"precipitation": 226,
+					"low": 26,
+					"high": 33
+				},
+				{
+					"precipitation": 132,
+					"low": 23,
+					"high": 29
+				},
+				{
+					"precipitation": 70,
+					"low": 17,
+					"high": 24
+				},
+				{
+					"precipitation": 61,
+					"low": 11,
+					"high": 18
+				},
+				{
+					"precipitation": 50,
+					"low": 5,
+					"high": 11
+				}
+			],
+			"lat": 31.143333,
+			"lon": 121.805278
+		},
+		"Tianjin": {
+			"climate": [
+				{
+					"precipitation": 2.6,
+					"low": -7,
+					"high": 2
+				},
+				{
+					"precipitation": 6,
+					"low": -4,
+					"high": 6
+				},
+				{
+					"precipitation": 6.1,
+					"low": 2,
+					"high": 13
+				},
+				{
+					"precipitation": 23,
+					"low": 10,
+					"high": 21
+				},
+				{
+					"precipitation": 38,
+					"low": 16,
+					"high": 27
+				},
+				{
+					"precipitation": 78,
+					"low": 21,
+					"high": 30
+				},
+				{
+					"precipitation": 141,
+					"low": 24,
+					"high": 32
+				},
+				{
+					"precipitation": 122,
+					"low": 23,
+					"high": 31
+				},
+				{
+					"precipitation": 55,
+					"low": 17,
+					"high": 27
+				},
+				{
+					"precipitation": 33,
+					"low": 10,
+					"high": 20
+				},
+				{
+					"precipitation": 14,
+					"low": 2,
+					"high": 11
+				},
+				{
+					"precipitation": 3.1,
+					"low": -4,
+					"high": 4
+				}
+			],
+			"lat": 39.13016,
+			"lon": 117.35427
+		}
+	},
+	"regions": [
+		{
+			"name": "Anhui",
+			"seenL": 0,
+			"seen": 0,
+			"climate": [
+				{
+					"precipitation": 47,
+					"low": 0,
+					"high": 7
+				},
+				{
+					"precipitation": 53,
+					"low": 2,
+					"high": 10
+				},
+				{
+					"precipitation": 76,
+					"low": 7,
+					"high": 16
+				},
+				{
+					"precipitation": 84,
+					"low": 12,
+					"high": 22
+				},
+				{
+					"precipitation": 90,
+					"low": 18,
+					"high": 27
+				},
+				{
+					"precipitation": 159,
+					"low": 22,
+					"high": 30
+				},
+				{
+					"precipitation": 185,
+					"low": 25,
+					"high": 33
+				},
+				{
+					"precipitation": 139,
+					"low": 25,
+					"high": 32
+				},
+				{
+					"precipitation": 70,
+					"low": 20,
+					"high": 28
+				},
+				{
+					"precipitation": 52,
+					"low": 14,
+					"high": 23
+				},
+				{
+					"precipitation": 55,
+					"low": 7,
+					"high": 16
+				},
+				{
+					"precipitation": 34,
+					"low": 2,
+					"high": 10
+				}
+			],
+			"snippets": 1,
+			"lat": 31.9891,
+			"lon": 116.9643
+		},
+		{
+			"name": "Fujian",
+			"seenL": 0,
+			"seen": 0,
+			"climate": [
+				{
+					"precipitation": 56,
+					"low": 9,
+					"high": 18
+				},
+				{
+					"precipitation": 79,
+					"low": 9,
+					"high": 18
+				},
+				{
+					"precipitation": 130,
+					"low": 11,
+					"high": 20
+				},
+				{
+					"precipitation": 140,
+					"low": 16,
+					"high": 24
+				},
+				{
+					"precipitation": 189,
+					"low": 20,
+					"high": 28
+				},
+				{
+					"precipitation": 229,
+					"low": 24,
+					"high": 31
+				},
+				{
+					"precipitation": 150,
+					"low": 26,
+					"high": 35
+				},
+				{
+					"precipitation": 216,
+					"low": 25,
+					"high": 34
+				},
+				{
+					"precipitation": 133,
+					"low": 24,
+					"high": 31
+				},
+				{
+					"precipitation": 49,
+					"low": 20,
+					"high": 28
+				},
+				{
+					"precipitation": 51,
+					"low": 16,
+					"high": 24
+				},
+				{
+					"precipitation": 43,
+					"low": 11,
+					"high": 20
+				}
+			],
+			"snippets": 1,
+			"lat": 25.233150000000002,
+			"lon": 118.89824999999999
+		},
+		{
+			"name": "Gansu",
+			"seenL": 0,
+			"seen": 0,
+			"climate": [
+				{
+					"precipitation": 1.7,
+					"low": -8,
+					"high": 2
+				},
+				{
+					"precipitation": 3,
+					"low": -4,
+					"high": 8
+				},
+				{
+					"precipitation": 6.7,
+					"low": 2,
+					"high": 14
+				},
+				{
+					"precipitation": 16,
+					"low": 7,
+					"high": 21
+				},
+				{
+					"precipitation": 39,
+					"low": 12,
+					"high": 25
+				},
+				{
+					"precipitation": 44,
+					"low": 16,
+					"high": 29
+				},
+				{
+					"precipitation": 64,
+					"low": 18,
+					"high": 30
+				},
+				{
+					"precipitation": 66,
+					"low": 17,
+					"high": 29
+				},
+				{
+					"precipitation": 44,
+					"low": 13,
+					"high": 24
+				},
+				{
+					"precipitation": 22,
+					"low": 6,
+					"high": 18
+				},
+				{
+					"precipitation": 2.7,
+					"low": -1,
+					"high": 10
+				},
+				{
+					"precipitation": 0.7,
+					"low": -7,
+					"high": 4
+				}
+			],
+			"snippets": 0,
+			"lat": 36.5075,
+			"lon": 103.619444
+		},
+		{
+			"name": "Guangdong",
+			"seenL": 0,
+			"seen": 1,
+			"climate": [
+				{
 					"heading": "Jan",
-					"precipitation": 93,
-					"high": 9,
-					"low": 0
+					"precipitation": 78,
+					"high": 20,
+					"low": 7
 				},
 				{
 					"heading": "Feb",
-					"precipitation": 90,
-					"high": 11,
-					"low": 2
+					"precipitation": 89,
+					"high": 21,
+					"low": 10
 				},
 				{
 					"heading": "Mar",
-					"precipitation": 136,
-					"high": 16,
-					"low": 6
+					"precipitation": 190,
+					"high": 23,
+					"low": 13
 				},
 				{
 					"heading": "Apr",
-					"precipitation": 117,
-					"high": 22,
-					"low": 11
+					"precipitation": 227,
+					"high": 27,
+					"low": 18
 				},
 				{
 					"heading": "May",
-					"precipitation": 127,
-					"high": 27,
-					"low": 16
+					"precipitation": 349,
+					"high": 31,
+					"low": 22
 				},
 				{
 					"heading": "Jun",
-					"precipitation": 258,
-					"high": 29,
-					"low": 21
+					"precipitation": 417,
+					"high": 32,
+					"low": 24
 				},
 				{
 					"heading": "Jul",
-					"precipitation": 227,
+					"precipitation": 317,
 					"high": 34,
 					"low": 25
 				},
 				{
 					"heading": "Aug",
-					"precipitation": 177,
-					"high": 33,
+					"precipitation": 364,
+					"high": 34,
 					"low": 25
 				},
 				{
 					"heading": "Sep",
-					"precipitation": 137,
-					"high": 29,
-					"low": 20
+					"precipitation": 243,
+					"high": 32,
+					"low": 23
 				},
 				{
 					"heading": "Oct",
-					"precipitation": 74,
-					"high": 24,
-					"low": 14
+					"precipitation": 125,
+					"high": 29,
+					"low": 18
 				},
 				{
 					"heading": "Nov",
-					"precipitation": 75,
-					"high": 18,
-					"low": 8
+					"precipitation": 65,
+					"high": 26,
+					"low": 13
 				},
 				{
 					"heading": "Dec",
-					"precipitation": 64,
-					"high": 11,
-					"low": 2
+					"precipitation": 57,
+					"high": 22,
+					"low": 8
 				}
 			],
-			"snippets": 15,
-			"lat": 31.3125692775,
-			"lon": 119.884444305
+			"snippets": 1,
+			"lat": 22.8946032,
+			"lon": 113.3969557
+		},
+		{
+			"name": "Guangxi",
+			"seenL": 0,
+			"seen": 0,
+			"climate": [
+				{
+					"heading": "Jan",
+					"high": 17,
+					"low": 5.7,
+					"precipitation": 75
+				},
+				{
+					"heading": "Feb",
+					"high": 19,
+					"low": 7.6,
+					"precipitation": 99.2
+				},
+				{
+					"heading": "Mar",
+					"high": 22,
+					"low": 10.8,
+					"precipitation": 136.9
+				},
+				{
+					"heading": "Apr",
+					"high": 27,
+					"low": 16.1,
+					"precipitation": 217.8
+				},
+				{
+					"heading": "May",
+					"high": 31,
+					"low": 20.2,
+					"precipitation": 324.5
+				},
+				{
+					"heading": "Jun",
+					"high": 32,
+					"low": 23.5,
+					"precipitation": 395.2
+				},
+				{
+					"heading": "Jul",
+					"high": 33,
+					"low": 24.9,
+					"precipitation": 245
+				},
+				{
+					"heading": "Aug",
+					"high": 34,
+					"low": 24.7,
+					"precipitation": 188
+				},
+				{
+					"heading": "Sep",
+					"high": 32,
+					"low": 22,
+					"precipitation": 115
+				},
+				{
+					"heading": "Oct",
+					"high": 29,
+					"low": 17.7,
+					"precipitation": 66.8
+				},
+				{
+					"heading": "Nov",
+					"high": 25,
+					"low": 12.5,
+					"precipitation": 73.1
+				},
+				{
+					"heading": "Dec",
+					"high": 20,
+					"low": 7.4,
+					"precipitation": 54
+				}
+			],
+			"snippets": 1,
+			"lat": 24.22237766666667,
+			"lon": 109.64986533333332
+		},
+		{
+			"name": "Guizhou",
+			"seenL": 0,
+			"seen": 0,
+			"climate": [
+				{
+					"precipitation": 27,
+					"low": 2,
+					"high": 8
+				},
+				{
+					"precipitation": 24,
+					"low": 4,
+					"high": 11
+				},
+				{
+					"precipitation": 47,
+					"low": 7.8,
+					"high": 16
+				},
+				{
+					"precipitation": 87,
+					"low": 12,
+					"high": 21
+				},
+				{
+					"precipitation": 185,
+					"low": 15.5,
+					"high": 24
+				},
+				{
+					"precipitation": 297.3,
+					"low": 18.1,
+					"high": 25
+				},
+				{
+					"precipitation": 237.8,
+					"low": 19.5,
+					"high": 28
+				},
+				{
+					"precipitation": 171.8,
+					"low": 19,
+					"high": 28
+				},
+				{
+					"precipitation": 113,
+					"low": 16.5,
+					"high": 25
+				},
+				{
+					"precipitation": 95.5,
+					"low": 12.8,
+					"high": 20
+				},
+				{
+					"precipitation": 38,
+					"low": 8.7,
+					"high": 15
+				},
+				{
+					"precipitation": 23,
+					"low": 3,
+					"high": 9.5
+				}
+			],
+			"snippets": 0,
+			"lat": 26.2678055,
+			"lon": 106.24071649999999
+		},
+		{
+			"name": "Hainan",
+			"seenL": 0,
+			"seen": 0,
+			"climate": [
+				{
+					"precipitation": 24,
+					"low": 16,
+					"high": 21
+				},
+				{
+					"precipitation": 30,
+					"low": 17,
+					"high": 23
+				},
+				{
+					"precipitation": 43,
+					"low": 20,
+					"high": 27
+				},
+				{
+					"precipitation": 80,
+					"low": 23,
+					"high": 30
+				},
+				{
+					"precipitation": 191,
+					"low": 25,
+					"high": 33
+				},
+				{
+					"precipitation": 239,
+					"low": 26,
+					"high": 34
+				},
+				{
+					"precipitation": 248,
+					"low": 26,
+					"high": 33
+				},
+				{
+					"precipitation": 293,
+					"low": 26,
+					"high": 33
+				},
+				{
+					"precipitation": 269,
+					"low": 25,
+					"high": 31
+				},
+				{
+					"precipitation": 274,
+					"low": 24,
+					"high": 29
+				},
+				{
+					"precipitation": 60,
+					"low": 21,
+					"high": 26
+				},
+				{
+					"precipitation": 38,
+					"low": 18,
+					"high": 22
+				}
+			],
+			"snippets": 0,
+			"lat": 19.977439500000003,
+			"lon": 110.394581
+		},
+		{
+			"name": "Hebei",
+			"seenL": 0,
+			"seen": 0,
+			"climate": [
+				{
+					"precipitation": 3.8,
+					"low": -14.4,
+					"high": 4
+				},
+				{
+					"precipitation": 6,
+					"low": -10.6,
+					"high": 8
+				},
+				{
+					"precipitation": 10,
+					"low": -3.5,
+					"high": 15
+				},
+				{
+					"precipitation": 26,
+					"low": 4.3,
+					"high": 22
+				},
+				{
+					"precipitation": 49.5,
+					"low": 10.7,
+					"high": 28
+				},
+				{
+					"precipitation": 95.7,
+					"low": 15.9,
+					"high": 32
+				},
+				{
+					"precipitation": 171,
+					"low": 19,
+					"high": 33
+				},
+				{
+					"precipitation": 164,
+					"low": 17.7,
+					"high": 31
+				},
+				{
+					"precipitation": 59,
+					"low": 11.1,
+					"high": 27
+				},
+				{
+					"precipitation": 30.9,
+					"low": 3.1,
+					"high": 21
+				},
+				{
+					"precipitation": 17,
+					"low": -5.4,
+					"high": 12
+				},
+				{
+					"precipitation": 4.2,
+					"low": -12.6,
+					"high": 5
+				}
+			],
+			"snippets": 0,
+			"lat": 39.918475,
+			"lon": 116.656
+		},
+		{
+			"name": "Heilongjiang",
+			"seenL": 0,
+			"seen": 0,
+			"climate": [
+				{
+					"precipitation": 3.8,
+					"low": -22,
+					"high": -12
+				},
+				{
+					"precipitation": 4.5,
+					"low": -18,
+					"high": -6
+				},
+				{
+					"precipitation": 12,
+					"low": -8,
+					"high": 3
+				},
+				{
+					"precipitation": 19,
+					"low": 2,
+					"high": 14
+				},
+				{
+					"precipitation": 51,
+					"low": 10,
+					"high": 22
+				},
+				{
+					"precipitation": 100,
+					"low": 16,
+					"high": 27
+				},
+				{
+					"precipitation": 137,
+					"low": 19,
+					"high": 28
+				},
+				{
+					"precipitation": 113,
+					"low": 17,
+					"high": 27
+				},
+				{
+					"precipitation": 52,
+					"low": 10,
+					"high": 22
+				},
+				{
+					"precipitation": 25,
+					"low": 2,
+					"high": 13
+				},
+				{
+					"precipitation": 14,
+					"low": -9,
+					"high": 0
+				},
+				{
+					"precipitation": 7.6,
+					"low": -19,
+					"high": -10
+				}
+			],
+			"snippets": 0,
+			"lat": 45.6194,
+			"lon": 126.2345
+		},
+		{
+			"name": "Henan",
+			"seenL": 0,
+			"seen": 0,
+			"climate": [
+				{
+					"precipitation": 10,
+					"low": -3,
+					"high": 6
+				},
+				{
+					"precipitation": 13,
+					"low": 0,
+					"high": 10
+				},
+				{
+					"precipitation": 19,
+					"low": 5,
+					"high": 16
+				},
+				{
+					"precipitation": 37,
+					"low": 11,
+					"high": 23
+				},
+				{
+					"precipitation": 58,
+					"low": 17,
+					"high": 28
+				},
+				{
+					"precipitation": 65,
+					"low": 21,
+					"high": 32
+				},
+				{
+					"precipitation": 139,
+					"low": 24,
+					"high": 32
+				},
+				{
+					"precipitation": 137,
+					"low": 23,
+					"high": 31
+				},
+				{
+					"precipitation": 78,
+					"low": 17,
+					"high": 27
+				},
+				{
+					"precipitation": 39,
+					"low": 11,
+					"high": 22
+				},
+				{
+					"precipitation": 27,
+					"low": 4,
+					"high": 15
+				},
+				{
+					"precipitation": 8.1,
+					"low": -1,
+					"high": 8
+				}
+			],
+			"snippets": 0,
+			"lat": 34.519722,
+			"lon": 113.840833
 		},
 		{
 			"name": "Hong Kong",
@@ -249,378 +1236,996 @@
 			"lon": 114.11025425
 		},
 		{
-			"name": "North China",
-			"seenL": 1,
-			"seen": 1,
+			"name": "Hubei",
+			"seenL": 0,
+			"seen": 0,
 			"climate": [
 				{
-					"heading": "Jan",
-					"precipitation": 3,
-					"high": 2.8,
-					"low": -17
+					"precipitation": 53,
+					"low": 1,
+					"high": 8
 				},
 				{
-					"heading": "Feb",
-					"precipitation": 6,
-					"high": 7.3,
-					"low": -13
+					"precipitation": 66,
+					"low": 4,
+					"high": 11
 				},
 				{
-					"heading": "Mar",
-					"precipitation": 9.8,
-					"high": 14,
-					"low": -6
+					"precipitation": 91,
+					"low": 8,
+					"high": 16
 				},
 				{
-					"heading": "Apr",
-					"precipitation": 26.1,
-					"high": 21.4,
-					"low": 2
+					"precipitation": 138,
+					"low": 14,
+					"high": 23
 				},
 				{
-					"heading": "May",
-					"precipitation": 49.5,
-					"high": 27,
-					"low": 9
+					"precipitation": 161,
+					"low": 19,
+					"high": 27
 				},
 				{
-					"heading": "Jun",
-					"precipitation": 95.7,
-					"high": 30.4,
-					"low": 14
+					"precipitation": 213,
+					"low": 23,
+					"high": 30
 				},
 				{
-					"heading": "Jul",
-					"precipitation": 185,
-					"high": 32,
-					"low": 17
+					"precipitation": 256,
+					"low": 26,
+					"high": 33
 				},
 				{
-					"heading": "Aug",
-					"precipitation": 164,
-					"high": 31,
-					"low": 15
+					"precipitation": 106,
+					"low": 25,
+					"high": 33
 				},
 				{
-					"heading": "Sep",
-					"precipitation": 61,
-					"high": 27,
-					"low": 9
+					"precipitation": 72,
+					"low": 21,
+					"high": 29
 				},
 				{
-					"heading": "Oct",
-					"precipitation": 33,
-					"high": 20,
-					"low": 1
+					"precipitation": 66,
+					"low": 15,
+					"high": 23
 				},
 				{
-					"heading": "Nov",
-					"precipitation": 15,
-					"high": 11,
-					"low": -7
+					"precipitation": 58,
+					"low": 8,
+					"high": 17
 				},
 				{
-					"heading": "Dec",
-					"precipitation": 3.6,
-					"high": 4,
-					"low": -14
+					"precipitation": 31,
+					"low": 3,
+					"high": 11
 				}
 			],
-			"snippets": 11,
-			"lat": 40.080762185555564,
-			"lon": 115.78187899999999
+			"snippets": 0,
+			"lat": 30.552201,
+			"lon": 114.282787
 		},
 		{
-			"name": "Northeast China",
+			"name": "Hunan",
+			"seenL": 0,
+			"seen": 0,
+			"climate": [
+				{
+					"precipitation": 75,
+					"low": 3,
+					"high": 9
+				},
+				{
+					"precipitation": 85,
+					"low": 5,
+					"high": 12
+				},
+				{
+					"precipitation": 149,
+					"low": 9,
+					"high": 16
+				},
+				{
+					"precipitation": 173,
+					"low": 15,
+					"high": 23
+				},
+				{
+					"precipitation": 202,
+					"low": 19,
+					"high": 27
+				},
+				{
+					"precipitation": 224,
+					"low": 23,
+					"high": 30
+				},
+				{
+					"precipitation": 163,
+					"low": 26,
+					"high": 34
+				},
+				{
+					"precipitation": 108,
+					"low": 25,
+					"high": 33
+				},
+				{
+					"precipitation": 87,
+					"low": 21,
+					"high": 29
+				},
+				{
+					"precipitation": 61,
+					"low": 16,
+					"high": 23
+				},
+				{
+					"precipitation": 78,
+					"low": 10,
+					"high": 18
+				},
+				{
+					"precipitation": 54,
+					"low": 5,
+					"high": 11
+				}
+			],
+			"snippets": 0,
+			"lat": 28.18991,
+			"lon": 113.21307
+		},
+		{
+			"name": "Inner Mongolia",
+			"seenL": 0,
+			"seen": 0,
+			"climate": [
+				{
+					"precipitation": 2.2,
+					"low": -16,
+					"high": -3
+				},
+				{
+					"precipitation": 4.6,
+					"low": -13,
+					"high": 1
+				},
+				{
+					"precipitation": 9.8,
+					"low": -6,
+					"high": 8
+				},
+				{
+					"precipitation": 18,
+					"low": 3,
+					"high": 17
+				},
+				{
+					"precipitation": 37,
+					"low": 9,
+					"high": 24
+				},
+				{
+					"precipitation": 70,
+					"low": 15,
+					"high": 28
+				},
+				{
+					"precipitation": 115,
+					"low": 17,
+					"high": 30
+				},
+				{
+					"precipitation": 85,
+					"low": 16,
+					"high": 28
+				},
+				{
+					"precipitation": 61,
+					"low": 10,
+					"high": 24
+				},
+				{
+					"precipitation": 21,
+					"low": 2,
+					"high": 16
+				},
+				{
+					"precipitation": 8.3,
+					"low": -7,
+					"high": 5
+				},
+				{
+					"precipitation": 3.4,
+					"low": -14,
+					"high": -2
+				}
+			],
+			"snippets": 0,
+			"lat": 41.543211,
+			"lon": 115.366218
+		},
+		{
+			"name": "Jiangsu",
+			"seenL": 0,
+			"seen": 0,
+			"climate": [
+				{
+					"precipitation": 50,
+					"low": 0,
+					"high": 7
+				},
+				{
+					"precipitation": 54,
+					"low": 2,
+					"high": 10
+				},
+				{
+					"precipitation": 80,
+					"low": 6,
+					"high": 15
+				},
+				{
+					"precipitation": 82,
+					"low": 12,
+					"high": 21
+				},
+				{
+					"precipitation": 84,
+					"low": 17,
+					"high": 27
+				},
+				{
+					"precipitation": 193,
+					"low": 21,
+					"high": 29
+				},
+				{
+					"precipitation": 227,
+					"low": 25,
+					"high": 32
+				},
+				{
+					"precipitation": 159,
+					"low": 25,
+					"high": 32
+				},
+				{
+					"precipitation": 73,
+					"low": 20,
+					"high": 28
+				},
+				{
+					"precipitation": 56,
+					"low": 14,
+					"high": 23
+				},
+				{
+					"precipitation": 52,
+					"low": 8,
+					"high": 17
+				},
+				{
+					"precipitation": 35,
+					"low": 2,
+					"high": 10
+				}
+			],
+			"snippets": 1,
+			"lat": 31.742222,
+			"lon": 118.861944
+		},
+		{
+			"name": "Jiangxi",
+			"seenL": 0,
+			"seen": 0,
+			"climate": [
+				{
+					"precipitation": 84,
+					"low": 4,
+					"high": 9
+				},
+				{
+					"precipitation": 95,
+					"low": 6,
+					"high": 12
+				},
+				{
+					"precipitation": 192,
+					"low": 9,
+					"high": 16
+				},
+				{
+					"precipitation": 213,
+					"low": 15,
+					"high": 23
+				},
+				{
+					"precipitation": 218,
+					"low": 20,
+					"high": 27
+				},
+				{
+					"precipitation": 342,
+					"low": 23,
+					"high": 30
+				},
+				{
+					"precipitation": 176,
+					"low": 26,
+					"high": 34
+				},
+				{
+					"precipitation": 120,
+					"low": 26,
+					"high": 33
+				},
+				{
+					"precipitation": 65,
+					"low": 23,
+					"high": 30
+				},
+				{
+					"precipitation": 50,
+					"low": 17,
+					"high": 25
+				},
+				{
+					"precipitation": 92,
+					"low": 11,
+					"high": 18
+				},
+				{
+					"precipitation": 56,
+					"low": 5,
+					"high": 12
+				}
+			],
+			"snippets": 0,
+			"lat": 28.865,
+			"lon": 115.9
+		},
+		{
+			"name": "Jilin",
 			"seenL": 0,
 			"seen": 0,
 			"climate": [
 				{
 					"precipitation": 6.8,
-					"low": -22,
-					"high": -1
+					"low": -20.8,
+					"high": -9
 				},
 				{
-					"precipitation": 9.8,
-					"low": -18,
-					"high": 3
+					"precipitation": 8.5,
+					"low": -16.5,
+					"high": -3.8
 				},
 				{
 					"precipitation": 16.4,
-					"low": -8,
-					"high": 11
+					"low": -6.7,
+					"high": 5
 				},
 				{
-					"precipitation": 35,
-					"low": 2,
-					"high": 19
+					"precipitation": 31.6,
+					"low": 2.1,
+					"high": 15
 				},
 				{
 					"precipitation": 66.8,
 					"low": 9.2,
-					"high": 26
+					"high": 22
 				},
 				{
-					"precipitation": 111.4,
+					"precipitation": 122,
 					"low": 15.3,
-					"high": 29
+					"high": 27
 				},
 				{
-					"precipitation": 156.7,
+					"precipitation": 168,
 					"low": 18.9,
-					"high": 31
+					"high": 28.1
 				},
 				{
-					"precipitation": 178,
-					"low": 17,
-					"high": 30
+					"precipitation": 154.7,
+					"low": 17.3,
+					"high": 27
 				},
 				{
 					"precipitation": 66.5,
 					"low": 9.9,
-					"high": 26
+					"high": 22.2
 				},
 				{
-					"precipitation": 46,
+					"precipitation": 33.5,
 					"low": 2,
-					"high": 18
+					"high": 14
 				},
 				{
-					"precipitation": 26,
-					"low": -9,
-					"high": 8
+					"precipitation": 23.4,
+					"low": -7.6,
+					"high": 2.4
 				},
 				{
-					"precipitation": 12,
-					"low": -19,
-					"high": 0
+					"precipitation": 11.3,
+					"low": -17.2,
+					"high": -6.5
 				}
 			],
-			"snippets": 1,
-			"lat": 43.08383574999999,
-			"lon": 124.08484475
+			"snippets": 0,
+			"lat": 43.9171055,
+			"lon": 126.117489
 		},
 		{
-			"name": "Northwest China",
+			"name": "Liaoning",
 			"seenL": 0,
 			"seen": 0,
 			"climate": [
 				{
-					"precipitation": 19,
-					"low": -16,
-					"high": 5
+					"precipitation": 6.6,
+					"low": -17,
+					"high": -1
 				},
 				{
-					"precipitation": 14,
+					"precipitation": 9.8,
 					"low": -12,
-					"high": 9
+					"high": 3
 				},
 				{
-					"precipitation": 28,
+					"precipitation": 17,
 					"low": -4,
-					"high": 17.9
+					"high": 11
 				},
 				{
-					"precipitation": 50,
-					"low": 1,
-					"high": 27.8
+					"precipitation": 35,
+					"low": 4,
+					"high": 19
 				},
 				{
-					"precipitation": 68,
-					"low": 6,
-					"high": 33.9
-				},
-				{
-					"precipitation": 86,
-					"low": 9,
-					"high": 38.8
-				},
-				{
-					"precipitation": 104,
+					"precipitation": 64,
 					"low": 12,
-					"high": 40.5
+					"high": 26
 				},
 				{
-					"precipitation": 97,
-					"low": 11,
-					"high": 39
+					"precipitation": 94,
+					"low": 17,
+					"high": 29
 				},
 				{
-					"precipitation": 117,
-					"low": 7,
-					"high": 32.6
+					"precipitation": 167,
+					"low": 21,
+					"high": 31
 				},
 				{
-					"precipitation": 67,
-					"low": 1,
-					"high": 22.5
+					"precipitation": 178,
+					"low": 19,
+					"high": 30
 				},
 				{
-					"precipitation": 28,
-					"low": -7,
-					"high": 13
+					"precipitation": 61,
+					"low": 12,
+					"high": 26
 				},
 				{
-					"precipitation": 25,
-					"low": -13,
-					"high": 7
+					"precipitation": 46,
+					"low": 4,
+					"high": 18
+				},
+				{
+					"precipitation": 26,
+					"low": -5,
+					"high": 8
+				},
+				{
+					"precipitation": 12,
+					"low": -14,
+					"high": -1
 				}
 			],
 			"snippets": 0,
-			"lat": 38.89616828571429,
-			"lon": 96.20198414285714
+			"lat": 41.505947666666664,
+			"lon": 122.34626333333334
 		},
 		{
-			"name": "South China",
+			"name": "Macau",
 			"seenL": 0,
 			"seen": 1,
 			"climate": [
 				{
-					"precipitation": 75,
-					"low": 7,
-					"high": 13
-				},
-				{
-					"precipitation": 72,
-					"low": 9,
-					"high": 16
-				},
-				{
-					"precipitation": 131,
-					"low": 12,
+					"precipitation": 34,
+					"low": 13,
 					"high": 19
 				},
 				{
-					"precipitation": 192,
+					"precipitation": 44,
+					"low": 14,
+					"high": 19
+				},
+				{
+					"precipitation": 80,
 					"low": 17,
+					"high": 21
+				},
+				{
+					"precipitation": 154,
+					"low": 20,
 					"high": 25
 				},
 				{
-					"precipitation": 265,
-					"low": 21,
+					"precipitation": 286,
+					"low": 24,
 					"high": 29
 				},
 				{
-					"precipitation": 303,
-					"low": 24,
+					"precipitation": 374,
+					"low": 26,
 					"high": 31
 				},
 				{
-					"precipitation": 182,
-					"low": 25,
-					"high": 33
+					"precipitation": 291,
+					"low": 26,
+					"high": 31
 				},
 				{
-					"precipitation": 151,
-					"low": 25,
-					"high": 34
-				},
-				{
-					"precipitation": 63,
-					"low": 22,
+					"precipitation": 331,
+					"low": 26,
 					"high": 32
 				},
 				{
-					"precipitation": 59,
-					"low": 18,
-					"high": 27
+					"precipitation": 228,
+					"low": 25,
+					"high": 31
 				},
 				{
-					"precipitation": 66,
-					"low": 13,
-					"high": 22
+					"precipitation": 75,
+					"low": 23,
+					"high": 29
+				},
+				{
+					"precipitation": 39,
+					"low": 19,
+					"high": 25
+				},
+				{
+					"precipitation": 31,
+					"low": 14,
+					"high": 20
+				}
+			],
+			"snippets": 0,
+			"lat": 22.197075,
+			"lon": 113.558911
+		},
+		{
+			"name": "Ningxia",
+			"seenL": 0,
+			"seen": 0,
+			"climate": [
+				{
+					"precipitation": 1.3,
+					"low": -12,
+					"high": 0
+				},
+				{
+					"precipitation": 2,
+					"low": -8,
+					"high": 5
+				},
+				{
+					"precipitation": 5.3,
+					"low": -1,
+					"high": 12
+				},
+				{
+					"precipitation": 9.2,
+					"low": 6,
+					"high": 20
+				},
+				{
+					"precipitation": 21,
+					"low": 11,
+					"high": 25
+				},
+				{
+					"precipitation": 28,
+					"low": 16,
+					"high": 29
+				},
+				{
+					"precipitation": 42,
+					"low": 19,
+					"high": 31
+				},
+				{
+					"precipitation": 41,
+					"low": 17,
+					"high": 29
+				},
+				{
+					"precipitation": 28,
+					"low": 12,
+					"high": 24
+				},
+				{
+					"precipitation": 11,
+					"low": 4,
+					"high": 17
+				},
+				{
+					"precipitation": 4.3,
+					"low": -3,
+					"high": 9
+				},
+				{
+					"precipitation": 1,
+					"low": -10,
+					"high": 1
+				}
+			],
+			"snippets": 0,
+			"lat": 38.3228,
+			"lon": 106.3854
+		},
+		{
+			"name": "Qinghai",
+			"seenL": 0,
+			"seen": 0,
+			"climate": [
+				{
+					"precipitation": 1.8,
+					"low": -15,
+					"high": 2
+				},
+				{
+					"precipitation": 1.9,
+					"low": -10,
+					"high": 6
+				},
+				{
+					"precipitation": 8.8,
+					"low": -4,
+					"high": 11
+				},
+				{
+					"precipitation": 21,
+					"low": 1,
+					"high": 17
 				},
 				{
 					"precipitation": 54,
-					"low": 8,
-					"high": 16
+					"low": 6,
+					"high": 20
+				},
+				{
+					"precipitation": 65,
+					"low": 9,
+					"high": 23
+				},
+				{
+					"precipitation": 82,
+					"low": 12,
+					"high": 25
+				},
+				{
+					"precipitation": 87,
+					"low": 11,
+					"high": 24
+				},
+				{
+					"precipitation": 68,
+					"low": 7,
+					"high": 20
+				},
+				{
+					"precipitation": 23,
+					"low": 1,
+					"high": 15
+				},
+				{
+					"precipitation": 5.2,
+					"low": -7,
+					"high": 9
+				},
+				{
+					"precipitation": 1.2,
+					"low": -13,
+					"high": 3
 				}
 			],
-			"snippets": 1,
-			"lat": 23.077888133333335,
-			"lon": 112.75849506666668
+			"snippets": 0,
+			"lat": 36.5275,
+			"lon": 102.042778
 		},
 		{
-			"name": "Southwest China",
-			"seenL": 1,
-			"seen": 1,
+			"name": "Shaanxi",
+			"seenL": 0,
+			"seen": 0,
 			"climate": [
 				{
-					"precipitation": 59,
-					"low": -9.8,
-					"high": 21,
-					"heading": "Jan"
+					"precipitation": 8.8,
+					"low": -4,
+					"high": 5
 				},
 				{
-					"precipitation": 44,
-					"low": -6.5,
-					"high": 24,
-					"heading": "Feb"
+					"precipitation": 13,
+					"low": -1,
+					"high": 9
 				},
 				{
-					"precipitation": 56,
-					"low": -2.7,
-					"high": 28,
-					"heading": "Mar"
+					"precipitation": 28,
+					"low": 4,
+					"high": 16
+				},
+				{
+					"precipitation": 50,
+					"low": 9,
+					"high": 22
+				},
+				{
+					"precipitation": 68,
+					"low": 14,
+					"high": 27
+				},
+				{
+					"precipitation": 86,
+					"low": 19,
+					"high": 32
+				},
+				{
+					"precipitation": 104,
+					"low": 22,
+					"high": 33
+				},
+				{
+					"precipitation": 97,
+					"low": 21,
+					"high": 31
+				},
+				{
+					"precipitation": 117,
+					"low": 16,
+					"high": 25
+				},
+				{
+					"precipitation": 67,
+					"low": 10,
+					"high": 19
+				},
+				{
+					"precipitation": 28,
+					"low": 3,
+					"high": 13
+				},
+				{
+					"precipitation": 6.5,
+					"low": -3,
+					"high": 7
+				}
+			],
+			"snippets": 0,
+			"lat": 34.4437,
+			"lon": 108.7642
+		},
+		{
+			"name": "Shandong",
+			"seenL": 0,
+			"seen": 0,
+			"climate": [
+				{
+					"precipitation": 10,
+					"low": -5,
+					"high": 4
+				},
+				{
+					"precipitation": 16,
+					"low": -1,
+					"high": 8
+				},
+				{
+					"precipitation": 18,
+					"low": 3,
+					"high": 15
+				},
+				{
+					"precipitation": 34,
+					"low": 9,
+					"high": 22
+				},
+				{
+					"precipitation": 64,
+					"low": 14,
+					"high": 27
+				},
+				{
+					"precipitation": 83,
+					"low": 19,
+					"high": 32
+				},
+				{
+					"precipitation": 189,
+					"low": 23,
+					"high": 32
+				},
+				{
+					"precipitation": 160,
+					"low": 22,
+					"high": 30
+				},
+				{
+					"precipitation": 69,
+					"low": 17,
+					"high": 27
+				},
+				{
+					"precipitation": 36,
+					"low": 11,
+					"high": 21
+				},
+				{
+					"precipitation": 35,
+					"low": 4,
+					"high": 13
+				},
+				{
+					"precipitation": 15,
+					"low": -3,
+					"high": 6
+				}
+			],
+			"snippets": 0,
+			"lat": 36.459411,
+			"lon": 118.7670055
+		},
+		{
+			"name": "Shanxi",
+			"seenL": 0,
+			"seen": 0,
+			"climate": [
+				{
+					"precipitation": 3.2,
+					"low": -17,
+					"high": 2.8
+				},
+				{
+					"precipitation": 4.7,
+					"low": -12,
+					"high": 7.3
+				},
+				{
+					"precipitation": 10,
+					"low": -5,
+					"high": 14
+				},
+				{
+					"precipitation": 26.1,
+					"low": 2,
+					"high": 21.4
+				},
+				{
+					"precipitation": 33,
+					"low": 9,
+					"high": 26.9
+				},
+				{
+					"precipitation": 53,
+					"low": 14,
+					"high": 30.4
+				},
+				{
+					"precipitation": 104,
+					"low": 17,
+					"high": 31
 				},
 				{
 					"precipitation": 103,
-					"low": 0.2,
-					"high": 31,
-					"heading": "Apr"
+					"low": 15,
+					"high": 29.1
 				},
 				{
-					"precipitation": 170.8,
-					"low": 4,
-					"high": 32,
-					"heading": "May"
-				},
-				{
-					"precipitation": 297.3,
+					"precipitation": 60,
 					"low": 9,
-					"high": 30,
-					"heading": "Jun"
+					"high": 24.5
 				},
 				{
-					"precipitation": 270,
-					"low": 10.4,
-					"high": 34,
-					"heading": "Jul"
+					"precipitation": 32.4,
+					"low": 1,
+					"high": 18.5
 				},
 				{
-					"precipitation": 272,
-					"low": 9.8,
-					"high": 34,
-					"heading": "Aug"
+					"precipitation": 13,
+					"low": -7,
+					"high": 10.7
 				},
 				{
-					"precipitation": 168,
-					"low": 8,
-					"high": 29,
-					"heading": "Sep"
-				},
-				{
-					"precipitation": 96,
-					"low": 2,
-					"high": 25,
-					"heading": "Oct"
-				},
-				{
-					"precipitation": 66,
-					"low": -5.1,
-					"high": 24,
-					"heading": "Nov"
-				},
-				{
-					"precipitation": 44,
-					"low": -9.6,
-					"high": 21,
-					"heading": "Dec"
+					"precipitation": 2.6,
+					"low": -14,
+					"high": 4
 				}
 			],
-			"snippets": 18,
-			"lat": 26.744108133636363,
-			"lon": 102.45968025272727
+			"snippets": 1,
+			"lat": 38.321948,
+			"lon": 112.751124
+		},
+		{
+			"name": "Sichuan",
+			"seenL": 0,
+			"seen": 0,
+			"climate": [
+				{
+					"heading": "Jan",
+					"precipitation": 15,
+					"high": 11,
+					"low": 3
+				},
+				{
+					"heading": "Feb",
+					"precipitation": 21,
+					"high": 14,
+					"low": 5
+				},
+				{
+					"heading": "Mar",
+					"precipitation": 36,
+					"high": 18,
+					"low": 8
+				},
+				{
+					"heading": "Apr",
+					"precipitation": 79,
+					"high": 23,
+					"low": 13
+				},
+				{
+					"heading": "May",
+					"precipitation": 127,
+					"high": 27,
+					"low": 17
+				},
+				{
+					"heading": "Jun",
+					"precipitation": 166,
+					"high": 29,
+					"low": 20
+				},
+				{
+					"heading": "Jul",
+					"precipitation": 270,
+					"high": 30,
+					"low": 22
+				},
+				{
+					"heading": "Aug",
+					"precipitation": 272,
+					"high": 30,
+					"low": 22
+				},
+				{
+					"heading": "Sep",
+					"precipitation": 149,
+					"high": 27,
+					"low": 19
+				},
+				{
+					"heading": "Oct",
+					"precipitation": 63,
+					"high": 22,
+					"low": 14
+				},
+				{
+					"heading": "Nov",
+					"precipitation": 24,
+					"high": 17,
+					"low": 9
+				},
+				{
+					"heading": "Dec",
+					"precipitation": 11,
+					"high": 12,
+					"low": 4
+				}
+			],
+			"snippets": 0,
+			"lat": 30.132289999999998,
+			"lon": 103.886610665
 		},
 		{
 			"name": "Tibet",
@@ -691,6 +2296,228 @@
 			"snippets": 0,
 			"lat": 29.297778,
 			"lon": 90.911944
+		},
+		{
+			"name": "Xinjiang",
+			"seenL": 0,
+			"seen": 0,
+			"climate": [
+				{
+					"high": 0,
+					"low": -16,
+					"precipitation": 19
+				},
+				{
+					"high": 7,
+					"low": -12,
+					"precipitation": 14
+				},
+				{
+					"high": 17.9,
+					"low": -3,
+					"precipitation": 19
+				},
+				{
+					"high": 27.8,
+					"low": 7,
+					"precipitation": 38
+				},
+				{
+					"high": 33.9,
+					"low": 12,
+					"precipitation": 41
+				},
+				{
+					"high": 38.8,
+					"low": 17,
+					"precipitation": 49
+				},
+				{
+					"high": 40.5,
+					"low": 19,
+					"precipitation": 35
+				},
+				{
+					"high": 39,
+					"low": 18,
+					"precipitation": 30
+				},
+				{
+					"high": 32.6,
+					"low": 12,
+					"precipitation": 30
+				},
+				{
+					"high": 22.5,
+					"low": 5,
+					"precipitation": 24
+				},
+				{
+					"high": 11,
+					"low": -4,
+					"precipitation": 24
+				},
+				{
+					"high": 2,
+					"low": -13,
+					"precipitation": 25
+				}
+			],
+			"snippets": 0,
+			"lat": 42.157226,
+			"lon": 84.200689
+		},
+		{
+			"name": "Yunnan",
+			"seenL": 1,
+			"seen": 1,
+			"climate": [
+				{
+					"precipitation": 59,
+					"low": -9.8,
+					"high": 21,
+					"heading": "Jan"
+				},
+				{
+					"precipitation": 44,
+					"low": -6.5,
+					"high": 24,
+					"heading": "Feb"
+				},
+				{
+					"precipitation": 42,
+					"low": -2.7,
+					"high": 28,
+					"heading": "Mar"
+				},
+				{
+					"precipitation": 81,
+					"low": 0.2,
+					"high": 31,
+					"heading": "Apr"
+				},
+				{
+					"precipitation": 142,
+					"low": 4,
+					"high": 32,
+					"heading": "May"
+				},
+				{
+					"precipitation": 181,
+					"low": 9,
+					"high": 28,
+					"heading": "Jun"
+				},
+				{
+					"precipitation": 242.3,
+					"low": 10.4,
+					"high": 27,
+					"heading": "Jul"
+				},
+				{
+					"precipitation": 215.7,
+					"low": 9.8,
+					"high": 27,
+					"heading": "Aug"
+				},
+				{
+					"precipitation": 168,
+					"low": 8,
+					"high": 28,
+					"heading": "Sep"
+				},
+				{
+					"precipitation": 96,
+					"low": 2,
+					"high": 25,
+					"heading": "Oct"
+				},
+				{
+					"precipitation": 66,
+					"low": -5.1,
+					"high": 24,
+					"heading": "Nov"
+				},
+				{
+					"precipitation": 44,
+					"low": -9.6,
+					"high": 21,
+					"heading": "Dec"
+				}
+			],
+			"snippets": 18,
+			"lat": 25.457505638571426,
+			"lon": 100.99548449285714
+		},
+		{
+			"name": "Zhejiang",
+			"seenL": 1,
+			"seen": 1,
+			"climate": [
+				{
+					"precipitation": 93,
+					"low": 2,
+					"high": 9
+				},
+				{
+					"precipitation": 90,
+					"low": 4,
+					"high": 11
+				},
+				{
+					"precipitation": 136,
+					"low": 8,
+					"high": 16
+				},
+				{
+					"precipitation": 117,
+					"low": 13,
+					"high": 22
+				},
+				{
+					"precipitation": 127,
+					"low": 18,
+					"high": 27
+				},
+				{
+					"precipitation": 258,
+					"low": 22,
+					"high": 29
+				},
+				{
+					"precipitation": 168,
+					"low": 26,
+					"high": 34
+				},
+				{
+					"precipitation": 177,
+					"low": 25,
+					"high": 33
+				},
+				{
+					"precipitation": 113,
+					"low": 21,
+					"high": 29
+				},
+				{
+					"precipitation": 74,
+					"low": 16,
+					"high": 24
+				},
+				{
+					"precipitation": 75,
+					"low": 10,
+					"high": 18
+				},
+				{
+					"precipitation": 64,
+					"low": 4,
+					"high": 11
+				}
+			],
+			"snippets": 4,
+			"lat": 30.229444,
+			"lon": 120.434444
 		}
 	]
 }

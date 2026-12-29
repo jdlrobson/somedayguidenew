@@ -1,0 +1,77 @@
+{
+	"seenL": 0,
+	"seen": 0,
+	"places": {
+		"Changsha": {
+			"climate": [
+				{
+					"precipitation": 75,
+					"low": 3,
+					"high": 9
+				},
+				{
+					"precipitation": 85,
+					"low": 5,
+					"high": 12
+				},
+				{
+					"precipitation": 149,
+					"low": 9,
+					"high": 16
+				},
+				{
+					"precipitation": 173,
+					"low": 15,
+					"high": 23
+				},
+				{
+					"precipitation": 202,
+					"low": 19,
+					"high": 27
+				},
+				{
+					"precipitation": 224,
+					"low": 23,
+					"high": 30
+				},
+				{
+					"precipitation": 163,
+					"low": 26,
+					"high": 34
+				},
+				{
+					"precipitation": 108,
+					"low": 25,
+					"high": 33
+				},
+				{
+					"precipitation": 87,
+					"low": 21,
+					"high": 29
+				},
+				{
+					"precipitation": 61,
+					"low": 16,
+					"high": 23
+				},
+				{
+					"precipitation": 78,
+					"low": 10,
+					"high": 18
+				},
+				{
+					"precipitation": 54,
+					"low": 5,
+					"high": 11
+				}
+			],
+			"lat": 28.18991,
+			"lon": 113.21307
+		}
+	},
+	"snippets": [],
+	"note": "n/a",
+	"zoom": 3,
+	"lat": 28.18991,
+	"lon": 113.21307
+}

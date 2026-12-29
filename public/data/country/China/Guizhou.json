@@ -1,0 +1,143 @@
+{
+	"seenL": 0,
+	"seen": 0,
+	"places": {
+		"Guiyang": {
+			"climate": [
+				{
+					"precipitation": 27,
+					"low": 2,
+					"high": 8
+				},
+				{
+					"precipitation": 24,
+					"low": 4,
+					"high": 11
+				},
+				{
+					"precipitation": 47,
+					"low": 8,
+					"high": 16
+				},
+				{
+					"precipitation": 87,
+					"low": 12,
+					"high": 21
+				},
+				{
+					"precipitation": 185,
+					"low": 16,
+					"high": 24
+				},
+				{
+					"precipitation": 214,
+					"low": 19,
+					"high": 25
+				},
+				{
+					"precipitation": 172,
+					"low": 20,
+					"high": 28
+				},
+				{
+					"precipitation": 132,
+					"low": 20,
+					"high": 28
+				},
+				{
+					"precipitation": 89,
+					"low": 17,
+					"high": 25
+				},
+				{
+					"precipitation": 91,
+					"low": 13,
+					"high": 20
+				},
+				{
+					"precipitation": 38,
+					"low": 9,
+					"high": 15
+				},
+				{
+					"precipitation": 23,
+					"low": 3,
+					"high": 9
+				}
+			],
+			"lat": 26.538611,
+			"lon": 106.800833
+		},
+		"Anshun": {
+			"climate": [
+				{
+					"high": 7.5,
+					"low": 2.3,
+					"precipitation": 25.6
+				},
+				{
+					"high": 10.8,
+					"low": 4.3,
+					"precipitation": 21.3
+				},
+				{
+					"high": 15.4,
+					"low": 7.8,
+					"precipitation": 33.5
+				},
+				{
+					"high": 20.3,
+					"low": 12.3,
+					"precipitation": 67.7
+				},
+				{
+					"high": 22.9,
+					"low": 15.5,
+					"precipitation": 170.8
+				},
+				{
+					"high": 24.4,
+					"low": 18.1,
+					"precipitation": 297.3
+				},
+				{
+					"high": 25.9,
+					"low": 19.5,
+					"precipitation": 237.8
+				},
+				{
+					"high": 26.2,
+					"low": 19,
+					"precipitation": 171.8
+				},
+				{
+					"high": 23.5,
+					"low": 16.5,
+					"precipitation": 113
+				},
+				{
+					"high": 18.5,
+					"low": 12.8,
+					"precipitation": 95.5
+				},
+				{
+					"high": 14.9,
+					"low": 8.7,
+					"precipitation": 35.2
+				},
+				{
+					"high": 9.5,
+					"low": 3.9,
+					"precipitation": 19
+				}
+			],
+			"lat": 25.997,
+			"lon": 105.6806
+		}
+	},
+	"snippets": [],
+	"note": "n/a",
+	"zoom": 3,
+	"lat": 26.2678055,
+	"lon": 106.24071649999999
+}

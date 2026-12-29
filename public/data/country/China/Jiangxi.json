@@ -1,0 +1,77 @@
+{
+	"seenL": 0,
+	"seen": 0,
+	"places": {
+		"Nanchang": {
+			"climate": [
+				{
+					"precipitation": 84,
+					"low": 4,
+					"high": 9
+				},
+				{
+					"precipitation": 95,
+					"low": 6,
+					"high": 12
+				},
+				{
+					"precipitation": 192,
+					"low": 9,
+					"high": 16
+				},
+				{
+					"precipitation": 213,
+					"low": 15,
+					"high": 23
+				},
+				{
+					"precipitation": 218,
+					"low": 20,
+					"high": 27
+				},
+				{
+					"precipitation": 342,
+					"low": 23,
+					"high": 30
+				},
+				{
+					"precipitation": 176,
+					"low": 26,
+					"high": 34
+				},
+				{
+					"precipitation": 120,
+					"low": 26,
+					"high": 33
+				},
+				{
+					"precipitation": 65,
+					"low": 23,
+					"high": 30
+				},
+				{
+					"precipitation": 50,
+					"low": 17,
+					"high": 25
+				},
+				{
+					"precipitation": 92,
+					"low": 11,
+					"high": 18
+				},
+				{
+					"precipitation": 56,
+					"low": 5,
+					"high": 12
+				}
+			],
+			"lat": 28.865,
+			"lon": 115.9
+		}
+	},
+	"snippets": [],
+	"note": "n/a",
+	"zoom": 3,
+	"lat": 28.865,
+	"lon": 115.9
+}

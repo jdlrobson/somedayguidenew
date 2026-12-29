@@ -1,0 +1,77 @@
+{
+	"seenL": 0,
+	"seen": 0,
+	"places": {
+		"Xining": {
+			"climate": [
+				{
+					"precipitation": 1.8,
+					"low": -15,
+					"high": 2
+				},
+				{
+					"precipitation": 1.9,
+					"low": -10,
+					"high": 6
+				},
+				{
+					"precipitation": 8.8,
+					"low": -4,
+					"high": 11
+				},
+				{
+					"precipitation": 21,
+					"low": 1,
+					"high": 17
+				},
+				{
+					"precipitation": 54,
+					"low": 6,
+					"high": 20
+				},
+				{
+					"precipitation": 65,
+					"low": 9,
+					"high": 23
+				},
+				{
+					"precipitation": 82,
+					"low": 12,
+					"high": 25
+				},
+				{
+					"precipitation": 87,
+					"low": 11,
+					"high": 24
+				},
+				{
+					"precipitation": 68,
+					"low": 7,
+					"high": 20
+				},
+				{
+					"precipitation": 23,
+					"low": 1,
+					"high": 15
+				},
+				{
+					"precipitation": 5.2,
+					"low": -7,
+					"high": 9
+				},
+				{
+					"precipitation": 1.2,
+					"low": -13,
+					"high": 3
+				}
+			],
+			"lat": 36.5275,
+			"lon": 102.042778
+		}
+	},
+	"snippets": [],
+	"note": "n/a",
+	"zoom": 3,
+	"lat": 36.5275,
+	"lon": 102.042778
+}
