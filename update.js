@@ -8,6 +8,7 @@ import sharp from 'sharp';
 import { Readable } from 'stream';
 import { finished } from 'stream/promises';
 import { calculateRegionClimate } from './build-src/climate.js';
+import { calculateCenterLatLon } from './build-src/geo.js';
 
 let allSrcs  = [];
 const MAX_FILENAME_LENGTH = 140;
@@ -356,6 +357,14 @@ function prepareCountryRegionFromNotes( region, country ) {
 
     countryRegionJson.snippets = prepareFromSnippets( `${regionPath}/${SNIPPETS_DIR}` );
     countryRegionJson.note = filePathToMarkDown( `${regionPath}/note.txt` );
+    const center = calculateCenterLatLon( countryRegionJson.places );
+    if ( center ) {
+        countryRegionJson.lat = center.lat;
+        countryRegionJson.lon = center.lon;
+    }
+    if ( !countryRegionJson.zoom ) {
+        countryRegionJson.zoom = 3;
+    }
     writeJsonToFile( publicCountryRegionPath, countryRegionJson );
     return countryRegionJson;
 }
@@ -407,13 +416,18 @@ function prepareFromNotes() {
                 } else {
                     const regionJson = prepareCountryRegionFromNotes( path, c );
                     const noteCount = regionJson.note.includes('n/a') ? 0 : 1;
-                    const { seenL, seen } = regionJson;
-                    countryRegions[ c ].push( {
+                    const { seenL, seen, lat, lon } = regionJson;
+                    const regionSummary = {
                         name: path,
                         seenL, seen,
                         climate: calculateRegionClimate( Object.values( regionJson.places ) ),
                         snippets: regionJson.snippets.length + noteCount
-                    } );
+                    };
+                    if ( typeof lat === 'number' && typeof lon === 'number' ) {
+                        regionSummary.lat = lat;
+                        regionSummary.lon = lon;
+                    }
+                    countryRegions[ c ].push( regionSummary );
                 }
             }
         }
@@ -526,7 +540,7 @@ function updateCountries() {
         });
         // Check for newly added destinations
         destinations.forEach( ( p ) => {
-            if ( !country.places[p] ) {
+            if ( !country.places[p] && !['Ontario'].includes(p) ) {
                 // let's create it!
                 console.log(`Adding ${p} to destinations. Please re-run to pull location information.`);
                 country.places[p] = {};
