@@ -20,11 +20,8 @@ import NoteToSelf from './components/NoteToSelf.vue';
 const country = ref(
     countryData[countryName]
 );
-const center = ref( [
-    country.value.lat,
-    country.value.lon
-] );
-const zoom = ref( country.value.zoom );
+const center = ref( [] );
+const zoom = ref( 0 );
 const editUrl = `https://github.com/jdlrobson/somedayguidenew/edit/main/notes/country/${countryName}/note.txt`;
 const addSnippetUrl = `https://github.com/jdlrobson/somedayguidenew/new/main/notes/country/${countryName}/snippets`;
 const editDestinationsUrl = `https://github.com/jdlrobson/somedayguidenew/edit/main/notes/country/${countryName}/${regionName}/destinations.txt`
@@ -61,6 +58,11 @@ onMounted(() => {
         fetch(`/data/country/${countryName}.json`).then((r) => r.json())
     ] ).then(( [ region, countryJson ] ) => {
             currentRegion.value = region;
+            if ( region.lat ) {
+                center.value = [ region.lat, region.lon ];
+                zoom.value = region.zoom;
+                mapReady.value = true;
+            }
             airports.value = region.airports || [];
             note.value = region.note;
             places.value = region.places;
@@ -73,7 +75,6 @@ onMounted(() => {
                     path: '#'
                 };
             })
-            mapReady.value = true;
             snippets.value = region.snippets;
             countryRegions.value = countryJson.regions || [];
             makeHero( true );
@@ -86,6 +87,7 @@ const countryUrl = `/country/${countryName}`;
 <template>
     <div class="page-country">
         <Header :title="regionName" :center="center" :zoom="zoom"
+            :hide-map="true"
             :hero="hero"></Header>
         <article>
             <note :is-wide="true">
@@ -97,7 +99,7 @@ const countryUrl = `/country/${countryName}`;
                 <note>
                     <Map v-if="mapReady"
                         :places="destinationCoordinates"
-                        :center="[ country.lat, country.lon ]" :zoom="country.zoom || 8"></Map>
+                        :center="center" :zoom="zoom"></Map>
                     <a :href="editDestinationsUrl" class="editLink">edit</a>
                 </note>
                 <note v-if="airports.length">
@@ -133,7 +135,7 @@ const countryUrl = `/country/${countryName}`;
             </InspirationBoard>
             <SnipLink :href="addSnippetUrl"></SnipLink>
             <InspirationBoard>
-                <Postit v-for="(d, i) in Object.keys(places)"
+                <Postit v-for="(d, i) in Object.keys(places).filter((p) => places[p].climate !== false)"
                     :title="d"
                     :embed="true">
                     <climate v-if="places[d] && places[d].climate" :climate="places[d].climate">
