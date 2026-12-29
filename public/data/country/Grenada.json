@@ -81,6 +81,13 @@
 			"embed": false,
 			"title": "Grenada’s Chocolate: As Fine As Its Beaches",
 			"url": "https://www.forbes.com/sites/johannaread/2021/04/19/grenadas-chocolate-as-fine-as-its-beaches/"
+		},
+		{
+			"id": "5",
+			"src": "https://www.instagram.com/p/B56fwmfA4Cz/?img_index=1",
+			"source": "",
+			"type": "instagram",
+			"embed": true
 		}
 	],
 	"places": {
@@ -158,7 +165,9 @@
 					"low": 24.4,
 					"precipitation": 68.6
 				}
-			]
+			],
+			"lat": 12.05,
+			"lon": -61.75
 		}
 	}
 }

@@ -1,0 +1,152 @@
+{
+	"seenL": 1,
+	"seen": 1,
+	"places": {
+		"Shanghai": {
+			"climate": [
+				{
+					"precipitation": 72,
+					"low": 3,
+					"high": 9
+				},
+				{
+					"precipitation": 65,
+					"low": 4,
+					"high": 11
+				},
+				{
+					"precipitation": 97,
+					"low": 8,
+					"high": 15
+				},
+				{
+					"precipitation": 84,
+					"low": 13,
+					"high": 21
+				},
+				{
+					"precipitation": 91,
+					"low": 18,
+					"high": 26
+				},
+				{
+					"precipitation": 225,
+					"low": 22,
+					"high": 29
+				},
+				{
+					"precipitation": 163,
+					"low": 26,
+					"high": 33
+				},
+				{
+					"precipitation": 226,
+					"low": 26,
+					"high": 33
+				},
+				{
+					"precipitation": 132,
+					"low": 23,
+					"high": 29
+				},
+				{
+					"precipitation": 70,
+					"low": 17,
+					"high": 24
+				},
+				{
+					"precipitation": 61,
+					"low": 11,
+					"high": 18
+				},
+				{
+					"precipitation": 50,
+					"low": 5,
+					"high": 11
+				}
+			],
+			"lat": 31.143333,
+			"lon": 121.805278
+		}
+	},
+	"snippets": [
+		{
+			"id": "10",
+			"src": "https://www.instagram.com/p/5SEf85s2GF",
+			"source": "",
+			"type": "instagram",
+			"embed": true,
+			"title": "Shanghai speakeasy"
+		},
+		{
+			"id": "1013",
+			"text": "Jetlagged, I tell Linzy I need a coffee. She takes me to what used to be an abattoir – an interesting place called 1933 Old Millfun. Now it's a trendy mall. The only cafe appears to have dogs – some kind of puppy cafe. I notice one of the dogs is actually a pig and",
+			"src": "https://somedaywewillseetheworld.files.wordpress.com/2019/10/2015-07-09-19.01.39.jpeg?h=200&crop=1",
+			"source": "",
+			"type": "url",
+			"embed": false,
+			"title": "Surprising Shanghai – drinks in books and pigs in cafes",
+			"url": "https://somedaywewillseetheworld.wordpress.com/?p=1013"
+		},
+		{
+			"id": "11",
+			"src": "https://www.instagram.com/p/5SEXy6M2F4",
+			"source": "",
+			"type": "instagram",
+			"embed": true,
+			"title": "Shanghai Movie Studio"
+		},
+		{
+			"id": "12",
+			"src": "https://www.instagram.com/p/5QlUoZs2He",
+			"source": "",
+			"type": "instagram",
+			"embed": true,
+			"title": "Early morning stroll"
+		},
+		{
+			"id": "13",
+			"src": "https://www.instagram.com/p/5M1izLM2Es",
+			"source": "",
+			"type": "instagram",
+			"embed": true,
+			"title": "Water calligraphy"
+		},
+		{
+			"id": "24",
+			"src": "https://www.instagram.com/p/5Hu81IM2Gs/",
+			"source": "",
+			"type": "instagram",
+			"embed": true,
+			"title": "Pig Cafe in Shanghai"
+		},
+		{
+			"id": "25",
+			"src": "https://www.instagram.com/p/Bu8IB04D-iU",
+			"source": "",
+			"type": "instagram",
+			"embed": true,
+			"title": "Shanghai Press Check"
+		},
+		{
+			"id": "8",
+			"src": "https://www.instagram.com/p/Bs57jTXDtDW",
+			"source": "",
+			"type": "instagram",
+			"embed": true,
+			"title": "Studying in Shanghai"
+		},
+		{
+			"id": "9",
+			"src": "https://www.instagram.com/p/5Vfd4Is2B8/",
+			"source": "",
+			"type": "instagram",
+			"embed": true,
+			"title": "Slaughterhouse in Shanghai"
+		}
+	],
+	"note": "n/a",
+	"zoom": 3,
+	"lat": 31.143333,
+	"lon": 121.805278
+}

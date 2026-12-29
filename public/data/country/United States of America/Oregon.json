@@ -58,7 +58,15 @@
 	},
 	"seen": 1,
 	"seenL": 1,
-	"snippets": [],
+	"snippets": [
+		{
+			"id": "1",
+			"src": "https://www.instagram.com/p/BpWGLIPlGo9/",
+			"source": "",
+			"type": "instagram",
+			"embed": true
+		}
+	],
 	"airports": [
 		"PDX"
 	],

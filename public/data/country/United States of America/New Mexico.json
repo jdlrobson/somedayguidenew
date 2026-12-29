@@ -139,6 +139,20 @@
 			"type": "instagram",
 			"embed": true,
 			"title": "Meow Wolf in Santa Fe"
+		},
+		{
+			"id": "50",
+			"src": "https://www.instagram.com/p/BfZkYouATC3/",
+			"source": "",
+			"type": "instagram",
+			"embed": true
+		},
+		{
+			"id": "51",
+			"src": "https://www.instagram.com/p/BfUJBx6A-XN/",
+			"source": "",
+			"type": "instagram",
+			"embed": true
 		}
 	],
 	"note": "n/a",

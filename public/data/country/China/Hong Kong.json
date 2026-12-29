@@ -97,7 +97,15 @@
 			"climate": false
 		}
 	},
-	"snippets": [],
+	"snippets": [
+		{
+			"id": "1",
+			"src": "https://www.instagram.com/p/BmF60i7lxem",
+			"source": "",
+			"type": "instagram",
+			"embed": true
+		}
+	],
 	"note": "n/a",
 	"lat": 22.31994675,
 	"lon": 114.11025425

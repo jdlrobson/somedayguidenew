@@ -1,0 +1,77 @@
+{
+	"seenL": 0,
+	"seen": 0,
+	"places": {
+		"Chongqing": {
+			"climate": [
+				{
+					"precipitation": 21,
+					"low": 6,
+					"high": 10
+				},
+				{
+					"precipitation": 22,
+					"low": 8,
+					"high": 14
+				},
+				{
+					"precipitation": 56,
+					"low": 12,
+					"high": 19
+				},
+				{
+					"precipitation": 103,
+					"low": 16,
+					"high": 24
+				},
+				{
+					"precipitation": 143,
+					"low": 19,
+					"high": 27
+				},
+				{
+					"precipitation": 212,
+					"low": 22,
+					"high": 30
+				},
+				{
+					"precipitation": 174,
+					"low": 25,
+					"high": 34
+				},
+				{
+					"precipitation": 126,
+					"low": 25,
+					"high": 34
+				},
+				{
+					"precipitation": 125,
+					"low": 22,
+					"high": 29
+				},
+				{
+					"precipitation": 95,
+					"low": 17,
+					"high": 22
+				},
+				{
+					"precipitation": 50,
+					"low": 13,
+					"high": 17
+				},
+				{
+					"precipitation": 25,
+					"low": 8,
+					"high": 12
+				}
+			],
+			"lat": 29.72107,
+			"lon": 106.63427
+		}
+	},
+	"snippets": [],
+	"note": "n/a",
+	"zoom": 3,
+	"lat": 29.72107,
+	"lon": 106.63427
+}

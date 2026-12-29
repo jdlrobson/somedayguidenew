@@ -3,6 +3,8 @@
 	"seen": 1,
 	"places": {
 		"Honolulu": {
+			"seenL": 1,
+			"seen": 1,
 			"climate": [
 				{
 					"heading": "Jan",
@@ -81,6 +83,8 @@
 			"lon": -157.85833333
 		},
 		"Lihue": {
+			"seenL": 1,
+			"seen": 1,
 			"wikipedia": "Līhuʻe, Hawaii",
 			"climate": [
 				{
@@ -148,6 +152,8 @@
 			"lon": -159.36556
 		},
 		"Kailua-Kona": {
+			"seenL": 1,
+			"seen": 1,
 			"wikipedia": "Kailua-Kona, Hawaii",
 			"lat": 19.738889,
 			"lon": -156.045556,
@@ -215,6 +221,8 @@
 			]
 		},
 		"Kahului": {
+			"seenL": 0,
+			"seen": 0,
 			"wikipedia": "Kahului, Hawaii",
 			"lat": 20.898611,
 			"lon": -156.430556,

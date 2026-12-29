@@ -1,0 +1,77 @@
+{
+	"seenL": 0,
+	"seen": 0,
+	"places": {
+		"Tianjin": {
+			"climate": [
+				{
+					"precipitation": 2.6,
+					"low": -7,
+					"high": 2
+				},
+				{
+					"precipitation": 6,
+					"low": -4,
+					"high": 6
+				},
+				{
+					"precipitation": 6.1,
+					"low": 2,
+					"high": 13
+				},
+				{
+					"precipitation": 23,
+					"low": 10,
+					"high": 21
+				},
+				{
+					"precipitation": 38,
+					"low": 16,
+					"high": 27
+				},
+				{
+					"precipitation": 78,
+					"low": 21,
+					"high": 30
+				},
+				{
+					"precipitation": 141,
+					"low": 24,
+					"high": 32
+				},
+				{
+					"precipitation": 122,
+					"low": 23,
+					"high": 31
+				},
+				{
+					"precipitation": 55,
+					"low": 17,
+					"high": 27
+				},
+				{
+					"precipitation": 33,
+					"low": 10,
+					"high": 20
+				},
+				{
+					"precipitation": 14,
+					"low": 2,
+					"high": 11
+				},
+				{
+					"precipitation": 3.1,
+					"low": -4,
+					"high": 4
+				}
+			],
+			"lat": 39.13016,
+			"lon": 117.35427
+		}
+	},
+	"snippets": [],
+	"note": "n/a",
+	"zoom": 3,
+	"lat": 39.13016,
+	"lon": 117.35427
+}

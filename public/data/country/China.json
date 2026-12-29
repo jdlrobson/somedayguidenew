@@ -1,433 +1,7 @@
 {
 	"note": "<p>I met my Linzy here and she probably would have stayed in <strong>Lijiang</strong> forever if it wasn&#39;t for love and to be honest I wouldn&#39;t have blamed her.</p>\n<p>A place you can be very happy.</p>\n<p>If you have the good fortune to be here, escape the city.  Head to <strong>Dali</strong> or <strong>Lijiang</strong> or <strong>Shangri La</strong> and see the world at its most content. </p>\n",
-	"snippets": [
-		{
-			"id": "1",
-			"src": "https://www.instagram.com/p/Bw0uJWCHllh",
-			"source": "",
-			"type": "instagram",
-			"embed": true,
-			"title": "Hutongs in Beijing"
-		},
-		{
-			"id": "10",
-			"src": "https://www.instagram.com/p/5SEf85s2GF",
-			"source": "",
-			"type": "instagram",
-			"embed": true,
-			"title": "Shanghai speakeasy"
-		},
-		{
-			"id": "1013",
-			"text": "Jetlagged, I tell Linzy I need a coffee. She takes me to what used to be an abattoir – an interesting place called 1933 Old Millfun. Now it's a trendy mall. The only cafe appears to have dogs – some kind of puppy cafe. I notice one of the dogs is actually a pig and",
-			"src": "https://somedaywewillseetheworld.files.wordpress.com/2019/10/2015-07-09-19.01.39.jpeg?h=200&crop=1",
-			"source": "",
-			"type": "url",
-			"embed": false,
-			"title": "Surprising Shanghai – drinks in books and pigs in cafes",
-			"url": "https://somedaywewillseetheworld.wordpress.com/?p=1013"
-		},
-		{
-			"id": "11",
-			"src": "https://www.instagram.com/p/5SEXy6M2F4",
-			"source": "",
-			"type": "instagram",
-			"embed": true,
-			"title": "Shanghai Movie Studio"
-		},
-		{
-			"id": "12",
-			"src": "https://www.instagram.com/p/5QlUoZs2He",
-			"source": "",
-			"type": "instagram",
-			"embed": true,
-			"title": "Early morning stroll"
-		},
-		{
-			"id": "13",
-			"src": "https://www.instagram.com/p/5M1izLM2Es",
-			"source": "",
-			"type": "instagram",
-			"embed": true,
-			"title": "Water calligraphy"
-		},
-		{
-			"id": "2",
-			"src": "https://www.instagram.com/p/Bdbf_Y6gkzZ",
-			"source": "",
-			"type": "instagram",
-			"embed": true,
-			"title": "Winter skies in Beijing"
-		},
-		{
-			"id": "24",
-			"src": "https://www.instagram.com/p/5Hu81IM2Gs/",
-			"source": "",
-			"type": "instagram",
-			"embed": true,
-			"title": "Pig Cafe in Shanghai"
-		},
-		{
-			"id": "25",
-			"src": "https://www.instagram.com/p/Bu8IB04D-iU",
-			"source": "",
-			"type": "instagram",
-			"embed": true,
-			"title": "Shanghai Press Check"
-		},
-		{
-			"id": "27",
-			"src": "https://www.instagram.com/p/BdT3bvFge-3/",
-			"source": "",
-			"type": "instagram",
-			"embed": true,
-			"title": "Jianbing"
-		},
-		{
-			"id": "28",
-			"src": "https://www.instagram.com/p/BdWY-1qA26R/",
-			"source": "",
-			"type": "instagram",
-			"embed": true,
-			"title": "Frozen lakes"
-		},
-		{
-			"id": "3",
-			"src": "https://www.instagram.com/p/BdWaxAhgXnD",
-			"source": "",
-			"type": "instagram",
-			"embed": true,
-			"title": "Peking Duck in Beijing"
-		},
-		{
-			"id": "33",
-			"text": "Why walk on this historical site when you can zoom down instead? <small>[image from Atlas Obscura]</small>",
-			"src": "https://img.atlasobscura.com/nXpuq6Ly0sMafW3vIJE40K-gh_SmKtuyb_p1bimKzHs/rt:fit/w:600/q:81/sm:1/scp:1/ar:1/aHR0cHM6Ly9hdGxh/cy1kZXYuczMuYW1h/em9uYXdzLmNvbS91/cGxvYWRzL3BsYWNl/X2ltYWdlcy9iNGJh/NDE3ZWY2NjBiNjRk/NGVfVG9ib2dnYW5f/cmlkZV9hdF9NdXRp/YW55dV9zZWN0aW9u/X29mX0dyZWF0X1dh/bGxfb2ZfQ2hpbmEg/KDEpLmpwZw.jpg",
-			"source": "",
-			"type": "url",
-			"embed": false,
-			"title": "Slide Down the Great Wall of China",
-			"url": "https://www.atlasobscura.com/places/great-wall-slide"
-		},
-		{
-			"id": "4",
-			"src": "https://www.instagram.com/p/BdWY_scA3iu",
-			"source": "",
-			"type": "instagram",
-			"embed": true,
-			"title": "Oranges on ice"
-		},
-		{
-			"id": "5",
-			"src": "https://www.instagram.com/p/BdUFNTGg_kh",
-			"source": "",
-			"type": "instagram",
-			"embed": true,
-			"title": "Window cat in Beijing"
-		},
-		{
-			"id": "6",
-			"src": "https://www.instagram.com/p/BdUUFg2ArVB",
-			"source": "",
-			"type": "instagram",
-			"embed": true,
-			"title": "Friend in Beijing"
-		},
-		{
-			"id": "7",
-			"src": "https://www.instagram.com/p/BdPoiq7Avtu",
-			"source": "",
-			"type": "instagram",
-			"embed": true,
-			"title": "Chinese Opera in Beijing"
-		},
-		{
-			"id": "8",
-			"src": "https://www.instagram.com/p/Bs57jTXDtDW",
-			"source": "",
-			"type": "instagram",
-			"embed": true,
-			"title": "Studying in Shanghai"
-		},
-		{
-			"id": "9",
-			"src": "https://www.instagram.com/p/5Vfd4Is2B8/",
-			"source": "",
-			"type": "instagram",
-			"embed": true,
-			"title": "Slaughterhouse in Shanghai"
-		}
-	],
-	"places": {
-		"Chongqing": {
-			"climate": [
-				{
-					"precipitation": 21,
-					"low": 6,
-					"high": 10
-				},
-				{
-					"precipitation": 22,
-					"low": 8,
-					"high": 14
-				},
-				{
-					"precipitation": 56,
-					"low": 12,
-					"high": 19
-				},
-				{
-					"precipitation": 103,
-					"low": 16,
-					"high": 24
-				},
-				{
-					"precipitation": 143,
-					"low": 19,
-					"high": 27
-				},
-				{
-					"precipitation": 212,
-					"low": 22,
-					"high": 30
-				},
-				{
-					"precipitation": 174,
-					"low": 25,
-					"high": 34
-				},
-				{
-					"precipitation": 126,
-					"low": 25,
-					"high": 34
-				},
-				{
-					"precipitation": 125,
-					"low": 22,
-					"high": 29
-				},
-				{
-					"precipitation": 95,
-					"low": 17,
-					"high": 22
-				},
-				{
-					"precipitation": 50,
-					"low": 13,
-					"high": 17
-				},
-				{
-					"precipitation": 25,
-					"low": 8,
-					"high": 12
-				}
-			],
-			"lat": 29.72107,
-			"lon": 106.63427
-		},
-		"Beijing": {
-			"seenL": 1,
-			"seen": 1,
-			"climate": [
-				{
-					"precipitation": 2.2,
-					"low": -7,
-					"high": 2
-				},
-				{
-					"precipitation": 5.8,
-					"low": -4,
-					"high": 6
-				},
-				{
-					"precipitation": 8.6,
-					"low": 2,
-					"high": 13
-				},
-				{
-					"precipitation": 22,
-					"low": 9,
-					"high": 21
-				},
-				{
-					"precipitation": 36,
-					"low": 15,
-					"high": 27
-				},
-				{
-					"precipitation": 72,
-					"low": 20,
-					"high": 31
-				},
-				{
-					"precipitation": 170,
-					"low": 23,
-					"high": 32
-				},
-				{
-					"precipitation": 113,
-					"low": 22,
-					"high": 31
-				},
-				{
-					"precipitation": 54,
-					"low": 16,
-					"high": 27
-				},
-				{
-					"precipitation": 29,
-					"low": 9,
-					"high": 19
-				},
-				{
-					"precipitation": 14,
-					"low": 1,
-					"high": 10
-				},
-				{
-					"precipitation": 2.2,
-					"low": -5,
-					"high": 4
-				}
-			],
-			"lat": 40.08,
-			"lon": 116.584444
-		},
-		"Shanghai": {
-			"seenL": 1,
-			"seen": 1,
-			"climate": [
-				{
-					"precipitation": 72,
-					"low": 3,
-					"high": 9
-				},
-				{
-					"precipitation": 65,
-					"low": 4,
-					"high": 11
-				},
-				{
-					"precipitation": 97,
-					"low": 8,
-					"high": 15
-				},
-				{
-					"precipitation": 84,
-					"low": 13,
-					"high": 21
-				},
-				{
-					"precipitation": 91,
-					"low": 18,
-					"high": 26
-				},
-				{
-					"precipitation": 225,
-					"low": 22,
-					"high": 29
-				},
-				{
-					"precipitation": 163,
-					"low": 26,
-					"high": 33
-				},
-				{
-					"precipitation": 226,
-					"low": 26,
-					"high": 33
-				},
-				{
-					"precipitation": 132,
-					"low": 23,
-					"high": 29
-				},
-				{
-					"precipitation": 70,
-					"low": 17,
-					"high": 24
-				},
-				{
-					"precipitation": 61,
-					"low": 11,
-					"high": 18
-				},
-				{
-					"precipitation": 50,
-					"low": 5,
-					"high": 11
-				}
-			],
-			"lat": 31.143333,
-			"lon": 121.805278
-		},
-		"Tianjin": {
-			"climate": [
-				{
-					"precipitation": 2.6,
-					"low": -7,
-					"high": 2
-				},
-				{
-					"precipitation": 6,
-					"low": -4,
-					"high": 6
-				},
-				{
-					"precipitation": 6.1,
-					"low": 2,
-					"high": 13
-				},
-				{
-					"precipitation": 23,
-					"low": 10,
-					"high": 21
-				},
-				{
-					"precipitation": 38,
-					"low": 16,
-					"high": 27
-				},
-				{
-					"precipitation": 78,
-					"low": 21,
-					"high": 30
-				},
-				{
-					"precipitation": 141,
-					"low": 24,
-					"high": 32
-				},
-				{
-					"precipitation": 122,
-					"low": 23,
-					"high": 31
-				},
-				{
-					"precipitation": 55,
-					"low": 17,
-					"high": 27
-				},
-				{
-					"precipitation": 33,
-					"low": 10,
-					"high": 20
-				},
-				{
-					"precipitation": 14,
-					"low": 2,
-					"high": 11
-				},
-				{
-					"precipitation": 3.1,
-					"low": -4,
-					"high": 4
-				}
-			],
-			"lat": 39.13016,
-			"lon": 117.35427
-		}
-	},
+	"snippets": [],
+	"places": {},
 	"regions": [
 		{
 			"name": "Anhui",
@@ -498,6 +72,146 @@
 			"snippets": 1,
 			"lat": 31.9891,
 			"lon": 116.9643
+		},
+		{
+			"name": "Beijing",
+			"seenL": 1,
+			"seen": 1,
+			"climate": [
+				{
+					"precipitation": 2.2,
+					"low": -7,
+					"high": 2
+				},
+				{
+					"precipitation": 5.8,
+					"low": -4,
+					"high": 6
+				},
+				{
+					"precipitation": 8.6,
+					"low": 2,
+					"high": 13
+				},
+				{
+					"precipitation": 22,
+					"low": 9,
+					"high": 21
+				},
+				{
+					"precipitation": 36,
+					"low": 15,
+					"high": 27
+				},
+				{
+					"precipitation": 72,
+					"low": 20,
+					"high": 31
+				},
+				{
+					"precipitation": 170,
+					"low": 23,
+					"high": 32
+				},
+				{
+					"precipitation": 113,
+					"low": 22,
+					"high": 31
+				},
+				{
+					"precipitation": 54,
+					"low": 16,
+					"high": 27
+				},
+				{
+					"precipitation": 29,
+					"low": 9,
+					"high": 19
+				},
+				{
+					"precipitation": 14,
+					"low": 1,
+					"high": 10
+				},
+				{
+					"precipitation": 2.2,
+					"low": -5,
+					"high": 4
+				}
+			],
+			"snippets": 10,
+			"lat": 40.08,
+			"lon": 116.584444
+		},
+		{
+			"name": "Chongqing",
+			"seenL": 0,
+			"seen": 0,
+			"climate": [
+				{
+					"precipitation": 21,
+					"low": 6,
+					"high": 10
+				},
+				{
+					"precipitation": 22,
+					"low": 8,
+					"high": 14
+				},
+				{
+					"precipitation": 56,
+					"low": 12,
+					"high": 19
+				},
+				{
+					"precipitation": 103,
+					"low": 16,
+					"high": 24
+				},
+				{
+					"precipitation": 143,
+					"low": 19,
+					"high": 27
+				},
+				{
+					"precipitation": 212,
+					"low": 22,
+					"high": 30
+				},
+				{
+					"precipitation": 174,
+					"low": 25,
+					"high": 34
+				},
+				{
+					"precipitation": 126,
+					"low": 25,
+					"high": 34
+				},
+				{
+					"precipitation": 125,
+					"low": 22,
+					"high": 29
+				},
+				{
+					"precipitation": 95,
+					"low": 17,
+					"high": 22
+				},
+				{
+					"precipitation": 50,
+					"low": 13,
+					"high": 17
+				},
+				{
+					"precipitation": 25,
+					"low": 8,
+					"high": 12
+				}
+			],
+			"snippets": 0,
+			"lat": 29.72107,
+			"lon": 106.63427
 		},
 		{
 			"name": "Fujian",
@@ -1231,7 +945,7 @@
 					"low": 16
 				}
 			],
-			"snippets": 0,
+			"snippets": 1,
 			"lat": 22.31994675,
 			"lon": 114.11025425
 		},
@@ -1727,7 +1441,7 @@
 		},
 		{
 			"name": "Macau",
-			"seenL": 0,
+			"seenL": 1,
 			"seen": 1,
 			"climate": [
 				{
@@ -2076,6 +1790,76 @@
 			"lon": 118.7670055
 		},
 		{
+			"name": "Shanghai",
+			"seenL": 1,
+			"seen": 1,
+			"climate": [
+				{
+					"precipitation": 72,
+					"low": 3,
+					"high": 9
+				},
+				{
+					"precipitation": 65,
+					"low": 4,
+					"high": 11
+				},
+				{
+					"precipitation": 97,
+					"low": 8,
+					"high": 15
+				},
+				{
+					"precipitation": 84,
+					"low": 13,
+					"high": 21
+				},
+				{
+					"precipitation": 91,
+					"low": 18,
+					"high": 26
+				},
+				{
+					"precipitation": 225,
+					"low": 22,
+					"high": 29
+				},
+				{
+					"precipitation": 163,
+					"low": 26,
+					"high": 33
+				},
+				{
+					"precipitation": 226,
+					"low": 26,
+					"high": 33
+				},
+				{
+					"precipitation": 132,
+					"low": 23,
+					"high": 29
+				},
+				{
+					"precipitation": 70,
+					"low": 17,
+					"high": 24
+				},
+				{
+					"precipitation": 61,
+					"low": 11,
+					"high": 18
+				},
+				{
+					"precipitation": 50,
+					"low": 5,
+					"high": 11
+				}
+			],
+			"snippets": 9,
+			"lat": 31.143333,
+			"lon": 121.805278
+		},
+		{
 			"name": "Shanxi",
 			"seenL": 0,
 			"seen": 0,
@@ -2226,6 +2010,76 @@
 			"snippets": 0,
 			"lat": 30.132289999999998,
 			"lon": 103.886610665
+		},
+		{
+			"name": "Tianjin",
+			"seenL": 0,
+			"seen": 0,
+			"climate": [
+				{
+					"precipitation": 2.6,
+					"low": -7,
+					"high": 2
+				},
+				{
+					"precipitation": 6,
+					"low": -4,
+					"high": 6
+				},
+				{
+					"precipitation": 6.1,
+					"low": 2,
+					"high": 13
+				},
+				{
+					"precipitation": 23,
+					"low": 10,
+					"high": 21
+				},
+				{
+					"precipitation": 38,
+					"low": 16,
+					"high": 27
+				},
+				{
+					"precipitation": 78,
+					"low": 21,
+					"high": 30
+				},
+				{
+					"precipitation": 141,
+					"low": 24,
+					"high": 32
+				},
+				{
+					"precipitation": 122,
+					"low": 23,
+					"high": 31
+				},
+				{
+					"precipitation": 55,
+					"low": 17,
+					"high": 27
+				},
+				{
+					"precipitation": 33,
+					"low": 10,
+					"high": 20
+				},
+				{
+					"precipitation": 14,
+					"low": 2,
+					"high": 11
+				},
+				{
+					"precipitation": 3.1,
+					"low": -4,
+					"high": 4
+				}
+			],
+			"snippets": 0,
+			"lat": 39.13016,
+			"lon": 117.35427
 		},
 		{
 			"name": "Tibet",

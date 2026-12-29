@@ -89,6 +89,20 @@
 			"type": "instagram",
 			"embed": true,
 			"title": "Banksy in New Orleans"
+		},
+		{
+			"id": "2",
+			"src": "https://www.instagram.com/p/BXq9zWzgd_l/",
+			"source": "",
+			"type": "instagram",
+			"embed": true
+		},
+		{
+			"id": "3",
+			"src": "https://www.instagram.com/p/BXUJt2sAJix/",
+			"source": "",
+			"type": "instagram",
+			"embed": true
 		}
 	],
 	"note": "n/a",

@@ -137,6 +137,13 @@
 	},
 	"snippets": [
 		{
+			"id": "1",
+			"src": "https://www.instagram.com/p/BCUjPMks2MU/",
+			"source": "",
+			"type": "instagram",
+			"embed": true
+		},
+		{
 			"id": "38",
 			"src": "https://www.instagram.com/p/7Qjh5Zs2Hl",
 			"source": "",

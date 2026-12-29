@@ -18,6 +18,13 @@
 	],
 	"snippets": [
 		{
+			"id": "1",
+			"src": "https://www.instagram.com/p/BlRwVDFDmZe/",
+			"source": "",
+			"type": "instagram",
+			"embed": true
+		},
+		{
 			"id": "13",
 			"text": "One of our favorite hot spring resorts.",
 			"src": "",
