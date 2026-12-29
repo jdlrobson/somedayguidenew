@@ -540,7 +540,7 @@ function updateCountries() {
         });
         // Check for newly added destinations
         destinations.forEach( ( p ) => {
-            if ( !country.places[p] && !['Ontario'].includes(p) ) {
+            if ( !country.places[p] ) {
                 // let's create it!
                 console.log(`Adding ${p} to destinations. Please re-run to pull location information.`);
                 country.places[p] = {};
