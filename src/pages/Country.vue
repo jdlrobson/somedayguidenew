@@ -67,7 +67,7 @@ onMounted(() => {
                     path: '#'
                 };
             }).concat(
-                country.regions.filter( ( region ) => region.lat && region.lon )
+                ( country.regions || [] ).filter( ( region ) => region.lat && region.lon )
                     .map(
                         ( region ) => ( {
                             title: region.name,
