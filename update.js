@@ -106,6 +106,12 @@ function expandURLSnippet( filePath, url ) {
 function isEmbedSite( srcOrUrl ) {
     return srcOrUrl.indexOf( 'instagram.com' ) > -1 || srcOrUrl.indexOf( 'youtube.com' ) > -1
 }
+
+function isUrl( url ) {
+    return url && (
+        url.startsWith( 'https://' ) || url.startsWith( 'http://' )
+    );
+}
 /**
  * Converts a snippet text file into an object.
  * Will expand it if possible.
@@ -121,7 +127,15 @@ function transformSnippet( filePath ) {
     let title = snip[1];
     let url = snip[2];
     let type = 'url';
-    const snippetMatch = filePath.match(/\/([0-9]*)\.txt/);
+    const snippetMatch = filePath.match(/\/([^/]*)\.txt/);
+    if ( !isUrl( url ) ) {
+        text = url;
+        url = undefined;
+        type = 'quote';
+        if ( src.includes('youtube.') ) {
+            type = 'embed';
+        }
+    }
     if ( !snippetMatch) {
         console.log(`Bad file found: `, filePath);
     }
@@ -222,7 +236,9 @@ function prepareFromSnippets( snippetDir ) {
     if ( !fs.existsSync( snippetDir ) ) {
         return [];
     }
-    const files = fs.readdirSync( snippetDir );
+    // process images first.
+    const files = fs.readdirSync( snippetDir ).sort((a, b) => a.endsWith('.txt') ? 1 : -1);
+    const images = {};
     const snippets = [];
     // reset
     allSrcs = [];
@@ -231,14 +247,44 @@ function prepareFromSnippets( snippetDir ) {
         const filePath = `${snippetDir}/${file}`;
         const stats = fs.statSync(filePath);
         if (stats.isFile()) {
-            const snippetObj = transformSnippet( filePath );
-            if (snippetObj) {
-                snippets.push( snippetObj );
+            if ( filePath.endsWith( '.txt' ) ) {
+                const snippetObj = transformSnippet( filePath );
+                const fileBase = file.split('.')[0];
+                const associatedImg = images[fileBase];
+                if ( associatedImg ) {
+                    snippetObj.src = associatedImg.src;
+                    snippetObj.url = associatedImg.href;
+                    delete images[fileBase];
+                    console.log(snippetObj);
+                }
+                if (snippetObj) {
+                    snippets.push( snippetObj );
+                } else {
+                    skipped++;
+                    console.warn( `Ignoring snippet ${ filePath }` );
+                }
             } else {
-                skipped++;
-                console.warn( `Ignoring snippet ${ filePath }` );
+                const country = filePath.split('notes/country/')[1].split( '/' )[0];
+                const imageDir = `public/images/${country}`;
+                const imagePath = `${imageDir}/${file}`;
+                const thumbPath =`${imageDir}/thumb_${file}`;
+                if ( !fs.existsSync( imageDir ) ) {
+                    fs.mkdirSync( imageDir );
+                }
+                fs.copyFileSync( filePath, imagePath );
+                sharp( imagePath )
+                    .resize( { width: 400 } )
+                    .toFile( thumbPath );
+                images[file.split('.')[0]] = {
+                    href: imagePath.replace(/^public\//, '/'),
+                    src: thumbPath.replace(/^public\//, '/'),
+                };
             }
+           
         }
+    }
+    if ( Object.keys( images ).length ) {
+        console.log('Some image notes are missing associated txt files:', Object.values( images ) );
     }
     if ( skipped > 0 ) {
         console.warn( 'Not all snippets were built for the site. Please run update command again.' )
@@ -290,7 +336,12 @@ function isAbsoluteUrl( url ) {
 function fixLongFilename(path) {
     const parts = path.split('/images/');
     const newPath = `/images/${parts[1].slice( -MAX_FILENAME_LENGTH )}`;
-    fs.renameSync(`public${path}`, `public${newPath}`);
+    const oldPath = `public${path}`;
+    if ( fs.existsSync( oldPath ) ) {
+        fs.renameSync(oldPath, `public${newPath}`);
+    } else {
+        console.warn( 'Referencing non-existent image', oldPath );
+    }
     return newPath;
 }
 
