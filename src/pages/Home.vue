@@ -3,6 +3,7 @@ import { ref } from 'vue'
 import Header from './components/Header.vue';
 import Postit from './components/Postit.vue';
 import InspirationBoard from './components/InspirationBoard.vue';
+import SeenBadge from './components/SeenBadge.vue';
 import countryData from '../../public/data/countries.json';
 import Filterer from './components/Filterer.vue';
 
@@ -22,6 +23,14 @@ const filterChange = ( newCountries ) => {
 
 const currentMonth = new Date().getMonth();
 
+const getTemperature = ( c ) => {
+    const climate = c.climate && c.climate[currentMonth];
+    if ( !climate || climate.low === null || climate.high === null ) {
+        return null;
+    }
+    return climate;
+};
+
 </script>
 <template>
     <div class="page-home">
@@ -39,10 +48,9 @@ const currentMonth = new Date().getMonth();
                     :href="c.href"
                     :thumbnailSource="c.thumbnailSource"
                     :style="i % 2 === 0 ? `transform: rotate(3deg)` : `transform: rotate(-3deg)`">
-                    <span class="no noT" v-if="c.climate && c.climate[currentMonth].low !== null && c.climate[currentMonth].high !== null">{{ c.climate[currentMonth].low }} / {{ c.climate[currentMonth].high }}°C</span>
-                    <span class="no noL" v-if="c.seenL">✔️<span v-if="c.UN !== false">{{ c.seenL }}</span></span>
-                    <span class="no" v-if="c.seen">✔️<span v-if="c.UN !== false">{{ c.seen }}</span></span>
-                    <span class="no noSnip">✂{{ c.snippets }}</span>
+                    <SeenBadge :seen="c.seen" :seenL="c.seenL" :snippets="c.snippets"
+                        :temperature="getTemperature(c)"
+                        :show-count="c.UN !== false" position="bottom"></SeenBadge>
                 </Postit>
             </InspirationBoard>
         </article>
@@ -50,38 +58,8 @@ const currentMonth = new Date().getMonth();
 </template>
 
 <style scoped>
-.postit .no {
-  position: absolute;
-  right: 0;
-  background: yellow;
-  color: black;
-  width: 38px;
-  height: 20px;
-  bottom: 21px;
-  padding: 4px;
-  opacity: 0.8;
-  font-size: 0.75rem;
-  font-weight: bold;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
 section.note {
     margin-top: 10px;
-}
-.postit .noL {
-  bottom: 41px;
-  background: #afaff3;
-}
-.postit .noSnip {
-    background: #ccc;
-    bottom: 61px;
-}
-.postit .noT {
-    background: white;
-    top: 0px;
-    z-index: 2;
-    width: 90px;
 }
 p {
     margin-bottom: 0;

@@ -17,6 +17,7 @@ import Map from './components/Map.vue';
 import EmbedInstagram from './components/EmbedInstagram.vue';
 import EmbedYoutube from './components/EmbedYoutube.vue';
 import NoteToSelf from './components/NoteToSelf.vue';
+import SeenBadge from './components/SeenBadge.vue';
 const country = ref(
     countryData[countryName]
 );
@@ -141,8 +142,7 @@ const countryUrl = `/country/${countryName}`;
                     <climate v-if="places[d] && places[d].climate" :climate="places[d].climate">
                     </climate>
                     <div v-else>No climate information available.</div>
-                    <span class="no" v-if="places[d].seen">✔️</span>
-                    <span class="no noL" v-if="places[d].seenL">✔️</span>
+                    <SeenBadge :seen="places[d].seen" :seenL="places[d].seenL"></SeenBadge>
                 </Postit>
             </InspirationBoard>
         </article>
@@ -169,26 +169,5 @@ const countryUrl = `/country/${countryName}`;
     right: 8px;
     color: gray;
     z-index: 2000;
-}
-.postit .no {
-  position: absolute;
-  right: 0;
-  z-index: 10;
-  background: yellow;
-  color: black;
-  width: 38px;
-  height: 20px;
-  top: 29px;
-  padding: 4px;
-  opacity: 0.8;
-  font-size: 0.75rem;
-  font-weight: bold;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-.postit .noL {
-  top: 8px;
-  background: #afaff3;
 }
 </style>

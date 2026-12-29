@@ -5,6 +5,7 @@ import Header from './components/Header.vue';
 import Postit from './components/Postit.vue';
 import Filterer from './components/Filterer.vue';
 import InspirationBoard from './components/InspirationBoard.vue';
+import SeenBadge from './components/SeenBadge.vue';
 import regions from '../../public/data/regions.json';
 const route = useRoute();
 const regionName = route.params.region;
@@ -54,9 +55,8 @@ const filterChange = ( newCountries ) => {
                     :href="c.href"
                     :thumbnailSource="c.thumbnailSource"
                     :style="i % 2 === 0 ? `transform: rotate(3deg)` : `transform: rotate(-3deg)`">
-                    <span class="no noL" v-if="c.seenL">✔️{{ c.seenL }}</span>
-                    <span class="no" v-if="c.seen">✔️{{ c.seen }}</span>
-                    <span class="no noSnip">✂{{ c.snippets }}</span>
+                    <SeenBadge :seen="c.seen" :seenL="c.seenL" :snippets="c.snippets"
+                        :show-count="true" position="bottom"></SeenBadge>
                 </Postit>
             </InspirationBoard>
         </article>
@@ -69,32 +69,8 @@ const filterChange = ( newCountries ) => {
     margin: 10px 0;
     width: 100%;
 }
-.postit .no {
-  position: absolute;
-  right: 0;
-  background: yellow;
-  color: black;
-  width: 38px;
-  height: 20px;
-  bottom: 21px;
-  padding: 4px;
-  opacity: 0.8;
-  font-size: 0.75rem;
-  font-weight: bold;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
 section.note {
     margin-top: 10px;
-}
-.postit .noL {
-  bottom: 41px;
-  background: #afaff3;
-}
-.postit .noSnip {
-    background: #ccc;
-    bottom: 61px;
 }
 p {
     margin-bottom: 0;
