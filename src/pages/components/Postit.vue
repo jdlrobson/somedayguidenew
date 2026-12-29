@@ -13,7 +13,7 @@ const props = defineProps({
   href: String,
   text: String,
   style: String,
-  editUrl: Boolean
+  editUrl: String
 })
 const hasImage = !props.embed && props.thumbnail;
 const className = {
