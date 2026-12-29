@@ -4,6 +4,7 @@
 	"places": {
 		"Pawtucket": {
 			"wikipedia": "Pawtucket, Rhode Island",
+			"climate": false,
 			"lat": 41.871915,
 			"lon": -71.344756
 		},

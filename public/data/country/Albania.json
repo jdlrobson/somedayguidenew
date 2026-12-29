@@ -153,7 +153,69 @@
 		},
 		"Sarandë": {
 			"lat": 39.87556,
-			"lon": 20.00528
+			"lon": 20.00528,
+			"climate": [
+				{
+					"high": 13.5,
+					"low": 5,
+					"precipitation": 120
+				},
+				{
+					"high": 14,
+					"low": 6,
+					"precipitation": 122
+				},
+				{
+					"high": 16,
+					"low": 8,
+					"precipitation": 100
+				},
+				{
+					"high": 21,
+					"low": 10,
+					"precipitation": 80
+				},
+				{
+					"high": 24,
+					"low": 13,
+					"precipitation": 53
+				},
+				{
+					"high": 30,
+					"low": 19,
+					"precipitation": 20
+				},
+				{
+					"high": 33.5,
+					"low": 21,
+					"precipitation": 14
+				},
+				{
+					"high": 33.5,
+					"low": 21,
+					"precipitation": 16
+				},
+				{
+					"high": 29,
+					"low": 18,
+					"precipitation": 70
+				},
+				{
+					"high": 23.2,
+					"low": 12.6,
+					"precipitation": 125
+				},
+				{
+					"high": 20,
+					"low": 9.5,
+					"precipitation": 180
+				},
+				{
+					"high": 14.5,
+					"low": 7,
+					"precipitation": 175
+				}
+			]
 		}
 	}
 }

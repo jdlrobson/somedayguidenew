@@ -1656,12 +1656,7 @@
 		"destinations": [
 			"Manama",
 			"Muharraq",
-			"Hawar Islands",
-			"Hamad Town",
-			"Isa Town",
-			"Riffa",
-			"Sitrah",
-			"Juffair"
+			"Hawar Islands"
 		],
 		"wb": "Q398",
 		"neighbors": [
@@ -1678,7 +1673,7 @@
 		"snippets": 0,
 		"zoom": 8,
 		"thumbnailSource": "https://commons.wikimedia.org/wiki/File:BahrainInternationalAirport01.jpeg",
-		"updated": "2025-03-15T18:39:14.634Z",
+		"updated": "2026-12-29T16:55:09.682Z",
 		"climate": [
 			{
 				"heading": "Jan",

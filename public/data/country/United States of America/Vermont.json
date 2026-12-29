@@ -3,8 +3,71 @@
 	"seen": 0,
 	"places": {
 		"Brattleboro": {
+			"wikipedia": "Brattleboro, Vermont",
 			"lat": 42.850885,
-			"lon": -72.556637
+			"lon": -72.556637,
+			"climate": [
+				{
+					"high": 0,
+					"low": -12,
+					"precipitation": 100
+				},
+				{
+					"high": 2,
+					"low": -11,
+					"precipitation": 80
+				},
+				{
+					"high": 7,
+					"low": -4,
+					"precipitation": 100
+				},
+				{
+					"high": 14,
+					"low": 1,
+					"precipitation": 101
+				},
+				{
+					"high": 21,
+					"low": 7,
+					"precipitation": 110
+				},
+				{
+					"high": 26,
+					"low": 12,
+					"precipitation": 103
+				},
+				{
+					"high": 29,
+					"low": 15,
+					"precipitation": 98
+				},
+				{
+					"high": 28,
+					"low": 14,
+					"precipitation": 107
+				},
+				{
+					"high": 23,
+					"low": 9,
+					"precipitation": 96
+				},
+				{
+					"high": 17,
+					"low": 3,
+					"precipitation": 102
+				},
+				{
+					"high": 9,
+					"low": -2,
+					"precipitation": 105
+				},
+				{
+					"high": 2,
+					"low": -8,
+					"precipitation": 94
+				}
+			]
 		},
 		"Montpelier": {
 			"climate": [
