@@ -145,7 +145,7 @@ const getThumbnail = ( n ) => {
             </InspirationBoard>
             <SnipLink :href="addSnippetUrl"></SnipLink>
             <InspirationBoard>
-                <Postit v-for="(d, i) in Object.keys(places)"
+                <Postit v-for="(d, i) in Object.keys(places).filter((p) => places[p].climate !== false)"
                     :title="d"
                     :embed="true">
                     <span class="no" v-if="places[d].seen">✔️</span>
