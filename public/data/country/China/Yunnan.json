@@ -574,12 +574,12 @@
 		},
 		{
 			"id": "16",
+			"text": "Kunming is the gateway to Western China. The pace of life is slow here. The world is somehow more beautiful and real. Here your English doesn't get you far.",
 			"src": "",
 			"source": "",
-			"type": "url",
+			"type": "quote",
 			"embed": false,
-			"title": "Kunming",
-			"url": "Kunming is the gateway to Western China. The pace of life is slow here. The world is somehow more beautiful and real. Here your English doesn't get you far."
+			"title": "Kunming"
 		},
 		{
 			"id": "17",
@@ -642,15 +642,6 @@
 			"embed": false,
 			"title": "Yunnan [云南]",
 			"url": "https://somedaywewillseetheworld.wordpress.com/?p=246"
-		},
-		{
-			"id": "26",
-			"src": "",
-			"source": "",
-			"type": "url",
-			"embed": false,
-			"title": "The Last Refuge",
-			"url": "\"Tibet seemed too vast and inaccessible and strange for anyone to possess it. It looked wonderful to me, like the last place on Earth; like a polar ice cap, but emptier.\""
 		},
 		{
 			"id": "34",

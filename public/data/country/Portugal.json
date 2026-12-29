@@ -33,12 +33,13 @@
 		},
 		{
 			"id": "13",
-			"src": "Azores Whales - Azores Whale Watching Blog",
+			"text": "Azores Whale Watching Blog <small>[image from Azores Whales]</small>",
+			"src": "",
 			"source": "",
 			"type": "url",
 			"embed": false,
-			"title": "https://whalewatchingazores.com/blog/",
-			"url": "Azores Whale Watching Blog <small>[image from Azores Whales]</small>"
+			"title": "Azores Whales - Azores Whale Watching Blog",
+			"url": "https://whalewatchingazores.com/blog/"
 		},
 		{
 			"id": "2",
@@ -54,10 +55,9 @@
 			"text": "The trams were great fun. I took them all over the place. The best ride was to the old town from near Rossio station which takes you through extemely narrow streets.",
 			"src": "",
 			"source": "",
-			"type": "url",
+			"type": "quote",
 			"embed": false,
-			"title": "Memory",
-			"url": "-"
+			"title": "Memory"
 		},
 		{
 			"id": "4",
@@ -73,19 +73,18 @@
 			"text": "I also rode the bus/trams to Belem. There was a nice museum here, a pretty church, and yummy not to be missed egg tarts at Casa Pasteis De Belem. Lisboa tourist card came in very handy for all this traveling about!",
 			"src": "",
 			"source": "",
-			"type": "url",
+			"type": "quote",
 			"embed": false,
-			"title": "Memories in Lisbon",
-			"url": "-"
+			"title": "Memories in Lisbon"
 		},
 		{
 			"id": "6",
+			"text": "I took a day trip from Rossio station to **Sintra** which I thoroughly recommended. Very pretty place and great fun wondering around, and for al fresco dining. There is an amazing castle here with a fantastic view that is worth the entrance fee alone.",
 			"src": "",
 			"source": "",
-			"type": "url",
+			"type": "quote",
 			"embed": false,
-			"title": "Sintra",
-			"url": "I took a day trip from Rossio station to **Sintra** which I thoroughly recommended. Very pretty place and great fun wondering around, and for al fresco dining. There is an amazing castle here with a fantastic view that is worth the entrance fee alone."
+			"title": "Sintra"
 		},
 		{
 			"id": "7",

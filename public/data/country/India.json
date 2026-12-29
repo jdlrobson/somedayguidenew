@@ -33,12 +33,13 @@
 		},
 		{
 			"id": "12",
-			"src": "/public/images/personal/IMG_1859.jpeg",
+			"text": "What happens when you love too much and can't let go.",
+			"src": "/images/India/thumb_12.jpeg",
 			"source": "",
-			"type": "url",
+			"type": "quote",
 			"embed": false,
 			"title": "Taj Mahal",
-			"url": "What happens when you love too much and can't let go."
+			"url": "/images/India/12.jpeg"
 		},
 		{
 			"id": "2",
@@ -99,12 +100,13 @@
 		},
 		{
 			"id": "8",
-			"src": "/public/images/personal//public/images/personal/IMG_1002.jpeg",
+			"text": "The most memorable haircut.",
+			"src": "/images/India/thumb_8.jpeg",
 			"source": "",
-			"type": "url",
+			"type": "quote",
 			"embed": false,
 			"title": "A haircut in Hampi",
-			"url": "The most memorable haircut."
+			"url": "/images/India/8.jpeg"
 		},
 		{
 			"id": "9",

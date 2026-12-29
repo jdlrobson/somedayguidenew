@@ -2,16 +2,6 @@
 	"note": "<p>Cancun is a cheap city to fly into, however if you are adventurous and on a budget consider the 6 hour bus ride down to <strong>Chetumal</strong> for an adventure in <strong>Belize</strong>.  Once in Belize in <strong>Corozal Town</strong>, consider a trip to <strong>Orange Walk Town</strong> if you like bird watching.To get to <strong>Orange Walk Town</strong> take a cab to the &#39;&#39;New market&#39;&#39; where the buses that come to Belize Park and there get on a bus to Orange Walk Town. If it’s about 4 PM get a taxi (you should not pay more than 80.00 Mexican pesos) to the Mexican Border and there wait for a bus to Orange Walk Town. You can also get to <strong>Flores (Guatemala)</strong> from here.</p>\n",
 	"snippets": [
 		{
-			"id": "1",
-			"text": "For those of you staying in the **Cancún** area, **Puerto Morelos** is a quiet beach town if you don't like noise. If you do like noise head to **Playa del Carmen**.",
-			"src": "",
-			"source": "",
-			"type": "url",
-			"embed": false,
-			"title": "Puerto Morelos",
-			"url": "https://en.wikipedia.org/wiki/Puerto_Morelos"
-		},
-		{
 			"id": "10",
 			"text": "<small>[from en.wikipedia.org]:</small> Monte Albán is a large pre-Columbian archaeological site in the Santa Cruz Xoxocotlán Municipality in the southern Mexican state of Oaxaca. The site is located on a low mountainous range rising above the plain in the central section of the Valley of Oaxaca, where the latter's northern Etla, eastern Tlacolula, and southern Zimatlán and Ocotlán branches meet. The present-day state capital Oaxaca City is located approximately 9 km (6 mi) east of Monte Albán.",
 			"src": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Monte_Alban_West_Side_Platform.jpg/250px-Monte_Alban_West_Side_Platform.jpg",
@@ -156,6 +146,16 @@
 			"embed": false,
 			"title": "Becan",
 			"url": "https://en.wikipedia.org/wiki/Becan"
+		},
+		{
+			"id": "P2282067",
+			"text": "A cenote is a natural sinkhole you can swim in.",
+			"src": "/images/Mexico/thumb_P2282067.jpeg",
+			"source": "",
+			"type": "quote",
+			"embed": false,
+			"title": "Cenotes",
+			"url": "/images/Mexico/P2282067.jpeg"
 		}
 	],
 	"places": {
@@ -1172,84 +1172,6 @@
 			],
 			"lat": 18.50361111,
 			"lon": -88.30527778
-		},
-		"Puerto Morelos": {
-			"climate": [
-				{
-					"heading": "Jan",
-					"high": 28.2,
-					"low": 18.4,
-					"precipitation": 78.6
-				},
-				{
-					"heading": "Feb",
-					"high": 28.6,
-					"low": 18.2,
-					"precipitation": 45.2
-				},
-				{
-					"heading": "Mar",
-					"high": 29.7,
-					"low": 20,
-					"precipitation": 42.3
-				},
-				{
-					"heading": "Apr",
-					"high": 31.2,
-					"low": 22.2,
-					"precipitation": 54
-				},
-				{
-					"heading": "May",
-					"high": 32.3,
-					"low": 23.3,
-					"precipitation": 102
-				},
-				{
-					"heading": "Jun",
-					"high": 32.4,
-					"low": 23.7,
-					"precipitation": 138.3
-				},
-				{
-					"heading": "Jul",
-					"high": 33,
-					"low": 23.8,
-					"precipitation": 90.3
-				},
-				{
-					"heading": "Aug",
-					"high": 33.3,
-					"low": 23.3,
-					"precipitation": 126.7
-				},
-				{
-					"heading": "Sep",
-					"high": 32.3,
-					"low": 23.3,
-					"precipitation": 187.1
-				},
-				{
-					"heading": "Oct",
-					"high": 31.2,
-					"low": 21.9,
-					"precipitation": 184
-				},
-				{
-					"heading": "Nov",
-					"high": 29.7,
-					"low": 20.4,
-					"precipitation": 98.8
-				},
-				{
-					"heading": "Dec",
-					"high": 28.4,
-					"low": 19,
-					"precipitation": 74.7
-				}
-			],
-			"lat": 20.8536,
-			"lon": -86.8753
 		},
 		"Valladolid (Mexico)": {
 			"climate": [

@@ -57,22 +57,21 @@
 		{
 			"id": "7",
 			"text": "I shared a car with some Australians to go check this one out.",
-			"src": "/images/personal/07C7E08C-15ED-43D3-B478-C088CF071706_1_105_c.jpeg",
-			"source": "/",
-			"type": "url",
+			"src": "/images/Croatia/thumb_7.jpeg",
+			"source": "",
+			"type": "quote",
 			"embed": false,
 			"title": "Plitvice National Park",
-			"url": "-"
+			"url": "/images/Croatia/7.jpeg"
 		},
 		{
 			"id": "8",
-			"text": "I rented a bike and got a flat tire and almost missed my bus home. Hence the look of triumph.",
+			"text": "-",
 			"src": "/images/personal/EF623696-202D-4F79-BECE-713DCC096606_1_105_c.jpeg",
 			"source": "/",
-			"type": "url",
+			"type": "quote",
 			"embed": false,
-			"title": "Krka National Park",
-			"url": "-"
+			"title": "Krka National Park"
 		}
 	],
 	"places": {

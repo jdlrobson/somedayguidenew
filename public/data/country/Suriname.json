@@ -23,12 +23,12 @@
 		},
 		{
 			"id": "3",
+			"text": "Suriname Carnival",
 			"src": "https://www.youtube.com/embed/wWG3LgVhyJ4?si=NViSXop5MesKlnGV",
 			"source": "",
-			"type": "url",
+			"type": "embed",
 			"embed": true,
-			"title": "Carnival",
-			"url": "Suriname Carnival"
+			"title": "Carnival"
 		},
 		{
 			"id": "4",

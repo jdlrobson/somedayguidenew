@@ -10,12 +10,13 @@
 		},
 		{
 			"id": "10",
-			"src": "alltrails.com",
+			"text": " <small>[image from www.alltrails.com]</small>",
+			"src": "",
 			"source": "",
 			"type": "url",
 			"embed": false,
-			"title": "https://www.alltrails.com/trail/france/bouches-du-rhone/calanque-de-morgiou-via-col-de-morgiou",
-			"url": " <small>[image from www.alltrails.com]</small>"
+			"title": "alltrails.com",
+			"url": "https://www.alltrails.com/trail/france/bouches-du-rhone/calanque-de-morgiou-via-col-de-morgiou"
 		},
 		{
 			"id": "11",

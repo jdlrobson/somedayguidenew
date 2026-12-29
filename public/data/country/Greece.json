@@ -132,6 +132,15 @@
 			"source": "",
 			"type": "instagram",
 			"embed": true
+		},
+		{
+			"id": "P7030430",
+			"src": "/images/Greece/thumb_P7030430.jpeg",
+			"source": "",
+			"type": "quote",
+			"embed": false,
+			"title": "The view from Corfu",
+			"url": "/images/Greece/P7030430.jpeg"
 		}
 	],
 	"places": {

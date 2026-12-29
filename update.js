@@ -255,7 +255,6 @@ function prepareFromSnippets( snippetDir ) {
                     snippetObj.src = associatedImg.src;
                     snippetObj.url = associatedImg.href;
                     delete images[fileBase];
-                    console.log(snippetObj);
                 }
                 if (snippetObj) {
                     snippets.push( snippetObj );

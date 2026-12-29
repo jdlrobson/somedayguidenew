@@ -2147,7 +2147,7 @@
 					"precipitation": 0.7
 				}
 			],
-			"snippets": 0,
+			"snippets": 1,
 			"lat": 29.297778,
 			"lon": 90.911944
 		},
@@ -2299,7 +2299,7 @@
 					"heading": "Dec"
 				}
 			],
-			"snippets": 18,
+			"snippets": 17,
 			"lat": 25.457505638571426,
 			"lon": 100.99548449285714
 		},

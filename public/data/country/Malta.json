@@ -3,12 +3,12 @@
 	"snippets": [
 		{
 			"id": "1",
+			"text": " <small>[image from popeyemalta.com]</small>",
 			"src": "Home - Popeye Village Malta",
 			"source": "",
-			"type": "url",
+			"type": "quote",
 			"embed": false,
-			"title": "https://popeyemalta.com/",
-			"url": " <small>[image from popeyemalta.com]</small>"
+			"title": "https://popeyemalta.com/"
 		},
 		{
 			"id": "2",

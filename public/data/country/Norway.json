@@ -22,12 +22,12 @@
 		},
 		{
 			"id": "3",
+			"text": " <small>[image from www.hurtigruten.com]</small>",
 			"src": "Reindeer | Wildlife in Norway | Hurtigruten US",
 			"source": "",
-			"type": "url",
+			"type": "quote",
 			"embed": false,
-			"title": "https://www.hurtigruten.com/en-us/inspiration/wildlife/reindeer",
-			"url": " <small>[image from www.hurtigruten.com]</small>"
+			"title": "https://www.hurtigruten.com/en-us/inspiration/wildlife/reindeer"
 		},
 		{
 			"id": "4",
