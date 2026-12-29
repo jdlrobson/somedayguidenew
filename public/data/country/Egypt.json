@@ -60,6 +60,16 @@
 			"embed": false,
 			"title": "Valley of the Kings",
 			"url": "https://en.wikipedia.org/wiki/Valley_of_the_Kings"
+		},
+		{
+			"id": "p4121048",
+			"text": "Bucket list check.",
+			"src": "/images/Egypt/thumb_p4121048.jpeg",
+			"source": "",
+			"type": "quote",
+			"embed": false,
+			"title": "Great Pyramid",
+			"url": "/images/Egypt/p4121048.jpeg"
 		}
 	],
 	"places": {
