@@ -66,7 +66,16 @@ onMounted(() => {
                     coordinates: [ p.lat, p.lon ],
                     path: '#'
                 };
-            })
+            }).concat(
+                country.regions.filter( ( region ) => region.lat && region.lon )
+                    .map(
+                        ( region ) => ( {
+                            title: region.name,
+                            coordinates: [ region.lat, region.lon ],
+                            path: `/country/${countryName}/${region.name}`
+                        } )
+                    )
+            );
             mapReady.value = true;
             snippets.value = country.snippets;
             makeHero( true );

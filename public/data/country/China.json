@@ -80,7 +80,9 @@
 					"high": 11
 				}
 			],
-			"snippets": 0
+			"snippets": 0,
+			"lat": 31.087277666666665,
+			"lon": 113.77889666666665
 		},
 		{
 			"name": "East China",
@@ -160,7 +162,9 @@
 					"low": 2
 				}
 			],
-			"snippets": 15
+			"snippets": 15,
+			"lat": 31.3125692775,
+			"lon": 119.884444305
 		},
 		{
 			"name": "Hong Kong",
@@ -240,7 +244,9 @@
 					"low": 16
 				}
 			],
-			"snippets": 0
+			"snippets": 0,
+			"lat": 22.31994675,
+			"lon": 114.11025425
 		},
 		{
 			"name": "North China",
@@ -320,7 +326,9 @@
 					"low": -14
 				}
 			],
-			"snippets": 11
+			"snippets": 11,
+			"lat": 40.080762185555564,
+			"lon": 115.78187899999999
 		},
 		{
 			"name": "Northeast China",
@@ -388,7 +396,9 @@
 					"high": 0
 				}
 			],
-			"snippets": 1
+			"snippets": 1,
+			"lat": 43.08383574999999,
+			"lon": 124.08484475
 		},
 		{
 			"name": "Northwest China",
@@ -456,7 +466,9 @@
 					"high": 7
 				}
 			],
-			"snippets": 0
+			"snippets": 0,
+			"lat": 38.89616828571429,
+			"lon": 96.20198414285714
 		},
 		{
 			"name": "South China",
@@ -524,7 +536,9 @@
 					"high": 16
 				}
 			],
-			"snippets": 1
+			"snippets": 1,
+			"lat": 23.077888133333335,
+			"lon": 112.75849506666668
 		},
 		{
 			"name": "Southwest China",
@@ -604,7 +618,9 @@
 					"heading": "Dec"
 				}
 			],
-			"snippets": 18
+			"snippets": 18,
+			"lat": 26.744108133636363,
+			"lon": 102.45968025272727
 		},
 		{
 			"name": "Tibet",
@@ -672,7 +688,9 @@
 					"precipitation": 0.7
 				}
 			],
-			"snippets": 0
+			"snippets": 0,
+			"lat": 29.297778,
+			"lon": 90.911944
 		}
 	]
 }
